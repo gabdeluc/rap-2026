@@ -41,7 +41,7 @@ import {
 const YEAR = "2026";
 const MARKET = "IT";
 const DB_FILE = "data/spotify-db.json";
-const OUTPUT = "src/data/albums.json";
+const OUTPUT = "src/data/albums-spotify.json";
 const MAX_AGE_DAYS = 7; // un artista controllato da meno di 7 giorni non si ricontrolla
 const REQUEST_GAP_MS = 200; // ~5 richieste al secondo: Spotify ha abbassato i limiti
 const REQUEST_TIMEOUT_MS = 20_000;
@@ -514,6 +514,7 @@ function buildAlbums() {
       cover: covers[0] ?? null,
       covers,
       sources: ["spotify"],
+      source: "spotify",
       spUrl: items.find((i) => i.spUrl)?.spUrl ?? null,
       dzUrl: null,
       dcUrl: null,

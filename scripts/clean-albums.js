@@ -21,7 +21,7 @@ const INPUTS = [
   "src/data/albums-discogs.json",
   "src/data/albums-spotify.json",
 ];
-const OUTPUT = "src/data/albums.json";
+const OUTPUT = "src/data/albums-spotify.json";
 
 const raw = [];
 for (const file of INPUTS) {
