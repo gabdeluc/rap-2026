@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
+    "catalog:dates": "node scripts/clean-albums.js && node scripts/enrich-dates.js && node scripts/clean-albums.js",
     "preview": "vite preview"
   },
   "dependencies": {

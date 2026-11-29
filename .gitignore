@@ -24,3 +24,5 @@ dist-ssr
 *.sw?
 .env.*
 .env
+/data/spotify-date-cache.json
+/data/date-review.json

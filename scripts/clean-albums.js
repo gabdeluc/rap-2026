@@ -22,6 +22,7 @@ const INPUTS = [
   "src/data/albums-spotify.json",
 ];
 const OUTPUT = "src/data/albums.json";
+const OVERRIDES_FILE = "data/album-overrides.json";
 
 const raw = [];
 for (const file of INPUTS) {
@@ -111,6 +112,32 @@ for (const [key, items] of groups) {
     merged.push(items.map((i) => `${i.title} [${i.source}]`).join("  +  "));
   }
 }
+
+// Correzioni di metadati generate o verificate separatamente. Gli override
+// sono applicati dopo la fusione, quindi sopravvivono alla rigenerazione.
+let overrides = [];
+try {
+  overrides = JSON.parse(await readFile(OVERRIDES_FILE, "utf8"));
+} catch {
+  // File facoltativo.
+}
+
+const overridesByKey = new Map(overrides.map((item) => [item.key, item]));
+let appliedOverrides = 0;
+for (const album of cleaned) {
+  const override = overridesByKey.get(album.key);
+  if (!override?.date) continue;
+  if (!/^\d{4}(?:-\d{2})?(?:-\d{2})?$/.test(override.date)) {
+    console.warn(`Data override non valida per ${album.key}: ${override.date}`);
+    continue;
+  }
+
+  album.date = override.date;
+  if (override.dateSource) album.dateSource = override.dateSource;
+  if (override.dateSourceUrl) album.dateSourceUrl = override.dateSourceUrl;
+  appliedOverrides++;
+}
+if (appliedOverrides) console.log(`Correzioni data applicate: ${appliedOverrides}`);
 
 // piu' recenti per primi
 cleaned.sort((a, b) => b.date.localeCompare(a.date));
