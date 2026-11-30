@@ -1,0 +1,590 @@
+[
+  {
+    "key": "1 44 9 8|cercando il mio posto",
+    "date": "2026-06-26",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/7FKNOMpMbRiYSk9lUc9D6R",
+    "automatic": true
+  },
+  {
+    "key": "comma uno|varenne",
+    "date": "2026-02-27",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4za0n2JRKGLyvK1nNcXjaf",
+    "automatic": true
+  },
+  {
+    "key": "pyrex|king of dark",
+    "date": "2026-02-13",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4oJZFEKPVLVViFlG5VnAhN",
+    "automatic": true
+  },
+  {
+    "key": "sa razza|islanders veri",
+    "date": "2026-10-23",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/070M7TotCcjj69haI2Zirp",
+    "automatic": true
+  },
+  {
+    "key": "dj skizo|kamikaze",
+    "date": "2026-05-29",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/0tu0fjCh5JmI2pxUVKCF8g",
+    "automatic": true
+  },
+  {
+    "key": "nesiam|guglielmo calmo",
+    "date": "2026-06-05",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6LuMquXRkweiPU4mJa7y0u",
+    "automatic": true
+  },
+  {
+    "key": "claver gold|la migliore stagione",
+    "date": "2026-03-06",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6Fn8UnTIOM12LpLniQA4wq",
+    "automatic": true
+  },
+  {
+    "key": "mervin|paura",
+    "date": "2026-05-27",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6Loerj1jXKUK0BiBbjiZgf",
+    "automatic": true
+  },
+  {
+    "key": "22simba|la cura in nome di miria",
+    "date": "2026-01-22",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/2jbeoamHqIQwfQuzKuDo7s",
+    "automatic": true
+  },
+  {
+    "key": "pepe nocciola|geometria delle rose",
+    "date": "2026-05-15",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/49udKJU2WZGRLdvJvloD5K",
+    "automatic": true
+  },
+  {
+    "key": "michael sorriso|madre rabbia",
+    "date": "2026-01-23",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/3EskcwLvKSMEd30hJHPceW",
+    "automatic": true
+  },
+  {
+    "key": "kid yugi|anche gli eroi muoiono",
+    "date": "2026-01-30",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/1wLqf8qoqJumSAvXTTSYsh",
+    "automatic": true
+  },
+  {
+    "key": "22simba|miria",
+    "date": "2026-09-17",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/3vqJiPXRqAfrzRE0EPDXCR",
+    "automatic": true
+  },
+  {
+    "key": "promessa|morendo ad occhi aperti",
+    "date": "2026-03-27",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/7JsrGfQsV5IU3ayj6AOESB",
+    "automatic": true
+  },
+  {
+    "key": "sayf|santissimo",
+    "date": "2026-05-08",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/1Ae6gXqLMBVZxaXvwuEUu2",
+    "automatic": true
+  },
+  {
+    "key": "tony boy|trauma",
+    "date": "2026-01-02",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/09xCJhx72yNShO44mjQgF9",
+    "automatic": true
+  },
+  {
+    "key": "kid yugi|anche gli eroi muoiono post mortem",
+    "date": "2026-10-30",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/24tiscrrWYilMz3h3DCXYO",
+    "automatic": true
+  },
+  {
+    "key": "ele a|26",
+    "date": "2026-06-25",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/67SBrrE0LhCNEJpar5MQ0P",
+    "automatic": true
+  },
+  {
+    "key": "roz og|show flow shao",
+    "date": "2026-07-10",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6oGOnThG67YBNtRrufMNku",
+    "automatic": true
+  },
+  {
+    "key": "macello|pensieri cattivi",
+    "date": "2026-02-20",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5SCrMyqREI1Qybkqp7HxoP",
+    "automatic": true
+  },
+  {
+    "key": "hammon|hammon cinematic universe",
+    "date": "2026-02-18",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/1G78R0t23G6BgIFkAL1wfr",
+    "automatic": true
+  },
+  {
+    "key": "yele|vaniglia e zenzero",
+    "date": "2026-05-08",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5RNR1XK9EasaOU1QUXAQgY",
+    "automatic": true
+  },
+  {
+    "key": "pessimo 17|moonshiners",
+    "date": "2026-05-15",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6MSARweV6Kq1wfSvfcR9mF",
+    "automatic": true
+  },
+  {
+    "key": "metal carter|truce legacy",
+    "date": "2026-11-13",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5RvdN6aeGet98QiyyBFYY6",
+    "automatic": true
+  },
+  {
+    "key": "trashnikov|bolo unda",
+    "date": "2026-10-02",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4PjvAa6LT6FKZyR4ddVDJw",
+    "automatic": true
+  },
+  {
+    "key": "arcobaledo|stinson beach holiday",
+    "date": "2026-07-29",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/2dfcM9bDkSLZxFfVGhPHlW",
+    "automatic": true
+  },
+  {
+    "key": "oyoshe|millennial",
+    "date": "2026-06-19",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/0dVMmcmZKwZI89pDZux2xB",
+    "automatic": true
+  },
+  {
+    "key": "egreen|m e r d a the azukori files",
+    "date": "2026-11-24",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/7qVjkhPR2b92jnQPSESobi",
+    "automatic": true
+  },
+  {
+    "key": "kazawi|esemplari",
+    "date": "2026-03-26",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/1SztERNuePQTuk9DWasuv0",
+    "automatic": true
+  },
+  {
+    "key": "yd frost|lounge music",
+    "date": "2026-05-29",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5aVWqLmy2pzgI0OYfwefKs",
+    "automatic": true
+  },
+  {
+    "key": "antonovvi|disgusto splendore coglione",
+    "date": "2026-05-15",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/62nJoG8oG1A8xAZgfoV8SI",
+    "automatic": true
+  },
+  {
+    "key": "william pascal|chimera",
+    "date": "2026-04-17",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4QODJWzElBa7Osfd5bhVMJ",
+    "automatic": true
+  },
+  {
+    "key": "armani doc|milano docet",
+    "date": "2026-01-16",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/0fcpty63ePPqtCKKD9CP17",
+    "automatic": true
+  },
+  {
+    "key": "toni zeno|truvatura",
+    "date": "2026-04-10",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5SrVnWuZyPd73i07k8XRUR",
+    "automatic": true
+  },
+  {
+    "key": "shiva|vangelo",
+    "date": "2026-04-10",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/3OI4ZPSU2lDzrv4Vpvlb6e",
+    "automatic": true
+  },
+  {
+    "key": "the grxm reaper|every reaper has his blade",
+    "date": "2026-05-21",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/2oU2L60BaP8lbpHX6kLH1c",
+    "automatic": true
+  },
+  {
+    "key": "vaz te|vt3sor",
+    "date": "2026-03-13",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/55QEon5ZPCIoRdKn2q54iI",
+    "automatic": true
+  },
+  {
+    "key": "crispo|il mondo",
+    "date": "2026-06-23",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/15SNFS5kTVRmtECYGqmrZK",
+    "automatic": true
+  },
+  {
+    "key": "crispo|risveglio",
+    "date": "2026-06-05",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4VjzE6S83PW44QBpdlnry7",
+    "automatic": true
+  },
+  {
+    "key": "low red|mario iii",
+    "date": "2026-02-20",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/7aAe08RqsSDaQrcAjbqWLX",
+    "automatic": true
+  },
+  {
+    "key": "egreen|m e r d a",
+    "date": "2026-10-16",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/7qIjmcmyeLelSBMnlVKoX4",
+    "automatic": true
+  },
+  {
+    "key": "pablito|martini n soda",
+    "date": "2026-01-16",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/79HCOieztRPNWt4LYoMetX",
+    "automatic": true
+  },
+  {
+    "key": "mark the red|arroganza meridionale",
+    "date": "2026-01-16",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/7HX630otsyDFqzagcg8rKo",
+    "automatic": true
+  },
+  {
+    "key": "jayjhona|brother from another mother 2",
+    "date": "2026-07-03",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4hnK0J9o8IrueuYUqsaEmr",
+    "automatic": true
+  },
+  {
+    "key": "over lapa|mattone",
+    "date": "2026-04-16",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/0CsSp5EBVxqrWEnyLGExBy",
+    "automatic": true
+  },
+  {
+    "key": "nepho rogodentro|clean",
+    "date": "2026-05-08",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6PfK87ediCWJmehGLNhtm3",
+    "automatic": true
+  },
+  {
+    "key": "alessandro petacca|judas",
+    "date": "2026-01-16",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6I7oLaHXOX9i0O8PH1uSN5",
+    "automatic": true
+  },
+  {
+    "key": "vacca|fondazione strada",
+    "date": "2026-02-20",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5BJ1RaQg0t5LAvGWXMirvw",
+    "automatic": true
+  },
+  {
+    "key": "erma|pluk",
+    "date": "2026-08-14",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/0jdmWuHQJyKMEpDES48mo6",
+    "automatic": true
+  },
+  {
+    "key": "waysco|michael j flow",
+    "date": "2026-07-23",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/3IXpUmwLLkBHZKUZJtwapB",
+    "automatic": true
+  },
+  {
+    "key": "ganji killah|n profeta",
+    "date": "2026-05-20",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4ciEqWJTKizpyhvGva6eAT",
+    "automatic": true
+  },
+  {
+    "key": "ess quiss|q p n",
+    "date": "2026-10-02",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/1Py4bAYQGqdvljJBX3fmBN",
+    "automatic": true
+  },
+  {
+    "key": "egreen|altra m e r d a",
+    "date": "2026-10-30",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6MFIEi8j9f8hk708cpCNvq",
+    "automatic": true
+  },
+  {
+    "key": "golya guzman|samuele",
+    "date": "2026-08-21",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/2a0L6gRcZlqtwrm2NZfMnO",
+    "automatic": true
+  },
+  {
+    "key": "diss gacha|non e solo swag",
+    "date": "2026-05-08",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6356ZaNIgo1AzeDEjUpvLT",
+    "automatic": true
+  },
+  {
+    "key": "pitta|geeeeked",
+    "date": "2026-05-15",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/2F3INNy442zZb28Nxb8klD",
+    "automatic": true
+  },
+  {
+    "key": "plant|maldivita brokenboy",
+    "date": "2026-03-27",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/2rblwVBC1OxfUZXPYHt9O0",
+    "automatic": true
+  },
+  {
+    "key": "glocky|freestyle",
+    "date": "2026-07-24",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5mC5671gyxFUnJVLq8RhPm",
+    "automatic": true
+  },
+  {
+    "key": "suarez|pills",
+    "date": "2026-09-18",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4mPhjlUETarovKFt4jZLQu",
+    "automatic": true
+  },
+  {
+    "key": "mudimbi|mikkel",
+    "date": "2026-05-25",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/53Awecv1NPgfAfhbfirExf",
+    "automatic": true
+  },
+  {
+    "key": "geolier|tutto e possibile atto ii",
+    "date": "2026-10-16",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/1GQv9fO8cPaKZtIoQT7qFK",
+    "automatic": true
+  },
+  {
+    "key": "fashion forty|limitless",
+    "date": "2026-01-09",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/3KMc2fY6MgdjJ9OOR8NFP7",
+    "automatic": true
+  },
+  {
+    "key": "axos|mitridate 2",
+    "date": "2026-03-20",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4Eiiy6UMGChl5TS26QCpT3",
+    "automatic": true
+  },
+  {
+    "key": "golya guzman|non lasciar morire la giornata",
+    "date": "2026-04-03",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6X7q6RYRrtoOxeOUudhqK0",
+    "automatic": true
+  },
+  {
+    "key": "dj rogo|bars arrows",
+    "date": "2026-07-24",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/0xE3ShyDF4YNFlDGXdQIuS",
+    "automatic": true
+  },
+  {
+    "key": "hardfiz|bad mode",
+    "date": "2026-06-10",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5FuPxY3sdpqza1lekemNOE",
+    "automatic": true
+  },
+  {
+    "key": "lilcr|essenza",
+    "date": "2026-05-29",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6UlVnp8EMYNMPrBfEZzu5E",
+    "automatic": true
+  },
+  {
+    "key": "praci|dal golfo degli angeli",
+    "date": "2026-07-16",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/24e7NauzqSalmAygXLcKtY",
+    "automatic": true
+  },
+  {
+    "key": "pufuleti|hermelin",
+    "date": "2026-11-20",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/7b9AJTp9zvXjE4HIitc5gJ",
+    "automatic": true
+  },
+  {
+    "key": "faer|floema",
+    "date": "2026-01-30",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/3R97Dopu5hY3dHLPTyaWDV",
+    "automatic": true
+  },
+  {
+    "key": "aira|crash out",
+    "date": "2026-03-20",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/2OSYIvhAF22cJtRFSLEr6g",
+    "automatic": true
+  },
+  {
+    "key": "stapera|mantra del mentre",
+    "date": "2026-05-04",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/42RiBRxHTc8oJrVwIZ7wIB",
+    "automatic": true
+  },
+  {
+    "key": "blue virus|palude",
+    "date": "2026-05-08",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5hnMFZ8UqLwmS9a0TOkoMC",
+    "automatic": true
+  },
+  {
+    "key": "stapera|hourglass",
+    "date": "2026-01-27",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4xmCnSef41RDjHVrL7Sqm5",
+    "automatic": true
+  },
+  {
+    "key": "maskk|no ice",
+    "date": "2026-04-10",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4RYgGtPXRyztXqllcqnQVV",
+    "automatic": true
+  },
+  {
+    "key": "dynamix|bang bang including marcoradi remixes",
+    "date": "2026-06-25",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/1NPua2Z433j2KQZHL6Uewp",
+    "automatic": true
+  },
+  {
+    "key": "marco palmieri|portrait of blue",
+    "date": "2026-02-05",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5TMzHZaHUOp7MO2JMq8bzU",
+    "automatic": true
+  },
+  {
+    "key": "leon faun|fase rem",
+    "date": "2026-05-22",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/0LDn7OMMabHJsk9BtvtWNg",
+    "automatic": true
+  },
+  {
+    "key": "glitter boy|glitter",
+    "date": "2026-05-22",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/1sBcUfr7XA6MOdgXFxATNX",
+    "automatic": true
+  },
+  {
+    "key": "mace|sangha",
+    "date": "2026-11-27",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD",
+    "automatic": true
+  },
+  {
+    "key": "smile in progress cru|back again",
+    "date": "2026-03-20",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5ad7mprab2oVd7nTPV4TFL",
+    "automatic": true
+  },
+  {
+    "key": "michele maria the thunderous magician cuccovillo|welcome to my mind",
+    "date": "2026-05-11",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/2jwvN36pf2cPbkS9kyW3lv",
+    "automatic": true
+  },
+  {
+    "key": "tazio aprile|next generation grooves vol 1",
+    "date": "2026-05-22",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/00RqHhTOqWci65AZBUGtp5",
+    "automatic": true
+  },
+  {
+    "key": "artura|ghosting",
+    "date": "2026-02-27",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/1QGXWCX2wriyaa9a1HH7yD",
+    "automatic": true
+  }
+]

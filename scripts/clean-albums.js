@@ -37,14 +37,35 @@ for (const file of INPUTS) {
 
 // Uscite precedenti al 2026 degli stessi artisti (MusicBrainz e Deezer):
 // se un "album 2026" coincide con una di queste e' una ristampa, non una novita'
-const olderKeys = new Set();
-for (const file of ["data/older-mb.json", "data/older-dz.json", "data/older-sp.json"]) {
+// Per ogni chiave ricordo anche QUALE fonte ha segnalato la versione precedente: serve a
+// controllare le esclusioni a mano.
+const OLDER_FILES = {
+  "data/older-mb.json": "MusicBrainz",
+  "data/older-dz.json": "Deezer",
+  "data/older-sp.json": "Spotify",
+};
+const olderKeys = new Map(); // chiave -> Set di fonti
+for (const [file, label] of Object.entries(OLDER_FILES)) {
   try {
-    for (const o of JSON.parse(await readFile(file, "utf8"))) olderKeys.add(groupKey(o));
+    for (const o of JSON.parse(await readFile(file, "utf8"))) {
+      const k = groupKey(o);
+      if (!olderKeys.has(k)) olderKeys.set(k, new Set());
+      olderKeys.get(k).add(label);
+    }
     console.log(`Letto ${file}`);
   } catch {
     console.log(`(saltato: ${file} non trovato)`);
   }
+}
+
+// Album che vuoi tenere anche se esiste una versione precedente al 2026:
+// data/keep-keys.json = lista di chiavi, es. ["achille lauro|comuni mortali"]
+let keepKeys = new Set();
+try {
+  keepKeys = new Set(JSON.parse(await readFile("data/keep-keys.json", "utf8")));
+  console.log(`Letto data/keep-keys.json (${keepKeys.size} album da tenere)`);
+} catch {
+  // nessun file: nessuna eccezione
 }
 const excludedAsReissue = [];
 
@@ -64,8 +85,15 @@ const cleaned = [];
 const merged = [];
 
 for (const [key, items] of groups) {
-  if (olderKeys.has(key)) {
-    excludedAsReissue.push(`${items[0].artist} — ${items[0].title}`);
+  if (olderKeys.has(key) && !keepKeys.has(key)) {
+    excludedAsReissue.push({
+      key,
+      artist: items[0].artist,
+      title: items[0].title,
+      date: items.map((i) => i.date).filter(Boolean).sort()[0] ?? null,
+      sources: items.map((i) => i.source),
+      olderSeenOn: [...olderKeys.get(key)],
+    });
     continue;
   }
 
@@ -175,8 +203,13 @@ console.log(`Voci dopo la pulizia: ${cleaned.length}`);
 console.log(`Gruppi unificati: ${merged.length}`);
 if (excludedAsReissue.length) {
   console.log(`\nEsclusi perche' esiste una versione precedente al 2026 (${excludedAsReissue.length}):`);
-  for (const e of excludedAsReissue.slice(0, 40)) console.log("  - " + e);
+  for (const e of excludedAsReissue.slice(0, 40)) {
+    console.log(`  - ${e.artist} — ${e.title}   [versione precedente segnalata da: ${e.olderSeenOn.join(", ")}]`);
+  }
   if (excludedAsReissue.length > 40) console.log(`  ... e altri ${excludedAsReissue.length - 40}`);
+  await writeFile("data/excluded-as-reissue.json", JSON.stringify(excludedAsReissue, null, 2) + "\n");
+  console.log("  Elenco completo con le chiavi: data/excluded-as-reissue.json");
+  console.log("  Se una esclusione e' sbagliata, copia la sua \"key\" in data/keep-keys.json");
 }
 
 if (similarPairs.length) {

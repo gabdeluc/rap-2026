@@ -5,6 +5,7 @@
 //   node scripts/sync-spotify.js --no-discover  salta la ricerca per genere
 //   node scripts/sync-spotify.js --deep       ricerca approfondita (molte piu' richieste)
 //   node scripts/sync-spotify.js --use-known  parte anche da data/artists-v2.json (i vecchi 191)
+//   node scripts/sync-spotify.js --standalone scrive direttamente src/data/albums.json (di solito NON serve)
 //   node scripts/sync-spotify.js --diagnose   prova alcune ricerche e mostra cosa risponde Spotify
 //   node scripts/sync-spotify.js --rebuild    rigenera albums.json dai dati salvati, senza rete
 //
@@ -41,7 +42,9 @@ import {
 const YEAR = "2026";
 const MARKET = "IT";
 const DB_FILE = "data/spotify-db.json";
-const OUTPUT = "src/data/albums-spotify.json";
+const SOURCE_FILE = "src/data/albums-spotify.json"; // letto da clean-albums.js
+const OLDER_FILE = "data/older-sp.json"; // letto da clean-albums.js (riconosce le ristampe)
+const OUTPUT = "src/data/albums.json"; // solo con --standalone
 const MAX_AGE_DAYS = 7; // un artista controllato da meno di 7 giorni non si ricontrolla
 const REQUEST_GAP_MS = 200; // ~5 richieste al secondo: Spotify ha abbassato i limiti
 const REQUEST_TIMEOUT_MS = 20_000;
@@ -66,6 +69,7 @@ const REBUILD = args.has("--rebuild");
 const DEEP = args.has("--deep");
 const USE_KNOWN = args.has("--use-known");
 const DIAGNOSE = args.has("--diagnose");
+const STANDALONE = args.has("--standalone");
 
 // parole comuni per "scavare" oltre il tetto di 1000 risultati per ricerca (solo con --deep)
 const DEEP_TERMS = [
@@ -242,10 +246,14 @@ async function sweepGenre(query, { stopWhenDry = false } = {}) {
   let newArtists = 0;
   let newAlbums = 0;
   let dryPages = 0;
+  let total = null;
+  let pages = 0;
   for (let offset = 0; offset <= 990; offset += 10) {
     const res = await request("/search", { q: query, type: "track", limit: 10, offset });
     if (res.status !== 200) break; // 400 oltre un certo offset: finisco qui
     const items = res.data?.tracks?.items ?? [];
+    total = res.data?.tracks?.total ?? total;
+    pages++;
     let pageNew = 0;
     for (const t of items) {
       seen++;
@@ -257,11 +265,11 @@ async function sweepGenre(query, { stopWhenDry = false } = {}) {
       }
       if (t.album && recordAlbum(t.album, primary.name)) newAlbums++;
     }
-    if (items.length < 10 || !res.data.tracks.next) break;
+    if (!items.length || !res.data.tracks.next) break;
     dryPages = pageNew === 0 ? dryPages + 1 : 0;
     if (stopWhenDry && dryPages >= 3) break;
   }
-  return { seen, newArtists, newAlbums };
+  return { seen, newArtists, newAlbums, total, pages };
 }
 
 async function discoverByGenre() {
@@ -272,7 +280,8 @@ async function discoverByGenre() {
     const r = await sweepGenre(base);
     if (r.seen > 0) swept.add(genre);
     log(
-      `Genere "${genre}": ${r.seen} brani letti, ${r.newArtists} artisti nuovi, ${r.newAlbums} album 2026` +
+      `Genere "${genre}": ${r.seen} brani letti in ${r.pages} pagine (Spotify ne dichiara ${r.total ?? "?"}), ` +
+        `${r.newArtists} artisti nuovi, ${r.newAlbums} album 2026` +
         (r.seen === 0 ? "  <- nessun risultato: nome del genere non valido?" : ""),
     );
     await saveDb();
@@ -514,7 +523,6 @@ function buildAlbums() {
       cover: covers[0] ?? null,
       covers,
       sources: ["spotify"],
-      source: "spotify",
       spUrl: items.find((i) => i.spUrl)?.spUrl ?? null,
       dzUrl: null,
       dcUrl: null,
@@ -564,14 +572,43 @@ function reportAndWrite({ out, reissues }) {
 
 async function writeOutput() {
   if (!Object.keys(db.albums).length) {
-    log("\nNessun album nello stato salvato: non sovrascrivo " + OUTPUT + ".");
+    log("\nNessun album nello stato salvato: non scrivo nessun file.");
     return;
   }
-  const built = buildAlbums();
+
+  if (STANDALONE) {
+    const built = buildAlbums();
+    await mkdir("src/data", { recursive: true });
+    await writeFile(OUTPUT, JSON.stringify(built.out, null, 2));
+    reportAndWrite(built);
+    log(`Salvato in ${OUTPUT}`);
+    return;
+  }
+
+  // Modalita' normale: Spotify e' una fonte come le altre. L'unione, i doppioni, le
+  // ristampe e le date le gestisce clean-albums.js.
+  const source = Object.values(db.albums).map((a) => ({
+    id: a.id,
+    title: a.title,
+    kind: a.kind,
+    artist: a.artist,
+    date: a.date,
+    cover: a.cover,
+    source: "spotify",
+    spUrl: a.spUrl,
+  }));
+  const older = Object.keys(db.older).map((key) => {
+    const [artist, title] = key.split("|");
+    return { artist, title };
+  });
   await mkdir("src/data", { recursive: true });
-  await writeFile(OUTPUT, JSON.stringify(built.out, null, 2));
-  reportAndWrite(built);
-  log(`Salvato in ${OUTPUT}`);
+  await mkdir("data", { recursive: true });
+  await writeFile(SOURCE_FILE, JSON.stringify(source, null, 2));
+  await writeFile(OLDER_FILE, JSON.stringify(older, null, 2));
+  log(`\nAlbum e EP del ${YEAR} trovati su Spotify: ${source.length}`);
+  log(`Uscite precedenti registrate (per le ristampe): ${older.length}`);
+  log(`Salvati ${SOURCE_FILE} e ${OLDER_FILE}.`);
+  log("Ora lancia:  node scripts/clean-albums.js   (unisce Spotify alle altre fonti e rigenera albums.json)");
 }
 
 // ---------------------------------------------------------------- diagnosi

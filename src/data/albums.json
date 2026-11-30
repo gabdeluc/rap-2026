@@ -44,6 +44,54 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-r39164085",
+    "title": "Sangha",
+    "kind": "album",
+    "genre": "Rap",
+    "artist": "Mace",
+    "date": "2026-11-27",
+    "cover": "https://i.discogs.com/mDlg6F3cS2Ho_TC2mFpjAmbA5TuEPJYxzvYYPOwUs5c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTY0/MDg1LTE3OTU3ODI5/NzMtMjg0Ni5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/39164085-Mace-Sangha",
+    "key": "mace|sangha",
+    "covers": [
+      "https://i.discogs.com/mDlg6F3cS2Ho_TC2mFpjAmbA5TuEPJYxzvYYPOwUs5c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTY0/MDg1LTE3OTU3ODI5/NzMtMjg0Ni5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD"
+  },
+  {
+    "id": "dc-r39168786",
+    "title": "M.E.R.D.A. The Azukori Files",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Egreen*, Peter Wit*, Azukori",
+    "date": "2026-11-24",
+    "cover": "https://i.discogs.com/PQAbWjDhk306DcJ5K4YqlYG0wgl8pjw6k-XLBfGZqws/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTY4/Nzg2LTE3OTU4MTc5/ODUtNDg3NS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/39168786-Egreen-Peter-Wit-Azukori-MERDA-The-Azukori-Files",
+    "key": "egreen|m e r d a the azukori files",
+    "covers": [
+      "https://i.discogs.com/PQAbWjDhk306DcJ5K4YqlYG0wgl8pjw6k-XLBfGZqws/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTY4/Nzg2LTE3OTU4MTc5/ODUtNDg3NS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/7qVjkhPR2b92jnQPSESobi"
+  },
+  {
     "id": "14d4a450-c536-4f5b-b239-3fceb94564ea",
     "title": "PUROSANGUE",
     "kind": "album",
@@ -55,6 +103,7 @@
     "key": "sfera ebbasta|purosangue",
     "covers": [
       "https://cdn-images.dzcdn.net/images/cover/f2111508cabdbb2c4e34b2286fed6fb7/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/14d4a450-c536-4f5b-b239-3fceb94564ea/front-500",
       "https://i.discogs.com/A9hhvDwIiiqVHbr_623Ua1ly4KUJSlPX9ec9W4b7j1g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTI2/NzcxLTE3OTU0NTg2/OTItMTg4My5qcGVn.jpeg"
     ],
     "sources": [
@@ -89,6 +138,30 @@
     "spUrl": null,
     "mbUrl": null,
     "editionsMerged": 1
+  },
+  {
+    "id": "dc-r39164451",
+    "title": "Hermelin",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Pufuleti",
+    "date": "2026-11-20",
+    "cover": "https://i.discogs.com/xagZgnckwbTPQDcU5e1LG1xGTwdsEUmiwtvVPAiWL9E/rs:fit/g:sm/q:90/h:617/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTY0/NDUxLTE3OTU3ODU1/MzctMzgwNS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/39164451-Pufuleti-Hermelin",
+    "key": "pufuleti|hermelin",
+    "covers": [
+      "https://i.discogs.com/xagZgnckwbTPQDcU5e1LG1xGTwdsEUmiwtvVPAiWL9E/rs:fit/g:sm/q:90/h:617/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTY0/NDUxLTE3OTU3ODU1/MzctMzgwNS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/7b9AJTp9zvXjE4HIitc5gJ"
   },
   {
     "id": "dz-1151173341",
@@ -223,6 +296,30 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-r38724312",
+    "title": "Truce Legacy",
+    "kind": "album",
+    "genre": "Rap",
+    "artist": "Metal Carter",
+    "date": "2026-11-13",
+    "cover": "https://i.discogs.com/CeUcZSQcTPTtzf__xt_wlQ1-Smg5EIkaD7uVmiuDSvo/rs:fit/g:sm/q:90/h:562/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NzI0/MzEyLTE3OTIwNDE0/ODktODE4My5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38724312-Metal-Carter-Truce-Legacy",
+    "key": "metal carter|truce legacy",
+    "covers": [
+      "https://i.discogs.com/CeUcZSQcTPTtzf__xt_wlQ1-Smg5EIkaD7uVmiuDSvo/rs:fit/g:sm/q:90/h:562/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NzI0/MzEyLTE3OTIwNDE0/ODktODE4My5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5RvdN6aeGet98QiyyBFYY6"
+  },
+  {
     "id": "a0d10b66-1f92-450d-a9b4-c05d9d278f43",
     "title": "THE ALBUM",
     "kind": "album",
@@ -233,7 +330,8 @@
     "source": "musicbrainz",
     "key": "rocco hunt|the album",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/2e96f049c0354659e110ccf7ba35b4e4/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/2e96f049c0354659e110ccf7ba35b4e4/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/a0d10b66-1f92-450d-a9b4-c05d9d278f43/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -268,6 +366,54 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-m4410497",
+    "title": "Anche Gli Eroi Muoiono Post Mortem",
+    "kind": "album",
+    "genre": "Trap",
+    "artist": "Kid Yugi",
+    "date": "2026-10-30",
+    "cover": "https://i.discogs.com/ERzcyVcF12QaIJAddELo0dB2L3u-oSCi-EQHzNtm0gM/rs:fit/g:sm/q:90/h:507/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTEw/OTY2LTE3OTM2MjUz/MjMtNjM2MC5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38910966-Kid-Yugi-Anche-Gli-Eroi-Muoiono-Post-Mortem-",
+    "key": "kid yugi|anche gli eroi muoiono post mortem",
+    "covers": [
+      "https://i.discogs.com/ERzcyVcF12QaIJAddELo0dB2L3u-oSCi-EQHzNtm0gM/rs:fit/g:sm/q:90/h:507/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTEw/OTY2LTE3OTM2MjUz/MjMtNjM2MC5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/24tiscrrWYilMz3h3DCXYO"
+  },
+  {
+    "id": "dc-r38967389",
+    "title": "Altra M.E.R.D.A.",
+    "kind": "ep",
+    "genre": "Hip Hop",
+    "artist": "Egreen*, Dj Craim, Peter Wit*",
+    "date": "2026-10-30",
+    "cover": "https://i.discogs.com/4SU5sfKkgrKV43K7yEL10Ry-8lCKHfe7fHrUFJYlSnE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTY3/Mzg5LTE3OTQxMjY5/NzktNTQ0MC5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38967389-Egreen-Dj-Craim-Peter-Wit-Altra-MERDA",
+    "key": "egreen|altra m e r d a",
+    "covers": [
+      "https://i.discogs.com/4SU5sfKkgrKV43K7yEL10Ry-8lCKHfe7fHrUFJYlSnE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTY3/Mzg5LTE3OTQxMjY5/NzktNTQ0MC5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6MFIEi8j9f8hk708cpCNvq"
+  },
+  {
     "id": "dz-1127628071",
     "title": "Christmas With You (EP)",
     "kind": "ep",
@@ -288,6 +434,30 @@
     "spUrl": null,
     "mbUrl": null,
     "editionsMerged": 1
+  },
+  {
+    "id": "dc-m4400036",
+    "title": "Islanders Veri",
+    "kind": "album",
+    "genre": "Rap",
+    "artist": "Sa Razza",
+    "date": "2026-10-23",
+    "cover": "https://i.discogs.com/HrhlDQO18FukSdaI5bSFOXA_5Xjh_wCubf_zqc4zaxI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTU2/ODQxLTE3OTQwMTEw/NzUtNzkzMi5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38956841-Sa-Razza-Islanders-Veri",
+    "key": "sa razza|islanders veri",
+    "covers": [
+      "https://i.discogs.com/HrhlDQO18FukSdaI5bSFOXA_5Xjh_wCubf_zqc4zaxI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTU2/ODQxLTE3OTQwMTEw/NzUtNzkzMi5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/070M7TotCcjj69haI2Zirp"
   },
   {
     "id": "dz-1132999861",
@@ -356,6 +526,54 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-m4404284",
+    "title": "M.E.R.D.A.",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Egreen*, Dj Craim, Peter Wit*",
+    "date": "2026-10-16",
+    "cover": "https://i.discogs.com/YbExVPUfCv739ZmgaViUiNt0P5WQIVfoVTFyQCeZS5g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDAy/NTY0LTE3OTQ0MTQ2/NjEtMzUwMS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/39002564-Egreen-Dj-Craim-Peter-Wit-MERDA",
+    "key": "egreen|m e r d a",
+    "covers": [
+      "https://i.discogs.com/YbExVPUfCv739ZmgaViUiNt0P5WQIVfoVTFyQCeZS5g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDAy/NTY0LTE3OTQ0MTQ2/NjEtMzUwMS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/7qIjmcmyeLelSBMnlVKoX4"
+  },
+  {
+    "id": "dc-r38864661",
+    "title": "Tutto E' Possibile Atto II",
+    "kind": "album",
+    "genre": "Trap",
+    "artist": "Geolier",
+    "date": "2026-10-16",
+    "cover": "https://i.discogs.com/Ihvt-wOVsB-F6Ikz_24Td9FeJoLYlLjRlOo4ZQs2HBs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODY0/NjYxLTE3OTMzNTc4/MzgtNDM2Ni5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38864661-Geolier-Tutto-E-Possibile-Atto-II",
+    "key": "geolier|tutto e possibile atto ii",
+    "covers": [
+      "https://i.discogs.com/Ihvt-wOVsB-F6Ikz_24Td9FeJoLYlLjRlOo4ZQs2HBs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODY0/NjYxLTE3OTMzNTc4/MzgtNDM2Ni5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/1GQv9fO8cPaKZtIoQT7qFK"
+  },
+  {
     "id": "dz-1117909172",
     "title": "BBDV6?",
     "kind": "ep",
@@ -389,6 +607,7 @@
     "key": "fabri fibra|zarathustra style",
     "covers": [
       "https://cdn-images.dzcdn.net/images/cover/fde2dd6377599db7e971067e98f95ad4/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/950bd07f-4f9d-4d4e-9695-67ad82865841/front-500",
       "https://i.discogs.com/lHCHz4OCEo1w5fHmeiPU35qFJBvYUgFdISKd1JtG3_0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjYw/NDMwLTE3OTE1NDQ5/MTItMjk3Ny5qcGVn.jpeg",
       "https://i.discogs.com/GtKhbY9oawMs4UnxpMEbgMoPYvkTLWKFUG_O9dAT-Rw/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTEz/NTIwLTE3OTUzMzc3/NDEtNTU4MS5qcGVn.jpeg"
     ],
@@ -436,7 +655,8 @@
     "source": "musicbrainz",
     "key": "rkomi|a milano",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/9469f1552df33fcae9de3cf48ed47c3f/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/9469f1552df33fcae9de3cf48ed47c3f/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/1779351f-a5ef-4aa8-ae9c-e71af544d3b0/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -482,15 +702,65 @@
     "dzUrl": "https://www.deezer.com/album/1115960222",
     "key": "achille lauro|comuni immortali live san siro 2026",
     "covers": [
-      "https://i.scdn.co/image/ab67616d0000b27391183d69e2a68a13433cc058"
+      "https://i.scdn.co/image/ab67616d0000b27391183d69e2a68a13433cc058",
+      "https://cdn-images.dzcdn.net/images/cover/2d445e25b7506eda52c90db41c8dd99a/1000x1000-000000-80-0-0.jpg"
     ],
     "sources": [
-      "deezer"
+      "deezer",
+      "spotify"
     ],
     "dcUrl": null,
     "spUrl": "https://open.spotify.com/album/7eR9KGlaDt2sROftJuc3FX",
     "mbUrl": null,
-    "editionsMerged": 1
+    "editionsMerged": 2
+  },
+  {
+    "id": "dc-r38625747",
+    "title": "Bolo Unda",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Trashnikov",
+    "date": "2026-10-02",
+    "cover": "https://i.discogs.com/fd3-cRadv8fW8aXgWXsKZ50yvTdPkuitGX7KwytZmxs/rs:fit/g:sm/q:90/h:554/w:554/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjI1/NzQ3LTE3OTEyMjY2/ODctMzg3Ny5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38625747-Trashnikov-Bolo-Unda",
+    "key": "trashnikov|bolo unda",
+    "covers": [
+      "https://i.discogs.com/fd3-cRadv8fW8aXgWXsKZ50yvTdPkuitGX7KwytZmxs/rs:fit/g:sm/q:90/h:554/w:554/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjI1/NzQ3LTE3OTEyMjY2/ODctMzg3Ny5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4PjvAa6LT6FKZyR4ddVDJw"
+  },
+  {
+    "id": "dc-r38948496",
+    "title": "Q.P.N.",
+    "kind": "album",
+    "genre": "Boom Bap",
+    "artist": "Ess Quiss",
+    "date": "2026-10-02",
+    "cover": "https://i.discogs.com/tfXcL1vXpnnHFkUAQ2BqsgQBq5GKuxy155MfuFp5H4U/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTQ4/NDk2LTE3OTM5NTQw/ODgtMzY0NS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38948496-Ess-Quiss-QPN",
+    "key": "ess quiss|q p n",
+    "covers": [
+      "https://i.discogs.com/tfXcL1vXpnnHFkUAQ2BqsgQBq5GKuxy155MfuFp5H4U/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTQ4/NDk2LTE3OTM5NTQw/ODgtMzY0NS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/1Py4bAYQGqdvljJBX3fmBN"
   },
   {
     "id": "dz-1079247132",
@@ -825,6 +1095,54 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-r38519931",
+    "title": "Pills",
+    "kind": "album",
+    "genre": "Boom Bap",
+    "artist": "Suarez",
+    "date": "2026-09-18",
+    "cover": "https://i.discogs.com/wKaX5Qt30Nap6MEWzlFPD0JDF_PryvOV0kA_1EDB4H8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTE5/OTMxLTE3OTAyNjU2/OTUtNDc2Ni5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38519931-Suarez-Pills",
+    "key": "suarez|pills",
+    "covers": [
+      "https://i.discogs.com/wKaX5Qt30Nap6MEWzlFPD0JDF_PryvOV0kA_1EDB4H8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTE5/OTMxLTE3OTAyNjU2/OTUtNDc2Ni5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4mPhjlUETarovKFt4jZLQu"
+  },
+  {
+    "id": "dc-m4351743",
+    "title": "Miria",
+    "kind": "album",
+    "genre": "Rap",
+    "artist": "22simba",
+    "date": "2026-09-17",
+    "cover": "https://i.discogs.com/zLoJxCaiCkVX4fPZg6F8QN_Ik5OCl8FCs8bHoleffow/rs:fit/g:sm/q:90/h:1066/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjI0/MDI1LTE3OTEyMTQ0/ODMtMjIwMy5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38624025-22simba-Miria",
+    "key": "22simba|miria",
+    "covers": [
+      "https://i.discogs.com/zLoJxCaiCkVX4fPZg6F8QN_Ik5OCl8FCs8bHoleffow/rs:fit/g:sm/q:90/h:1066/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjI0/MDI1LTE3OTEyMTQ0/ODMtMjIwMy5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/3vqJiPXRqAfrzRE0EPDXCR"
+  },
+  {
     "id": "dz-1072407652",
     "title": "Strike a Chord",
     "kind": "album",
@@ -857,7 +1175,8 @@
     "source": "musicbrainz",
     "key": "strong al|tales of the eternal kingdom acoustic edit",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/39662735e33c28f06e00dfffc4c6866b/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/39662735e33c28f06e00dfffc4c6866b/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/5eb34b02-ceb2-4cf2-bd1f-971c4e9ff994/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -902,7 +1221,8 @@
     "source": "musicbrainz",
     "key": "drefgold|the summer smasher",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/32b9a61de30ef94231c6f45635f11e93/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/32b9a61de30ef94231c6f45635f11e93/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/dc11edfe-f450-4c33-9a5f-34bea4ebca09/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -1047,6 +1367,30 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-r38372229",
+    "title": "Samuele",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Golya Guzman",
+    "date": "2026-08-21",
+    "cover": "https://i.discogs.com/BbseqH-6o0pA_6l9CHZAENUhrnj6eJiBz7ZXWHHjxiE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mzcy/MjI5LTE3ODg4NzM4/MTctNDMxNS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38372229-Golya-Guzman-Samuele",
+    "key": "golya guzman|samuele",
+    "covers": [
+      "https://i.discogs.com/BbseqH-6o0pA_6l9CHZAENUhrnj6eJiBz7ZXWHHjxiE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mzcy/MjI5LTE3ODg4NzM4/MTctNDMxNS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/2a0L6gRcZlqtwrm2NZfMnO"
+  },
+  {
     "id": "dz-993263021",
     "title": "On and On",
     "kind": "ep",
@@ -1067,6 +1411,30 @@
     "spUrl": null,
     "mbUrl": null,
     "editionsMerged": 1
+  },
+  {
+    "id": "dc-m4372458",
+    "title": "Pluk",
+    "kind": "album",
+    "genre": "Boom Bap",
+    "artist": "Erma",
+    "date": "2026-08-14",
+    "cover": "https://i.discogs.com/9R0KI2hj6Nf_HZFzcXUfI6q8znwZjjmTEIXIY4kCLyE/rs:fit/g:sm/q:90/h:496/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njk3/NDY4LTE3OTE3OTU0/MTQtOTQ1Ny5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38697468-Erma-Pluk",
+    "key": "erma|pluk",
+    "covers": [
+      "https://i.discogs.com/9R0KI2hj6Nf_HZFzcXUfI6q8znwZjjmTEIXIY4kCLyE/rs:fit/g:sm/q:90/h:496/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njk3/NDY4LTE3OTE3OTU0/MTQtOTQ1Ny5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/0jdmWuHQJyKMEpDES48mo6"
   },
   {
     "id": "dz-1047559052",
@@ -1585,7 +1953,8 @@
     "source": "musicbrainz",
     "key": "salmo|bars",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/706dc40cd65e3aa2b43996297617937c/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/706dc40cd65e3aa2b43996297617937c/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/ab166837-15b8-4e6a-aab6-3a823614d440/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -1596,6 +1965,100 @@
     "spUrl": null,
     "mbUrl": "https://musicbrainz.org/release-group/ab166837-15b8-4e6a-aab6-3a823614d440",
     "editionsMerged": 2
+  },
+  {
+    "id": "dc-r38254290",
+    "title": "Stinson Beach Holiday",
+    "kind": "ep",
+    "genre": "Hip Hop",
+    "artist": "Arcobaledo, Nesiam, Big Swords",
+    "date": "2026-07-29",
+    "cover": "https://i.discogs.com/LQKUELq9iBzDO3JDkhuKWa95-MFUnpodJTZCobprDII/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjU0/MjkwLTE3ODc3Mzg3/NDMtOTc4NS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38254290-Arcobaledo-Nesiam-Big-Swords-Stinson-Beach-Holiday",
+    "key": "arcobaledo|stinson beach holiday",
+    "covers": [
+      "https://i.discogs.com/LQKUELq9iBzDO3JDkhuKWa95-MFUnpodJTZCobprDII/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjU0/MjkwLTE3ODc3Mzg3/NDMtOTc4NS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/2dfcM9bDkSLZxFfVGhPHlW"
+  },
+  {
+    "id": "dc-m4342383",
+    "title": "Freestyle",
+    "kind": "album",
+    "genre": "Trap",
+    "artist": "Glocky",
+    "date": "2026-07-24",
+    "cover": "https://i.discogs.com/ftbv_tvsexVmygU2kuo6s-Qgts6YdIMD48wjVLW5DFo/rs:fit/g:sm/q:90/h:464/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDA3/NDA3LTE3ODkxOTYz/NDgtMjA2Ni5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38407407-Glocky-Freestyle",
+    "key": "glocky|freestyle",
+    "covers": [
+      "https://i.discogs.com/ftbv_tvsexVmygU2kuo6s-Qgts6YdIMD48wjVLW5DFo/rs:fit/g:sm/q:90/h:464/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDA3/NDA3LTE3ODkxOTYz/NDgtMjA2Ni5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5mC5671gyxFUnJVLq8RhPm"
+  },
+  {
+    "id": "dc-r38000499",
+    "title": "BARS & ARROWS",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Dj Rogo, Marinskij",
+    "date": "2026-07-24",
+    "cover": "https://i.discogs.com/BqF9UeYmnuIY5PpeDlj1vO90j3xzQakComC92BNjyaY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDAw/NDk5LTE3ODUyNDQ5/OTUtODAxNC5wbmc.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38000499-Dj-Rogo-Marinskij-BARS-ARROWS",
+    "key": "dj rogo|bars arrows",
+    "covers": [
+      "https://i.discogs.com/BqF9UeYmnuIY5PpeDlj1vO90j3xzQakComC92BNjyaY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDAw/NDk5LTE3ODUyNDQ5/OTUtODAxNC5wbmc.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/0xE3ShyDF4YNFlDGXdQIuS"
+  },
+  {
+    "id": "dc-r39060575",
+    "title": "MICHAEL J FLOW",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Waysco",
+    "date": "2026-07-23",
+    "cover": null,
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/39060575-Waysco-MICHAEL-J-FLOW",
+    "key": "waysco|michael j flow",
+    "covers": [],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/3IXpUmwLLkBHZKUZJtwapB"
   },
   {
     "id": "1e6fd49f-7f5c-4728-b886-b1641e211b59",
@@ -1620,6 +2083,30 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-m4363704",
+    "title": "Dal Golfo Degli Angeli",
+    "kind": "album",
+    "genre": "Trap",
+    "artist": "Praci",
+    "date": "2026-07-16",
+    "cover": "https://i.discogs.com/h08g3NVMFwBsSQX_wpdsPvIh-75hAkTaDyW5SZcmCXA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjA2/Mjc3LTE3OTEwNTEw/NDYtMjgzNC5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38606277-Praci-Dal-Golfo-Degli-Angeli",
+    "key": "praci|dal golfo degli angeli",
+    "covers": [
+      "https://i.discogs.com/h08g3NVMFwBsSQX_wpdsPvIh-75hAkTaDyW5SZcmCXA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjA2/Mjc3LTE3OTEwNTEw/NDYtMjgzNC5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/24e7NauzqSalmAygXLcKtY"
+  },
+  {
     "id": "dz-1008391751",
     "title": "Clou",
     "kind": "album",
@@ -1642,6 +2129,30 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-r37914681",
+    "title": "Show Flow Shao",
+    "kind": "album",
+    "genre": "Boom Bap",
+    "artist": "Roz OG",
+    "date": "2026-07-10",
+    "cover": "https://i.discogs.com/vCDnzEFFWYUwI1TMhSCM96juDQZ2X6-CGoFlAppqFP0/rs:fit/g:sm/q:90/h:538/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTE0/NjgxLTE3ODQzOTM2/NDUtNzcwMS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37914681-Roz-OG-Show-Flow-Shao",
+    "key": "roz og|show flow shao",
+    "covers": [
+      "https://i.discogs.com/vCDnzEFFWYUwI1TMhSCM96juDQZ2X6-CGoFlAppqFP0/rs:fit/g:sm/q:90/h:538/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTE0/NjgxLTE3ODQzOTM2/NDUtNzcwMS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6oGOnThG67YBNtRrufMNku"
+  },
+  {
     "id": "83e22274-78be-4246-85a2-9c1fa6b2a34a",
     "title": "MILLION DOLLAR BABE",
     "kind": "album",
@@ -1653,6 +2164,7 @@
     "key": "anna|million dollar babe",
     "covers": [
       "https://cdn-images.dzcdn.net/images/cover/df7ed8fbedfec22c5617b7481eaeed21/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/83e22274-78be-4246-85a2-9c1fa6b2a34a/front-500",
       "https://i.discogs.com/4BC4sRNKzOwT4GuuhqCWozdzgzf9D53I3Pdt8CRanpE/rs:fit/g:sm/q:90/h:464/w:464/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTQ4/MzIwLTE3ODQ3Mzgx/ODItOTAzOS5qcGVn.jpeg"
     ],
     "sources": [
@@ -1677,7 +2189,8 @@
     "source": "musicbrainz",
     "key": "lock|room conversations",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/e56aa05f1713041b103efce4062d9efb/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/e56aa05f1713041b103efce4062d9efb/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/b0619ca9-f7f0-43fc-83a9-8c8731bcca30/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -1688,6 +2201,28 @@
     "spUrl": null,
     "mbUrl": "https://musicbrainz.org/release-group/b0619ca9-f7f0-43fc-83a9-8c8731bcca30",
     "editionsMerged": 2
+  },
+  {
+    "id": "dc-r38746731",
+    "title": "Brother From Another Mother 2",
+    "kind": "ep",
+    "genre": "Hip Hop",
+    "artist": "JayJhona, Zoro (Inversi OTM)",
+    "date": "2026-07-03",
+    "cover": null,
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38746731-JayJhona-Zoro-Inversi-OTM-Brother-From-Another-Mother-2",
+    "key": "jayjhona|brother from another mother 2",
+    "covers": [],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4hnK0J9o8IrueuYUqsaEmr"
   },
   {
     "id": "dz-1007177651",
@@ -1712,6 +2247,30 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-m4132135",
+    "title": "Cercando Il Mio Posto",
+    "kind": "album",
+    "genre": "Boom Bap",
+    "artist": "1 44 9 8",
+    "date": "2026-06-26",
+    "cover": "https://i.discogs.com/QewOgnvC-Xu2sqDsr0zTbCTiq-FlcUppz5fGt8XGkNw/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTAx/MDEzLTE3NzEwNjg2/NjctNjg2OS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/36501013-1-44-9-8-Cercando-Il-Mio-Posto",
+    "key": "1 44 9 8|cercando il mio posto",
+    "covers": [
+      "https://i.discogs.com/QewOgnvC-Xu2sqDsr0zTbCTiq-FlcUppz5fGt8XGkNw/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTAx/MDEzLTE3NzEwNjg2/NjctNjg2OS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/7FKNOMpMbRiYSk9lUc9D6R"
+  },
+  {
     "id": "dz-957059221",
     "title": "As The Moon Flees",
     "kind": "ep",
@@ -1734,6 +2293,78 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-r37990485",
+    "title": "26",
+    "kind": "ep",
+    "genre": "Hip Hop",
+    "artist": "Ele A",
+    "date": "2026-06-25",
+    "cover": "https://i.discogs.com/FZ_hSfMKSazENBHnrasORrf9Z5BZ1il61V5U0VnJqKM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTkw/NDg1LTE3ODUxNDc2/ODAtNjI1MC5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37990485-Ele-A-26",
+    "key": "ele a|26",
+    "covers": [
+      "https://i.discogs.com/FZ_hSfMKSazENBHnrasORrf9Z5BZ1il61V5U0VnJqKM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTkw/NDg1LTE3ODUxNDc2/ODAtNjI1MC5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/67SBrrE0LhCNEJpar5MQ0P"
+  },
+  {
+    "id": "dc-m4280307",
+    "title": "Bang Bang (Including Marcoradi Remixes)",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Dynamix",
+    "date": "2026-06-25",
+    "cover": "https://i.discogs.com/w_5DoA-CPEjdTUG1_vgPfOGjfwPJH5N_tw3bn-zyVFU/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Nzky/NDk0LTE3ODMxNzEx/MDQtNDQ2Ny5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37792494-Dynamix-Bang-Bang-Including-Marcoradi-Remixes",
+    "key": "dynamix|bang bang including marcoradi remixes",
+    "covers": [
+      "https://i.discogs.com/w_5DoA-CPEjdTUG1_vgPfOGjfwPJH5N_tw3bn-zyVFU/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Nzky/NDk0LTE3ODMxNzEx/MDQtNDQ2Ny5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/1NPua2Z433j2KQZHL6Uewp"
+  },
+  {
+    "id": "dc-r38293479",
+    "title": "Il mondo",
+    "kind": "album",
+    "genre": "Boom Bap",
+    "artist": "Crispò",
+    "date": "2026-06-23",
+    "cover": "https://i.discogs.com/wDmdIODr307CEZsJ6y5W0mLL44rb6bffSAJljxU9xKI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjkz/NDc5LTE3ODgxMTIw/ODktMTQ4Ny5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38293479-Crisp%C3%B2-Il-mondo",
+    "key": "crispo|il mondo",
+    "covers": [
+      "https://i.discogs.com/wDmdIODr307CEZsJ6y5W0mLL44rb6bffSAJljxU9xKI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjkz/NDc5LTE3ODgxMTIw/ODktMTQ4Ny5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/15SNFS5kTVRmtECYGqmrZK"
+  },
+  {
     "id": "e7ae3603-2f7f-4897-be47-ed6b94a0904c",
     "title": "The Spring Breaker",
     "kind": "ep",
@@ -1744,7 +2375,8 @@
     "source": "musicbrainz",
     "key": "drefgold|the spring breaker",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/930c008a151ae96359f2da5bbd3b8e77/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/930c008a151ae96359f2da5bbd3b8e77/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/e7ae3603-2f7f-4897-be47-ed6b94a0904c/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -1755,6 +2387,30 @@
     "spUrl": null,
     "mbUrl": "https://musicbrainz.org/release-group/e7ae3603-2f7f-4897-be47-ed6b94a0904c",
     "editionsMerged": 2
+  },
+  {
+    "id": "dc-r38890626",
+    "title": "Millennial",
+    "kind": "album",
+    "genre": "Boom Bap",
+    "artist": "Oyoshe",
+    "date": "2026-06-19",
+    "cover": "https://i.discogs.com/NiunVPfw8oEABiCHBNkNggK45gDGX4bpuLbQIqnwV00/rs:fit/g:sm/q:90/h:559/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODkw/NjI2LTE3OTM0MzMw/MDUtMTkwNS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38890626-Oyoshe-Millennial",
+    "key": "oyoshe|millennial",
+    "covers": [
+      "https://i.discogs.com/NiunVPfw8oEABiCHBNkNggK45gDGX4bpuLbQIqnwV00/rs:fit/g:sm/q:90/h:559/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODkw/NjI2LTE3OTM0MzMw/MDUtMTkwNS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/0dVMmcmZKwZI89pDZux2xB"
   },
   {
     "id": "c943f820-01ad-47a7-953a-a18dee6d1f2a",
@@ -1768,6 +2424,7 @@
     "key": "astro|war",
     "covers": [
       "https://cdn-images.dzcdn.net/images/cover/38f08e4427d1c9fc034f7537553d6f2d/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/c943f820-01ad-47a7-953a-a18dee6d1f2a/front-500",
       "https://i.discogs.com/PBFuHIwRF8Rn0uCfhBNFow4O9V6QYFVlN6AD8g6EzQU/rs:fit/g:sm/q:90/h:329/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTIz/NjU3LTE3OTM3MzEy/OTUtODkxOC5qcGVn.jpeg"
     ],
     "sources": [
@@ -1826,6 +2483,30 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-r37690038",
+    "title": "BAD MODE",
+    "kind": "album",
+    "genre": "Boom Bap",
+    "artist": "Hardfiz",
+    "date": "2026-06-10",
+    "cover": "https://i.discogs.com/0gUmXj8F9VQj37CivlMiwDdalZkyRg2MzE4d8zp_99M/rs:fit/g:sm/q:90/h:552/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njkw/MDM4LTE3ODIxMTg3/ODMtOTU5MC5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37690038-Hardfiz-BAD-MODE",
+    "key": "hardfiz|bad mode",
+    "covers": [
+      "https://i.discogs.com/0gUmXj8F9VQj37CivlMiwDdalZkyRg2MzE4d8zp_99M/rs:fit/g:sm/q:90/h:552/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njkw/MDM4LTE3ODIxMTg3/ODMtOTU5MC5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5FuPxY3sdpqza1lekemNOE"
+  },
+  {
     "id": "b2746ee0-3495-4220-a9e8-2cb5be1eacc9",
     "title": "A Sigh of You",
     "kind": "ep",
@@ -1836,7 +2517,8 @@
     "source": "musicbrainz",
     "key": "lock|a sigh of you",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/9df4fbc06f22ec308ee595729eeb9b83/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/9df4fbc06f22ec308ee595729eeb9b83/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/b2746ee0-3495-4220-a9e8-2cb5be1eacc9/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -1847,6 +2529,54 @@
     "spUrl": null,
     "mbUrl": "https://musicbrainz.org/release-group/b2746ee0-3495-4220-a9e8-2cb5be1eacc9",
     "editionsMerged": 2
+  },
+  {
+    "id": "dc-m4417071",
+    "title": "Guglielmo Calmo",
+    "kind": "ep",
+    "genre": "Rap",
+    "artist": "Nesiam, Dj Rogo",
+    "date": "2026-06-05",
+    "cover": "https://i.discogs.com/Fy1BAIhZl_wohTC-J89HDMSBmSmM8sT1qEi6oJq8pOY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTIz/NjQyLTE3OTU0MzI4/MDgtMjA4Ny5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/39123642-Nesiam-Dj-Rogo-Guglielmo-Calmo",
+    "key": "nesiam|guglielmo calmo",
+    "covers": [
+      "https://i.discogs.com/Fy1BAIhZl_wohTC-J89HDMSBmSmM8sT1qEi6oJq8pOY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTIz/NjQyLTE3OTU0MzI4/MDgtMjA4Ny5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6LuMquXRkweiPU4mJa7y0u"
+  },
+  {
+    "id": "dc-r38280030",
+    "title": "Risveglio",
+    "kind": "album",
+    "genre": "Boom Bap",
+    "artist": "Crispò",
+    "date": "2026-06-05",
+    "cover": "https://i.discogs.com/QSR21Dq2_Dysi03q2d86RZOMZfY0_8_ymSTIF3PymUo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjgw/MDMwLTE3ODc5ODY2/MzUtNTM4Ny5wbmc.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38280030-Crisp%C3%B2-Risveglio",
+    "key": "crispo|risveglio",
+    "covers": [
+      "https://i.discogs.com/QSR21Dq2_Dysi03q2d86RZOMZfY0_8_ymSTIF3PymUo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjgw/MDMwLTE3ODc5ODY2/MzUtNTM4Ny5wbmc.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4VjzE6S83PW44QBpdlnry7"
   },
   {
     "id": "dz-989247931",
@@ -1893,6 +2623,76 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-m4267029",
+    "title": "Kamikaze",
+    "kind": "album",
+    "genre": "Rap",
+    "artist": "DJ Skizo",
+    "date": "2026-05-29",
+    "cover": "https://i.discogs.com/FBMtn3Xosjm0VadRJdyqeFqjsf4bHAoP3tvgkWhFYqw/rs:fit/g:sm/q:90/h:413/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzE1/NDI0LTE3ODIzODY5/ODUtNDYwMi5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37715424-DJ-Skizo-Kamikaze",
+    "key": "dj skizo|kamikaze",
+    "covers": [
+      "https://i.discogs.com/FBMtn3Xosjm0VadRJdyqeFqjsf4bHAoP3tvgkWhFYqw/rs:fit/g:sm/q:90/h:413/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzE1/NDI0LTE3ODIzODY5/ODUtNDYwMi5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/0tu0fjCh5JmI2pxUVKCF8g"
+  },
+  {
+    "id": "dc-r37571304",
+    "title": "Lounge Music",
+    "kind": "album",
+    "genre": "Trap",
+    "artist": "YD Frost, YD Teddy",
+    "date": "2026-05-29",
+    "cover": null,
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37571304-YD-Frost-YD-Teddy-Lounge-Music",
+    "key": "yd frost|lounge music",
+    "covers": [],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5aVWqLmy2pzgI0OYfwefKs"
+  },
+  {
+    "id": "dc-m4269396",
+    "title": "Essenza",
+    "kind": "album",
+    "genre": "Trap",
+    "artist": "Lilcr",
+    "date": "2026-05-29",
+    "cover": "https://i.discogs.com/XC7TUlOm4YtlrmYNjTmQp-vaylHokepoav7BQKLkmUU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzE1/MjgwLTE3ODIzODgw/NjMtNjQ3OC5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37715280-Lilcr-Essenza",
+    "key": "lilcr|essenza",
+    "covers": [
+      "https://i.discogs.com/XC7TUlOm4YtlrmYNjTmQp-vaylHokepoav7BQKLkmUU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzE1/MjgwLTE3ODIzODgw/NjMtNjQ3OC5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6UlVnp8EMYNMPrBfEZzu5E"
+  },
+  {
     "id": "8c57f426-5002-4d61-a292-2ef7d1f591f9",
     "title": "MM, Vol. 5",
     "kind": "mixtape",
@@ -1904,6 +2704,7 @@
     "key": "madman|mm vol 5",
     "covers": [
       "https://cdn-images.dzcdn.net/images/cover/f7ce5da891b557c139ef36689abd6276/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/8c57f426-5002-4d61-a292-2ef7d1f591f9/front-500",
       "https://i.discogs.com/9ei8d9i8TFxOGF673Z2u6V7Z6kgSWqCmbnCYe73rh1s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDc1/NDg3LTE3ODAwNTM0/MDctNzQxNS5qcGVn.jpeg"
     ],
     "sources": [
@@ -1940,6 +2741,30 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-r37689942",
+    "title": "PAURA",
+    "kind": "album",
+    "genre": "Rap",
+    "artist": "Mervin",
+    "date": "2026-05-27",
+    "cover": "https://i.discogs.com/4sq9kGg_BUtfzMiJkOD9KnPC6EQqDyTCm6w1-lWeeS8/rs:fit/g:sm/q:90/h:504/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njg5/OTQyLTE3ODIxMTgw/NDQtMjIwMS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37689942-Mervin-PAURA",
+    "key": "mervin|paura",
+    "covers": [
+      "https://i.discogs.com/4sq9kGg_BUtfzMiJkOD9KnPC6EQqDyTCm6w1-lWeeS8/rs:fit/g:sm/q:90/h:504/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njg5/OTQyLTE3ODIxMTgw/NDQtMjIwMS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6Loerj1jXKUK0BiBbjiZgf"
+  },
+  {
     "id": "dz-1026051932",
     "title": "Digital Dusk",
     "kind": "album",
@@ -1960,6 +2785,30 @@
     "spUrl": null,
     "mbUrl": null,
     "editionsMerged": 1
+  },
+  {
+    "id": "dc-r37767804",
+    "title": "Mikkel",
+    "kind": "album",
+    "genre": "Rap",
+    "artist": "Mudimbi",
+    "date": "2026-05-25",
+    "cover": "https://i.discogs.com/W76HjG5rBUorqJpemI1pYgowU_1r7_hMvOsezj1D2EA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzY3/ODA0LTE3ODI5MTU2/MzItNzQzNi5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37767804-Mudimbi-Mikkel",
+    "key": "mudimbi|mikkel",
+    "covers": [
+      "https://i.discogs.com/W76HjG5rBUorqJpemI1pYgowU_1r7_hMvOsezj1D2EA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzY3/ODA0LTE3ODI5MTU2/MzItNzQzNi5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/53Awecv1NPgfAfhbfirExf"
   },
   {
     "id": "04338d0c-f497-432a-a3bb-ca392e284b62",
@@ -1995,6 +2844,7 @@
     "key": "vegas jones|chic nisello 2",
     "covers": [
       "https://cdn-images.dzcdn.net/images/cover/67fdec0a82905bd770137bcf66b996ce/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/b57eefa7-cbe8-4cfc-82be-801ed00cfca2/front-500",
       "https://i.discogs.com/TEN4SAxk-4Yt7KUY5mcAnEHo4hCmx8l055oFioW7Mkc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTMz/OTEyLTE3ODA1ODEx/NTItNDI4NS5qcGVn.jpeg"
     ],
     "sources": [
@@ -2077,6 +2927,222 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-r37637301",
+    "title": "Fase Rem",
+    "kind": "album",
+    "genre": "Rap",
+    "artist": "Leon Faun",
+    "date": "2026-05-22",
+    "cover": "https://i.discogs.com/V7d3mpGAFEWT72CqGBwse_pXdp71qYB6BYlsdQTuVyY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjM3/MzAxLTE3ODE1NTQ4/MDgtNDc0OS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37637301-Leon-Faun-Fase-Rem",
+    "key": "leon faun|fase rem",
+    "covers": [
+      "https://i.discogs.com/V7d3mpGAFEWT72CqGBwse_pXdp71qYB6BYlsdQTuVyY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjM3/MzAxLTE3ODE1NTQ4/MDgtNDc0OS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/0LDn7OMMabHJsk9BtvtWNg"
+  },
+  {
+    "id": "dc-r38373135",
+    "title": "Glitter Ep",
+    "kind": "ep",
+    "genre": "Hip Hop",
+    "artist": "Glitter Boy",
+    "date": "2026-05-22",
+    "cover": "https://i.discogs.com/FjUtzk7TTXOYDZIlSa4HAToEKwQEVtVg3PhRDISouas/rs:fit/g:sm/q:90/h:424/w:431/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mzcz/MTM1LTE3ODg4Nzk0/NjYtNzI1Ni5wbmc.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38373135-Glitter-Boy-Glitter-Ep",
+    "key": "glitter boy|glitter",
+    "covers": [
+      "https://i.discogs.com/FjUtzk7TTXOYDZIlSa4HAToEKwQEVtVg3PhRDISouas/rs:fit/g:sm/q:90/h:424/w:431/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mzcz/MTM1LTE3ODg4Nzk0/NjYtNzI1Ni5wbmc.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/1sBcUfr7XA6MOdgXFxATNX"
+  },
+  {
+    "id": "dc-r37578501",
+    "title": "Next Generation Grooves (Vol.1)",
+    "kind": "ep",
+    "genre": "Hip Hop",
+    "artist": "Tazio Aprile",
+    "date": "2026-05-22",
+    "cover": "https://i.discogs.com/irWvd4T1pVp59YrXnnHlQXz1Ma-8f0_zFZYlCKwLWNQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTc4/NTAxLTE3ODA5OTIw/NDUtNzQwNS5wbmc.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37578501-Tazio-Aprile-Next-Generation-Grooves-Vol1",
+    "key": "tazio aprile|next generation grooves vol 1",
+    "covers": [
+      "https://i.discogs.com/irWvd4T1pVp59YrXnnHlQXz1Ma-8f0_zFZYlCKwLWNQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTc4/NTAxLTE3ODA5OTIw/NDUtNzQwNS5wbmc.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/00RqHhTOqWci65AZBUGtp5"
+  },
+  {
+    "id": "dc-m4417077",
+    "title": "EVERY REAPER HAS HIS BLADE",
+    "kind": "album",
+    "genre": "Rap",
+    "artist": "The Grxm Reaper, Big Swords",
+    "date": "2026-05-21",
+    "cover": "https://i.discogs.com/OH3ABGu_HJd1k08HiQOUlCjEzMDd0evReQDYDnFbFWY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDcz/NzU5LTE3ODYwMDc2/MDktMzg5NS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38073759-The-Grxm-Reaper-Big-Swords-EVERY-REAPER-HAS-HIS-BLADE",
+    "key": "the grxm reaper|every reaper has his blade",
+    "covers": [
+      "https://i.discogs.com/OH3ABGu_HJd1k08HiQOUlCjEzMDd0evReQDYDnFbFWY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDcz/NzU5LTE3ODYwMDc2/MDktMzg5NS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/2oU2L60BaP8lbpHX6kLH1c"
+  },
+  {
+    "id": "dc-r38922364",
+    "title": "N Profeta",
+    "kind": "album",
+    "genre": "Boom Bap",
+    "artist": "Ganji Killah, Biga",
+    "date": "2026-05-20",
+    "cover": "https://i.discogs.com/CDhBmDNcuvm-fTbfBLOfgZxqEqvrvE5fDl0_LI5GBmA/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTIy/MzY0LTE3OTM3MjEz/NjAtODczNC5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38922364-Ganji-Killah-Biga-N-Profeta",
+    "key": "ganji killah|n profeta",
+    "covers": [
+      "https://i.discogs.com/CDhBmDNcuvm-fTbfBLOfgZxqEqvrvE5fDl0_LI5GBmA/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTIy/MzY0LTE3OTM3MjEz/NjAtODczNC5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4ciEqWJTKizpyhvGva6eAT"
+  },
+  {
+    "id": "dc-r38690484",
+    "title": "Geometria Delle Rose",
+    "kind": "ep",
+    "genre": "Hip Hop",
+    "artist": "Pepe Nocciola, Karlino Princip* & novenove",
+    "date": "2026-05-15",
+    "cover": "https://i.discogs.com/KubwetwZtHxOOILIoc9X2tA2284IZ0Vxos-VKNwPkxY/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njkw/NDg0LTE3OTE3MzEx/NjYtMzgzNi5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38690484-Pepe-Nocciola-Karlino-Princip-novenove-Geometria-Delle-Rose",
+    "key": "pepe nocciola|geometria delle rose",
+    "covers": [
+      "https://i.discogs.com/KubwetwZtHxOOILIoc9X2tA2284IZ0Vxos-VKNwPkxY/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njkw/NDg0LTE3OTE3MzEx/NjYtMzgzNi5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/49udKJU2WZGRLdvJvloD5K"
+  },
+  {
+    "id": "dc-r37377105",
+    "title": "Moonshiners",
+    "kind": "album",
+    "genre": "Rap",
+    "artist": "Pessimo 17, Sick Budd",
+    "date": "2026-05-15",
+    "cover": "https://i.discogs.com/HWQQscRYqb78GUl4j-ycmIbsePasT1gwr8T8BIG2Tw4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzc3/MTA1LTE3NzkxMjYx/NTgtNzE1OS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37377105-Pessimo-17-Sick-Budd-Moonshiners",
+    "key": "pessimo 17|moonshiners",
+    "covers": [
+      "https://i.discogs.com/HWQQscRYqb78GUl4j-ycmIbsePasT1gwr8T8BIG2Tw4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzc3/MTA1LTE3NzkxMjYx/NTgtNzE1OS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6MSARweV6Kq1wfSvfcR9mF"
+  },
+  {
+    "id": "dc-r39021140",
+    "title": "Disgusto. Splendore. Coglione.",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Antonovvi*",
+    "date": "2026-05-15",
+    "cover": "https://i.discogs.com/6bbF-dAJVPDd6aoV-MiWs70fvyVSSS3JQesiqRJAnyk/rs:fit/g:sm/q:90/h:544/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDIx/MTQwLTE3OTQ1ODA2/MDktMTI4Ny5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/39021140-Antonovvi-Disgusto-Splendore-Coglione",
+    "key": "antonovvi|disgusto splendore coglione",
+    "covers": [
+      "https://i.discogs.com/6bbF-dAJVPDd6aoV-MiWs70fvyVSSS3JQesiqRJAnyk/rs:fit/g:sm/q:90/h:544/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDIx/MTQwLTE3OTQ1ODA2/MDktMTI4Ny5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/62nJoG8oG1A8xAZgfoV8SI"
+  },
+  {
+    "id": "dc-r38492550",
+    "title": "²GeeeeKED",
+    "kind": "ep",
+    "genre": "Trap",
+    "artist": "Pitta",
+    "date": "2026-05-15",
+    "cover": "https://i.discogs.com/H15qzkr6G3Hq1ajf-H1PkQK5sUthMmknYcsri4yrTH0/rs:fit/g:sm/q:90/h:800/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDky/NTUwLTE3OTAwMDkx/ODUtMzk5OS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38492550-Pitta-%C2%B2GeeeeKED",
+    "key": "pitta|geeeeked",
+    "covers": [
+      "https://i.discogs.com/H15qzkr6G3Hq1ajf-H1PkQK5sUthMmknYcsri4yrTH0/rs:fit/g:sm/q:90/h:800/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDky/NTUwLTE3OTAwMDkx/ODUtMzk5OS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/2F3INNy442zZb28Nxb8klD"
+  },
+  {
     "id": "3dd562d3-c369-4dd3-9084-0724bb55f750",
     "title": "Anatomia di uno schianto prolungato",
     "kind": "album",
@@ -2088,6 +3154,7 @@
     "key": "willie peyote|anatomia di uno schianto prolungato",
     "covers": [
       "https://cdn-images.dzcdn.net/images/cover/28f25ca58f2a5c29e61d4edb062b4819/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/3dd562d3-c369-4dd3-9084-0724bb55f750/front-500",
       "https://i.discogs.com/bHbKvXXaGooU9PH8hxpppxqgt5nmRHQu6wxGTuKWMZw/rs:fit/g:sm/q:90/h:447/w:447/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzE4/NDg0LTE3ODI0MTAx/NzUtODQ0OC5qcGVn.jpeg"
     ],
     "sources": [
@@ -2102,6 +3169,30 @@
     "editionsMerged": 3
   },
   {
+    "id": "dc-r37437210",
+    "title": "Welcome To My Mind",
+    "kind": "album",
+    "genre": "Rap",
+    "artist": "Michele Maria 'The Thunderous Magician' Cuccovillo",
+    "date": "2026-05-11",
+    "cover": "https://i.discogs.com/xT4u6G6LaQWPa3Y7qAyqk3g3-ZgZw5nrAG_bSi0h1pY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDM3/MjEwLTE3Nzk3MDQx/MzctNjg3OC5wbmc.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37437210-Michele-Maria-The-Thunderous-Magician-Cuccovillo-Welcome-To-My-Mind",
+    "key": "michele maria the thunderous magician cuccovillo|welcome to my mind",
+    "covers": [
+      "https://i.discogs.com/xT4u6G6LaQWPa3Y7qAyqk3g3-ZgZw5nrAG_bSi0h1pY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDM3/MjEwLTE3Nzk3MDQx/MzctNjg3OC5wbmc.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/2jwvN36pf2cPbkS9kyW3lv"
+  },
+  {
     "id": "b6dce27f-9ac8-433f-bf22-101466d7beae",
     "title": "STATO DI COSCIENZA",
     "kind": "album",
@@ -2113,6 +3204,7 @@
     "key": "jesto|stato di coscienza",
     "covers": [
       "https://cdn-images.dzcdn.net/images/cover/11eba6fed8b5997ae2f0a12ef48e6953/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/b6dce27f-9ac8-433f-bf22-101466d7beae/front-500",
       "https://i.discogs.com/2X9ODACSZzEv9SJAR-lpkGW1E3yMtHBLy9lU8Z3KHbk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mjgz/OTIyLTE3NzgyNDQ3/NzktNjcxMi5qcGVn.jpeg"
     ],
     "sources": [
@@ -2149,6 +3241,126 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-m4219956",
+    "title": "Santissimo",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Sayf",
+    "date": "2026-05-08",
+    "cover": "https://i.discogs.com/ExwTmdT8Dr1JImxdnx55-4BiEVqV1KvnxX4x4IMRFgY/rs:fit/g:sm/q:90/h:462/w:462/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTA4/MTk5LTE3ODAzNDY1/MjAtMjUwNi5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37508199-Sayf-Santissimo",
+    "key": "sayf|santissimo",
+    "covers": [
+      "https://i.discogs.com/ExwTmdT8Dr1JImxdnx55-4BiEVqV1KvnxX4x4IMRFgY/rs:fit/g:sm/q:90/h:462/w:462/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTA4/MTk5LTE3ODAzNDY1/MjAtMjUwNi5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/1Ae6gXqLMBVZxaXvwuEUu2"
+  },
+  {
+    "id": "dc-r38181888",
+    "title": "Vaniglia e Zenzero",
+    "kind": "album",
+    "genre": "Trap",
+    "artist": "Yele",
+    "date": "2026-05-08",
+    "cover": "https://i.discogs.com/Vxya2oqVu3_43LR3dM3tR-MF2adfGd2_aw3PznWiJK8/rs:fit/g:sm/q:90/h:615/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTgx/ODg4LTE3ODcwNTI1/OTQtMTM2OS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38181888-Yele-Vaniglia-e-Zenzero",
+    "key": "yele|vaniglia e zenzero",
+    "covers": [
+      "https://i.discogs.com/Vxya2oqVu3_43LR3dM3tR-MF2adfGd2_aw3PznWiJK8/rs:fit/g:sm/q:90/h:615/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTgx/ODg4LTE3ODcwNTI1/OTQtMTM2OS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5RNR1XK9EasaOU1QUXAQgY"
+  },
+  {
+    "id": "dc-r37312158",
+    "title": "Clean",
+    "kind": "ep",
+    "genre": "Rap",
+    "artist": "Nepho Rogodentro, Carlito Shak3",
+    "date": "2026-05-08",
+    "cover": "https://i.discogs.com/iWn5yZPlJ0u503_quIZXl80K7ZnT0G9L1ytb5_5LhuA/rs:fit/g:sm/q:90/h:536/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzEy/MTU4LTE3Nzg1MjAz/NTQtNzQxNC5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37312158-Nepho-Rogodentro-Carlito-Shak3-Clean",
+    "key": "nepho rogodentro|clean",
+    "covers": [
+      "https://i.discogs.com/iWn5yZPlJ0u503_quIZXl80K7ZnT0G9L1ytb5_5LhuA/rs:fit/g:sm/q:90/h:536/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzEy/MTU4LTE3Nzg1MjAz/NTQtNzQxNC5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6PfK87ediCWJmehGLNhtm3"
+  },
+  {
+    "id": "dc-m4239549",
+    "title": "Non È Solo Swag",
+    "kind": "album",
+    "genre": "Trap",
+    "artist": "Diss Gacha",
+    "date": "2026-05-08",
+    "cover": "https://i.discogs.com/Ef1pPyhl2sv5by0v15JBQI-DqGFuIASvJ3tLDbVbouk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDcw/MjAxLTE3ODAwNjY0/MTMtNTM5Ny5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37470201-Diss-Gacha-Non-%C3%88-Solo-Swag",
+    "key": "diss gacha|non e solo swag",
+    "covers": [
+      "https://i.discogs.com/Ef1pPyhl2sv5by0v15JBQI-DqGFuIASvJ3tLDbVbouk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDcw/MjAxLTE3ODAwNjY0/MTMtNTM5Ny5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6356ZaNIgo1AzeDEjUpvLT"
+  },
+  {
+    "id": "dc-r37987698",
+    "title": "Palude",
+    "kind": "album",
+    "genre": "Rap",
+    "artist": "Blue Virus",
+    "date": "2026-05-08",
+    "cover": "https://i.discogs.com/_mzqSnScCI20Zij4YCds86mzHPAJal6SnGOQ1Ctt2Vc/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTg3/Njk4LTE3ODUxMDk2/MjgtMjAxMS5wbmc.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37987698-Blue-Virus-Palude",
+    "key": "blue virus|palude",
+    "covers": [
+      "https://i.discogs.com/_mzqSnScCI20Zij4YCds86mzHPAJal6SnGOQ1Ctt2Vc/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTg3/Njk4LTE3ODUxMDk2/MjgtMjAxMS5wbmc.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5hnMFZ8UqLwmS9a0TOkoMC"
+  },
+  {
     "id": "dz-960690431",
     "title": "IO",
     "kind": "album",
@@ -2169,6 +3381,30 @@
     "spUrl": null,
     "mbUrl": null,
     "editionsMerged": 1
+  },
+  {
+    "id": "dc-r38073066",
+    "title": "Mantra del mentre",
+    "kind": "album",
+    "genre": "Rap",
+    "artist": "STAPERA",
+    "date": "2026-05-04",
+    "cover": "https://i.discogs.com/BFFmZguTwNHG8afTH-l1tcSBSdnZRVEpvvDn3MblPxg/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDcz/MDY2LTE3ODU5OTkz/MzQtMzU5NC5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38073066-STAPERA-Mantra-del-mentre",
+    "key": "stapera|mantra del mentre",
+    "covers": [
+      "https://i.discogs.com/BFFmZguTwNHG8afTH-l1tcSBSdnZRVEpvvDn3MblPxg/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDcz/MDY2LTE3ODU5OTkz/MzQtMzU5NC5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/42RiBRxHTc8oJrVwIZ7wIB"
   },
   {
     "id": "dz-973563461",
@@ -2203,7 +3439,8 @@
     "source": "musicbrainz",
     "key": "joejoe|pov",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/3986bfc6c57ecedbd77a755fb245b152/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/3986bfc6c57ecedbd77a755fb245b152/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/142ef1ff-a500-4905-8f36-9ea71b5ff045/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -2284,6 +3521,30 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-r37561965",
+    "title": "Chimera",
+    "kind": "ep",
+    "genre": "Hip Hop",
+    "artist": "William Pascal",
+    "date": "2026-04-17",
+    "cover": "https://i.discogs.com/ebbGffc8guwcvPXj6vkhnrsxbxYUYvufqUZqFOUy35c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTYx/OTY1LTE3ODA4MzU5/NDAtNjg1MC5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37561965-William-Pascal-Chimera",
+    "key": "william pascal|chimera",
+    "covers": [
+      "https://i.discogs.com/ebbGffc8guwcvPXj6vkhnrsxbxYUYvufqUZqFOUy35c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTYx/OTY1LTE3ODA4MzU5/NDAtNjg1MC5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4QODJWzElBa7Osfd5bhVMJ"
+  },
+  {
     "id": "cdd54fea-ba02-4c16-8419-7a62a8f12b49",
     "title": "DISINCANTO",
     "kind": "album",
@@ -2295,6 +3556,7 @@
     "key": "madame|disincanto",
     "covers": [
       "https://cdn-images.dzcdn.net/images/cover/3ef91d24649be6698d62654bb9ea0855/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/cdd54fea-ba02-4c16-8419-7a62a8f12b49/front-500",
       "https://i.discogs.com/Zkd5EJuVRXDKiszKg6hH4kU0lg3QAshz6pdeTNaqEb0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDk0/NDIxLTE3NzY0NDQ1/MzEtNzg0NC5qcGVn.jpeg"
     ],
     "sources": [
@@ -2309,6 +3571,30 @@
     "editionsMerged": 3
   },
   {
+    "id": "dc-m4268463",
+    "title": "Mattone",
+    "kind": "album",
+    "genre": "Trap",
+    "artist": "Over Lapa",
+    "date": "2026-04-16",
+    "cover": "https://i.discogs.com/9qkUQBZAScLV2TA4lGptLsTfc8KTv0d31O9nqrdKG7Q/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjUz/NTczLTE3ODE3OTgx/MTgtODUxMy5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37653573-Over-Lapa-Mattone",
+    "key": "over lapa|mattone",
+    "covers": [
+      "https://i.discogs.com/9qkUQBZAScLV2TA4lGptLsTfc8KTv0d31O9nqrdKG7Q/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjUz/NTczLTE3ODE3OTgx/MTgtODUxMy5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/0CsSp5EBVxqrWEnyLGExBy"
+  },
+  {
     "id": "b5bb95ad-992c-4769-a6d4-6c08f368c8c7",
     "title": "The Essence of Time",
     "kind": "album",
@@ -2319,7 +3605,8 @@
     "source": "musicbrainz",
     "key": "strong al|the essence of time",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/49bc06b36aeef2d484b4ae294f8b16c9/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/49bc06b36aeef2d484b4ae294f8b16c9/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/b5bb95ad-992c-4769-a6d4-6c08f368c8c7/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -2330,6 +3617,78 @@
     "spUrl": null,
     "mbUrl": "https://musicbrainz.org/release-group/b5bb95ad-992c-4769-a6d4-6c08f368c8c7",
     "editionsMerged": 2
+  },
+  {
+    "id": "dc-m4307793",
+    "title": "TRUVATURA",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Toni Zeno",
+    "date": "2026-04-10",
+    "cover": "https://i.discogs.com/nEtk4aUuOkwK76yYg2eKFDyZq4SltWfPDICFFDmOKLo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDY5/MzQzLTE3ODU5NTA2/NDMtMTQyNy5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38069343-Toni-Zeno-TRUVATURA",
+    "key": "toni zeno|truvatura",
+    "covers": [
+      "https://i.discogs.com/nEtk4aUuOkwK76yYg2eKFDyZq4SltWfPDICFFDmOKLo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDY5/MzQzLTE3ODU5NTA2/NDMtMTQyNy5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5SrVnWuZyPd73i07k8XRUR"
+  },
+  {
+    "id": "dc-m4193151",
+    "title": "Vangelo",
+    "kind": "album",
+    "genre": "Trap",
+    "artist": "Shiva",
+    "date": "2026-04-10",
+    "cover": "https://i.discogs.com/6DO85UIyAL35SYuzPOzyTdeD7jFGtQzzLVEUA8QsEW0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjE3/ODMyLTE3Nzc1ODI4/OTUtOTgwMy5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37217832-Shiva-Vangelo",
+    "key": "shiva|vangelo",
+    "covers": [
+      "https://i.discogs.com/6DO85UIyAL35SYuzPOzyTdeD7jFGtQzzLVEUA8QsEW0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjE3/ODMyLTE3Nzc1ODI4/OTUtOTgwMy5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/3OI4ZPSU2lDzrv4Vpvlb6e"
+  },
+  {
+    "id": "dc-r38747340",
+    "title": "No Ice",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Maskk",
+    "date": "2026-04-10",
+    "cover": "https://i.discogs.com/kU0Bfw4X0y3u9-eZony9fa6Y1dqxpQzF2n2vSteqZMU/rs:fit/g:sm/q:90/h:622/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NzQ3/MzQwLTE3OTIyNDIz/NjYtNTY1NC5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38747340-Maskk-No-Ice",
+    "key": "maskk|no ice",
+    "covers": [
+      "https://i.discogs.com/kU0Bfw4X0y3u9-eZony9fa6Y1dqxpQzF2n2vSteqZMU/rs:fit/g:sm/q:90/h:622/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NzQ3/MzQwLTE3OTIyNDIz/NjYtNTY1NC5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4RYgGtPXRyztXqllcqnQVV"
   },
   {
     "id": "dz-993223981",
@@ -2387,6 +3746,7 @@
     "key": "rancore|tarek da colorare",
     "covers": [
       "https://cdn-images.dzcdn.net/images/cover/672e1b90a079e8a0d98d15f8480c6c63/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/672ba1d4-7fd1-4511-aa4d-343e1611a5c3/front-500",
       "https://i.discogs.com/AeLmDIS2rqdZFgqqQ_NpFRS9Aiv8BdToY5Rv3iEViO4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDE3/MDYwLTE3NzU3Njc4/MTEtNjI2OS5wbmc.jpeg"
     ],
     "sources": [
@@ -2423,6 +3783,30 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-r38381700",
+    "title": "Non Lasciar Morire La Giornata",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Golya Guzman & Han",
+    "date": "2026-04-03",
+    "cover": "https://i.discogs.com/-8KHj_ooSnUbafbZLQ7fV0ybGC-zY53zbSFzNR8i250/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mzgx/NzAwLTE3ODg5NTYx/NzgtMzQwMy5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38381700-Golya-Guzman-Han-Non-Lasciar-Morire-La-Giornata",
+    "key": "golya guzman|non lasciar morire la giornata",
+    "covers": [
+      "https://i.discogs.com/-8KHj_ooSnUbafbZLQ7fV0ybGC-zY53zbSFzNR8i250/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mzgx/NzAwLTE3ODg5NTYx/NzgtMzQwMy5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6X7q6RYRrtoOxeOUudhqK0"
+  },
+  {
     "id": "5a3d060b-0122-4969-aa57-3f1c2786567e",
     "title": "Si riparano ricordi",
     "kind": "album",
@@ -2433,7 +3817,8 @@
     "source": "musicbrainz",
     "key": "piotta|si riparano ricordi",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/1261aa7079d980c4d256716c92b6aa08/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/1261aa7079d980c4d256716c92b6aa08/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/5a3d060b-0122-4969-aa57-3f1c2786567e/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -2468,6 +3853,54 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-m4178565",
+    "title": "Morendo Ad Occhi Aperti",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Promessa",
+    "date": "2026-03-27",
+    "cover": "https://i.discogs.com/HpmhWw9krFrYpTQXkZDJ_KPRpN5YCnLKqkbao0e9nQY/rs:fit/g:sm/q:90/h:800/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTAx/OTE0LTE3NzQ2OTU3/NjctMTYyNy5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/36901914-Promessa-Morendo-Ad-Occhi-Aperti",
+    "key": "promessa|morendo ad occhi aperti",
+    "covers": [
+      "https://i.discogs.com/HpmhWw9krFrYpTQXkZDJ_KPRpN5YCnLKqkbao0e9nQY/rs:fit/g:sm/q:90/h:800/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTAx/OTE0LTE3NzQ2OTU3/NjctMTYyNy5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/7JsrGfQsV5IU3ayj6AOESB"
+  },
+  {
+    "id": "dc-r39004481",
+    "title": "Maldivita: Brokenboy",
+    "kind": "album",
+    "genre": "Rap",
+    "artist": "Plant",
+    "date": "2026-03-27",
+    "cover": "https://i.discogs.com/Crd3sbigCRSXWgpoLJrGFiJj6P0ASnzvc0UTXzHsR6k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDA0/NDgxLTE3OTQ0Mjg5/NzctNDkwMy5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/39004481-Plant-Maldivita-Brokenboy",
+    "key": "plant|maldivita brokenboy",
+    "covers": [
+      "https://i.discogs.com/Crd3sbigCRSXWgpoLJrGFiJj6P0ASnzvc0UTXzHsR6k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDA0/NDgxLTE3OTQ0Mjg5/NzctNDkwMy5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/2rblwVBC1OxfUZXPYHt9O0"
+  },
+  {
     "id": "3ba57115-56bd-4090-acea-e4dd3ec3dd19",
     "title": "MALAVITA",
     "kind": "album",
@@ -2479,6 +3912,7 @@
     "key": "niko pandetta|malavita",
     "covers": [
       "https://cdn-images.dzcdn.net/images/cover/1006ba48938fb62a5e1e7452017b1d7b/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/3ba57115-56bd-4090-acea-e4dd3ec3dd19/front-500",
       "https://i.discogs.com/BlKMBnp8Ld099w1jfLmy7UGhl9QN1ASLHHq-u0h8RIU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTQ5/MTA3LTE3NzUxMTI1/ODEtNDQ1MS5qcGVn.jpeg"
     ],
     "sources": [
@@ -2491,6 +3925,30 @@
     "spUrl": null,
     "mbUrl": "https://musicbrainz.org/release-group/3ba57115-56bd-4090-acea-e4dd3ec3dd19",
     "editionsMerged": 3
+  },
+  {
+    "id": "dc-r37217553",
+    "title": "Esemplari",
+    "kind": "album",
+    "genre": "Rap",
+    "artist": "Kazawi, Pepe Nocciola, Biga",
+    "date": "2026-03-26",
+    "cover": "https://i.discogs.com/R1698u-9KWBCbBKS1IfTsej2vrJRVGZ3vFg1GAue5PE/rs:fit/g:sm/q:90/h:533/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjE3/NTUzLTE3Nzc1Nzk2/MDYtOTg5NS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37217553-Kazawi-Pepe-Nocciola-Biga-Esemplari",
+    "key": "kazawi|esemplari",
+    "covers": [
+      "https://i.discogs.com/R1698u-9KWBCbBKS1IfTsej2vrJRVGZ3vFg1GAue5PE/rs:fit/g:sm/q:90/h:533/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjE3/NTUzLTE3Nzc1Nzk2/MDYtOTg5NS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/1SztERNuePQTuk9DWasuv0"
   },
   {
     "id": "dz-931734391",
@@ -2526,6 +3984,7 @@
     "key": "nayt|io individuo",
     "covers": [
       "https://cdn-images.dzcdn.net/images/cover/28ee4d658910ad3189cb8ac3c22c48dc/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/d9585c4a-d329-40fb-b717-865b7fdccb9e/front-500",
       "https://i.discogs.com/S0MxWTsHI8RYTAWrJaL7UTXPUSuXlSF7Q6A7WL_MPV4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODQw/MTY5LTE3NzQyNjk1/ODktMzQyMS5qcGVn.jpeg"
     ],
     "sources": [
@@ -2540,6 +3999,78 @@
     "editionsMerged": 3
   },
   {
+    "id": "dc-r37017603",
+    "title": "Mitridate 2",
+    "kind": "album",
+    "genre": "Rap",
+    "artist": "Axos",
+    "date": "2026-03-20",
+    "cover": "https://i.discogs.com/u2H__1BA7Kkdq61A1dszXIySNsKlOpUS0izCLKisVfU/rs:fit/g:sm/q:90/h:357/w:354/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDE3/NjAzLTE3NzU3MzMw/ODctNjYzNi5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37017603-Axos-Mitridate-2",
+    "key": "axos|mitridate 2",
+    "covers": [
+      "https://i.discogs.com/u2H__1BA7Kkdq61A1dszXIySNsKlOpUS0izCLKisVfU/rs:fit/g:sm/q:90/h:357/w:354/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDE3/NjAzLTE3NzU3MzMw/ODctNjYzNi5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4Eiiy6UMGChl5TS26QCpT3"
+  },
+  {
+    "id": "dc-r37161861",
+    "title": "Crash Out",
+    "kind": "album",
+    "genre": "Trap",
+    "artist": "Aira",
+    "date": "2026-03-20",
+    "cover": "https://i.discogs.com/WGFGhB6bihkr7IuNoJkJMiAd02JPs_MgB_A6M5kGvdM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTYx/ODYxLTE3NzcwNDc1/MDUtNTY5MC5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37161861-Aira-Crash-Out",
+    "key": "aira|crash out",
+    "covers": [
+      "https://i.discogs.com/WGFGhB6bihkr7IuNoJkJMiAd02JPs_MgB_A6M5kGvdM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTYx/ODYxLTE3NzcwNDc1/MDUtNTY5MC5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/2OSYIvhAF22cJtRFSLEr6g"
+  },
+  {
+    "id": "dc-r36850126",
+    "title": "Back Again",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Smile in progress CRU",
+    "date": "2026-03-20",
+    "cover": "https://i.discogs.com/fRFXqzqJdrXvUib-T9rPnBWc6OsMs5miplK3DeYVLNE/rs:fit/g:sm/q:90/h:630/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODUw/MTI2LTE3NzQyMTk1/MDgtNDA1Mi5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/36850126-Smile-in-progress-CRU-Back-Again",
+    "key": "smile in progress cru|back again",
+    "covers": [
+      "https://i.discogs.com/fRFXqzqJdrXvUib-T9rPnBWc6OsMs5miplK3DeYVLNE/rs:fit/g:sm/q:90/h:630/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODUw/MTI2LTE3NzQyMTk1/MDgtNDA1Mi5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5ad7mprab2oVd7nTPV4TFL"
+  },
+  {
     "id": "723923d0-33c9-41ce-83ab-eda9f5802195",
     "title": "Agonia",
     "kind": "album",
@@ -2550,7 +4081,8 @@
     "source": "musicbrainz",
     "key": "chiello|agonia",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/9cf3e874a250b3974bcec1c2f6150cf7/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/9cf3e874a250b3974bcec1c2f6150cf7/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/723923d0-33c9-41ce-83ab-eda9f5802195/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -2595,7 +4127,8 @@
     "source": "musicbrainz",
     "key": "tony effe|crack musica ii",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/3769badfca4a646d569cfe116531c7ca/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/3769badfca4a646d569cfe116531c7ca/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/f9ac738e-0a7b-444c-ad4c-d6db5b599e5f/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -2608,6 +4141,30 @@
     "editionsMerged": 2
   },
   {
+    "id": "dc-r36845734",
+    "title": "VT3SOR",
+    "kind": "album",
+    "genre": "Trap",
+    "artist": "Vaz Tè",
+    "date": "2026-03-13",
+    "cover": "https://i.discogs.com/h0eKyxu7KyQo6lB2cEp4HP1jyngtUJ2DAQrk6ZB1S8M/rs:fit/g:sm/q:90/h:564/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODQ1/NzM0LTE3NzQxODQ5/ODAtNzAxNS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/36845734-Vaz-T%C3%A8-VT3SOR",
+    "key": "vaz te|vt3sor",
+    "covers": [
+      "https://i.discogs.com/h0eKyxu7KyQo6lB2cEp4HP1jyngtUJ2DAQrk6ZB1S8M/rs:fit/g:sm/q:90/h:564/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODQ1/NzM0LTE3NzQxODQ5/ODAtNzAxNS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/55QEon5ZPCIoRdKn2q54iI"
+  },
+  {
     "id": "513d5f2e-7497-4129-ab80-87293a5439d4",
     "title": "Finding My Way",
     "kind": "ep",
@@ -2618,7 +4175,8 @@
     "source": "musicbrainz",
     "key": "unwind project|finding my way",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/74207724b8ea7f43c997d13ce0972e5e/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/74207724b8ea7f43c997d13ce0972e5e/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/513d5f2e-7497-4129-ab80-87293a5439d4/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -2641,7 +4199,8 @@
     "source": "musicbrainz",
     "key": "blanco|ma",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/9c187dd65e9435f4ab7fc77d0d02dbb0/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/9c187dd65e9435f4ab7fc77d0d02dbb0/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/ae1f3d9a-4410-49b0-98d5-33d87ed55c86/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -2664,7 +4223,8 @@
     "source": "musicbrainz",
     "key": "tylerdurdan|secondo",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/497e230fb88530f9a552873639d62de9/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/497e230fb88530f9a552873639d62de9/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/a8fd2b5f-d97a-42c1-9ac6-1cd71c4cef5a/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -2687,7 +4247,8 @@
     "source": "musicbrainz",
     "key": "lda|poesie clandestine",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/64c146b61ed0af812d561012e6e44d1a/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/64c146b61ed0af812d561012e6e44d1a/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/2a356e53-0552-46fc-afaf-18b018507403/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -2698,6 +4259,30 @@
     "spUrl": null,
     "mbUrl": "https://musicbrainz.org/release-group/2a356e53-0552-46fc-afaf-18b018507403",
     "editionsMerged": 2
+  },
+  {
+    "id": "dc-m4190271",
+    "title": "La Migliore Stagione",
+    "kind": "album",
+    "genre": "Rap",
+    "artist": "Claver Gold",
+    "date": "2026-03-06",
+    "cover": "https://i.discogs.com/L1gloJkp8yDS62sscouMlMqa6XyJjSsmp8u-L4PPRLQ/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDE3/NzIwLTE3NzU3MzQw/OTgtMjM4Ny5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37017720-Claver-Gold-La-Migliore-Stagione",
+    "key": "claver gold|la migliore stagione",
+    "covers": [
+      "https://i.discogs.com/L1gloJkp8yDS62sscouMlMqa6XyJjSsmp8u-L4PPRLQ/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDE3/NzIwLTE3NzU3MzQw/OTgtMjM4Ny5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6Fn8UnTIOM12LpLniQA4wq"
   },
   {
     "id": "dz-928231711",
@@ -2742,6 +4327,54 @@
     "spUrl": null,
     "mbUrl": null,
     "editionsMerged": 1
+  },
+  {
+    "id": "dc-m4164460",
+    "title": "Varenne",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Comma Uno",
+    "date": "2026-02-27",
+    "cover": "https://i.discogs.com/DSBXIkjd0UtZIMP7XWYgUQ0PKwnNx-HooqtJRfSDcpk/rs:fit/g:sm/q:90/h:390/w:387/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzg4/MjkzLTE3NzM2NTg2/NjUtNjg2OC5wbmc.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/36788293-Comma-Uno-Varenne",
+    "key": "comma uno|varenne",
+    "covers": [
+      "https://i.discogs.com/DSBXIkjd0UtZIMP7XWYgUQ0PKwnNx-HooqtJRfSDcpk/rs:fit/g:sm/q:90/h:390/w:387/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzg4/MjkzLTE3NzM2NTg2/NjUtNjg2OC5wbmc.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4za0n2JRKGLyvK1nNcXjaf"
+  },
+  {
+    "id": "dc-r37739313",
+    "title": "Ghosting",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Artura",
+    "date": "2026-02-27",
+    "cover": "https://i.discogs.com/zQbTeGr_RMjad7NB90SrQ3EIBf9oSkDxUVVnszpBAro/rs:fit/g:sm/q:90/h:552/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzM5/MzEzLTE3ODI3MTA0/NDItNTQ3Mi5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37739313-Artura-Ghosting",
+    "key": "artura|ghosting",
+    "covers": [
+      "https://i.discogs.com/zQbTeGr_RMjad7NB90SrQ3EIBf9oSkDxUVVnszpBAro/rs:fit/g:sm/q:90/h:552/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzM5/MzEzLTE3ODI3MTA0/NDItNTQ3Mi5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/1QGXWCX2wriyaa9a1HH7yD"
   },
   {
     "id": "dz-922354901",
@@ -2810,6 +4443,102 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-m4355619",
+    "title": "Pensieri Cattivi",
+    "kind": "album",
+    "genre": "Trap",
+    "artist": "Macello",
+    "date": "2026-02-20",
+    "cover": "https://i.discogs.com/fzBxUIuK_n9tFShDyliybgCHLmvCdcSo6HEvklKmzN8/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTI1/MTcwLTE3NzQ4ODU5/NjAtNjMyNS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/36925170-Macello-Pensieri-Cattivi",
+    "key": "macello|pensieri cattivi",
+    "covers": [
+      "https://i.discogs.com/fzBxUIuK_n9tFShDyliybgCHLmvCdcSo6HEvklKmzN8/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTI1/MTcwLTE3NzQ4ODU5/NjAtNjMyNS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5SCrMyqREI1Qybkqp7HxoP"
+  },
+  {
+    "id": "dc-m4144093",
+    "title": "Mario III",
+    "kind": "album",
+    "genre": "Trap",
+    "artist": "Low-Red",
+    "date": "2026-02-20",
+    "cover": "https://i.discogs.com/qGZ-cgIK7R26I4zdi5m-gmdGZVzX_mAvjH-IwTxkVtU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTYw/NzkxLTE3NzE1OTkw/NjgtNzU2Ni5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/36560791-Low-Red-Mario-III",
+    "key": "low red|mario iii",
+    "covers": [
+      "https://i.discogs.com/qGZ-cgIK7R26I4zdi5m-gmdGZVzX_mAvjH-IwTxkVtU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTYw/NzkxLTE3NzE1OTkw/NjgtNzU2Ni5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/7aAe08RqsSDaQrcAjbqWLX"
+  },
+  {
+    "id": "dc-r36942153",
+    "title": "Fondazione Strada",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Vacca, Inoki",
+    "date": "2026-02-20",
+    "cover": "https://i.discogs.com/hBYEQIEZvJMfB5lWg5mA0XjmGQw4EoJ2S6FFHoCJf54/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTQy/MTUzLTE3NzUwNDcw/NDQtNjIzMS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/36942153-Vacca-Inoki-Fondazione-Strada",
+    "key": "vacca|fondazione strada",
+    "covers": [
+      "https://i.discogs.com/hBYEQIEZvJMfB5lWg5mA0XjmGQw4EoJ2S6FFHoCJf54/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTQy/MTUzLTE3NzUwNDcw/NDQtNjIzMS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5BJ1RaQg0t5LAvGWXMirvw"
+  },
+  {
+    "id": "dc-r37049985",
+    "title": "Hammon Cinematic Universe",
+    "kind": "album",
+    "genre": "Trap",
+    "artist": "Hammon",
+    "date": "2026-02-18",
+    "cover": "https://i.discogs.com/mO5lbHrevEMLDEMq4ot_ZL8AQj5NYEOIkrctWb7SOiE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDQ5/OTg1LTE3NzYwMjYz/NzUtOTM5OC5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37049985-Hammon-Hammon-Cinematic-Universe",
+    "key": "hammon|hammon cinematic universe",
+    "covers": [
+      "https://i.discogs.com/mO5lbHrevEMLDEMq4ot_ZL8AQj5NYEOIkrctWb7SOiE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDQ5/OTg1LTE3NzYwMjYz/NzUtOTM5OC5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/1G78R0t23G6BgIFkAL1wfr"
+  },
+  {
     "id": "40211897-1075-4702-96b2-b485eb1a10ca",
     "title": "4u Ep",
     "kind": "ep",
@@ -2821,6 +4550,7 @@
     "key": "capo plaza|4u",
     "covers": [
       "https://cdn-images.dzcdn.net/images/cover/8052db85b38cdc903df4582bfb2a8c0b/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/40211897-1075-4702-96b2-b485eb1a10ca/front-500",
       "https://i.discogs.com/F0UU7NrNwO0rSS7vcW0xUuNhmAzg6Hkf1yun-QcL1_M/rs:fit/g:sm/q:90/h:576/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDky/ODM4LTE3NzA5OTk2/NjUtNDk5Mi5qcGVn.jpeg"
     ],
     "sources": [
@@ -2845,7 +4575,8 @@
     "source": "musicbrainz",
     "key": "sick luke|shaytan",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/0a8e3069b384e4f7136fedd514e43bb4/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/0a8e3069b384e4f7136fedd514e43bb4/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/cdc35509-5af3-4728-8a4f-e3125193d8d4/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -2880,6 +4611,28 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-m4138114",
+    "title": "King Of Dark",
+    "kind": "album",
+    "genre": "Trap",
+    "artist": "Pyrex",
+    "date": "2026-02-13",
+    "cover": null,
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/36591919-Pyrex-King-Of-Dark",
+    "key": "pyrex|king of dark",
+    "covers": [],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4oJZFEKPVLVViFlG5VnAhN"
+  },
+  {
     "id": "87fe9c6f-8dfd-4aea-8f38-773b6fd7bbde",
     "title": "Olympia",
     "kind": "ep",
@@ -2890,7 +4643,8 @@
     "source": "musicbrainz",
     "key": "roberto cacciapaglia|olympia",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/f72b35f3d50935f54d692b727af31cf8/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/f72b35f3d50935f54d692b727af31cf8/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/87fe9c6f-8dfd-4aea-8f38-773b6fd7bbde/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -2901,6 +4655,76 @@
     "spUrl": null,
     "mbUrl": "https://musicbrainz.org/release-group/87fe9c6f-8dfd-4aea-8f38-773b6fd7bbde",
     "editionsMerged": 2
+  },
+  {
+    "id": "dc-r36782461",
+    "title": "Portrait Of Blue",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Marco Palmieri",
+    "date": "2026-02-05",
+    "cover": "https://i.discogs.com/L7MK4D5xG7V0m8u7vPUGsnAaTSZ_Ewe43vp0DL9Gy1E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzgy/NDYxLTE3NzM1OTcy/NjYtNTY2OS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/36782461-Marco-Palmieri-Portrait-Of-Blue",
+    "key": "marco palmieri|portrait of blue",
+    "covers": [
+      "https://i.discogs.com/L7MK4D5xG7V0m8u7vPUGsnAaTSZ_Ewe43vp0DL9Gy1E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzgy/NDYxLTE3NzM1OTcy/NjYtNTY2OS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/5TMzHZaHUOp7MO2JMq8bzU"
+  },
+  {
+    "id": "dc-m4115446",
+    "title": "Anche Gli Eroi Muoiono",
+    "kind": "album",
+    "genre": "Trap",
+    "artist": "Kid Yugi",
+    "date": "2026-01-30",
+    "cover": "https://i.discogs.com/X3m97wqsqid5FcbPcWTZtsP9ChxRWePkbZuKmieCx60/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDg1/NTk5LTE3NzA5MzIx/NDYtNzg0Ni5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/36485599-Kid-Yugi-Anche-Gli-Eroi-Muoiono",
+    "key": "kid yugi|anche gli eroi muoiono",
+    "covers": [
+      "https://i.discogs.com/X3m97wqsqid5FcbPcWTZtsP9ChxRWePkbZuKmieCx60/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDg1/NTk5LTE3NzA5MzIx/NDYtNzg0Ni5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/1wLqf8qoqJumSAvXTTSYsh"
+  },
+  {
+    "id": "dc-r36412213",
+    "title": "Floema",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Faer",
+    "date": "2026-01-30",
+    "cover": null,
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/36412213-Faer-Floema",
+    "key": "faer|floema",
+    "covers": [],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/3R97Dopu5hY3dHLPTyaWDV"
   },
   {
     "id": "dz-873053802",
@@ -3189,6 +5013,30 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-r38072991",
+    "title": "Hourglass",
+    "kind": "album",
+    "genre": "Rap",
+    "artist": "STAPERA",
+    "date": "2026-01-27",
+    "cover": "https://i.discogs.com/aOzhJyrLR6kEdUNlejg5JINHQVpylA3Aio5277PlkpQ/rs:fit/g:sm/q:90/h:521/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDcy/OTkxLTE3ODU5OTg3/MTMtMjMwMC5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/38072991-STAPERA-Hourglass",
+    "key": "stapera|hourglass",
+    "covers": [
+      "https://i.discogs.com/aOzhJyrLR6kEdUNlejg5JINHQVpylA3Aio5277PlkpQ/rs:fit/g:sm/q:90/h:521/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDcy/OTkxLTE3ODU5OTg3/MTMtMjMwMC5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4xmCnSef41RDjHVrL7Sqm5"
+  },
+  {
     "id": "dz-892103642",
     "title": "underlab protocols",
     "kind": "album",
@@ -3209,6 +5057,30 @@
     "spUrl": null,
     "mbUrl": null,
     "editionsMerged": 1
+  },
+  {
+    "id": "dc-r36618520",
+    "title": "Madre Rabbia",
+    "kind": "album",
+    "genre": "Boom Bap",
+    "artist": "Michael Sorriso, Roy Zen",
+    "date": "2026-01-23",
+    "cover": "https://i.discogs.com/lccTulzHG54GYOFAQLHL939JvzKde8ucj2eUErFxlAM/rs:fit/g:sm/q:90/h:522/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjE4/NTIwLTE3NzIxMTQ0/OTAtMjcxNy5wbmc.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/36618520-Michael-Sorriso-Roy-Zen-Madre-Rabbia",
+    "key": "michael sorriso|madre rabbia",
+    "covers": [
+      "https://i.discogs.com/lccTulzHG54GYOFAQLHL939JvzKde8ucj2eUErFxlAM/rs:fit/g:sm/q:90/h:522/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjE4/NTIwLTE3NzIxMTQ0/OTAtMjcxNy5wbmc.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/3EskcwLvKSMEd30hJHPceW"
   },
   {
     "id": "dz-818578991",
@@ -3233,6 +5105,30 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-m4146607",
+    "title": "La Cura, In Nome Di Miria",
+    "kind": "ep",
+    "genre": "Rap",
+    "artist": "22simba",
+    "date": "2026-01-22",
+    "cover": "https://i.discogs.com/KfLV6qEq9N2YGQD-YxMCAOhYpPYXgGQHSx_kMsyk0so/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjI3/NTc0LTE3NzI1NDc5/ODQtMTkxOC5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/36627574-22simba-La-Cura-In-Nome-Di-Miria",
+    "key": "22simba|la cura in nome di miria",
+    "covers": [
+      "https://i.discogs.com/KfLV6qEq9N2YGQD-YxMCAOhYpPYXgGQHSx_kMsyk0so/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjI3/NTc0LTE3NzI1NDc5/ODQtMTkxOC5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/2jbeoamHqIQwfQuzKuDo7s"
+  },
+  {
     "id": "47d724bf-ac4e-4cf4-9467-d7f85e31b5a2",
     "title": "Milano docet",
     "kind": "album",
@@ -3243,7 +5139,8 @@
     "source": "musicbrainz",
     "key": "bassi maestro|milano docet",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/ecbd576c7534959087170271c7df1f02/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/ecbd576c7534959087170271c7df1f02/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/47d724bf-ac4e-4cf4-9467-d7f85e31b5a2/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -3278,6 +5175,102 @@
     "editionsMerged": 1
   },
   {
+    "id": "dc-m4110712",
+    "title": "Milano Docet",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Armani Doc, Bassi Maestro",
+    "date": "2026-01-16",
+    "cover": "https://i.discogs.com/eckipywcZjiwCwy6mEftULdcaMn4qtM1eeugpkpVG6o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MzE0/MjU0LTE3NzAwMzI4/ODctODU4Ni5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/36314254-Armani-Doc-Bassi-Maestro-Milano-Docet",
+    "key": "armani doc|milano docet",
+    "covers": [
+      "https://i.discogs.com/eckipywcZjiwCwy6mEftULdcaMn4qtM1eeugpkpVG6o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MzE0/MjU0LTE3NzAwMzI4/ODctODU4Ni5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/0fcpty63ePPqtCKKD9CP17"
+  },
+  {
+    "id": "dc-r37698261",
+    "title": "Martini 'N Soda",
+    "kind": "album",
+    "genre": "Boom Bap",
+    "artist": "Pablito",
+    "date": "2026-01-16",
+    "cover": "https://i.discogs.com/v5t0EH-25Ojh63J3TPavq4FTg0SL0uiqHsGbD5EJe2Q/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njk4/MjYxLTE3ODIyMDI2/OTctMzEwMC5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37698261-Pablito-Martini-N-Soda",
+    "key": "pablito|martini n soda",
+    "covers": [
+      "https://i.discogs.com/v5t0EH-25Ojh63J3TPavq4FTg0SL0uiqHsGbD5EJe2Q/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njk4/MjYxLTE3ODIyMDI2/OTctMzEwMC5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/79HCOieztRPNWt4LYoMetX"
+  },
+  {
+    "id": "dc-r36748195",
+    "title": "ARROGANZA MERIDIONALE",
+    "kind": "album",
+    "genre": "Boom Bap",
+    "artist": "Mark The Red",
+    "date": "2026-01-16",
+    "cover": "https://i.discogs.com/_aALn__Mn2Eez5gDan2_NdBCNaQ_KqCb1L7x1uTxjTk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzQ4/MTk1LTE3NzMyODIy/MzYtMzA5My5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/36748195-Mark-The-Red-ARROGANZA-MERIDIONALE",
+    "key": "mark the red|arroganza meridionale",
+    "covers": [
+      "https://i.discogs.com/_aALn__Mn2Eez5gDan2_NdBCNaQ_KqCb1L7x1uTxjTk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzQ4/MTk1LTE3NzMyODIy/MzYtMzA5My5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/7HX630otsyDFqzagcg8rKo"
+  },
+  {
+    "id": "dc-r37112943",
+    "title": "JUDAS",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Alessandro Petacca",
+    "date": "2026-01-16",
+    "cover": "https://i.discogs.com/tGMZbuOu7pDK4Tzw0OHgGEzHfgE0IEGvmnip4HYdCmc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTEy/OTQzLTE3NzY1OTM1/MzUtNDc3MS5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/37112943-Alessandro-Petacca-JUDAS",
+    "key": "alessandro petacca|judas",
+    "covers": [
+      "https://i.discogs.com/tGMZbuOu7pDK4Tzw0OHgGEzHfgE0IEGvmnip4HYdCmc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTEy/OTQzLTE3NzY1OTM1/MzUtNDc3MS5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/6I7oLaHXOX9i0O8PH1uSN5"
+  },
+  {
     "id": "dz-892254802",
     "title": "gentle moon",
     "kind": "ep",
@@ -3310,7 +5303,8 @@
     "source": "musicbrainz",
     "key": "gue|fastlife 5 audio luxury",
     "covers": [
-      "https://cdn-images.dzcdn.net/images/cover/5ce31246d4b9b848ee2e7c1a09afa91d/1000x1000-000000-80-0-0.jpg"
+      "https://cdn-images.dzcdn.net/images/cover/5ce31246d4b9b848ee2e7c1a09afa91d/1000x1000-000000-80-0-0.jpg",
+      "https://coverartarchive.org/release-group/0b53f757-2bbc-4576-b38b-05bd285c78aa/front-500"
     ],
     "sources": [
       "musicbrainz",
@@ -3344,6 +5338,30 @@
     "spUrl": null,
     "mbUrl": null,
     "editionsMerged": 1
+  },
+  {
+    "id": "dc-r36741352",
+    "title": "LIMITLESS",
+    "kind": "album",
+    "genre": "Trap",
+    "artist": "Fashion Forty",
+    "date": "2026-01-09",
+    "cover": "https://i.discogs.com/4L7CAfCQOGamKDi8MWlG3U-IFcGCKSjNCv2IB9JA16o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzQx/MzUyLTE3NzMyMjY0/NjktODkzMy5qcGVn.jpeg",
+    "source": "discogs",
+    "dcUrl": "https://www.discogs.com/release/36741352-Fashion-Forty-LIMITLESS",
+    "key": "fashion forty|limitless",
+    "covers": [
+      "https://i.discogs.com/4L7CAfCQOGamKDi8MWlG3U-IFcGCKSjNCv2IB9JA16o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzQx/MzUyLTE3NzMyMjY0/NjktODkzMy5qcGVn.jpeg"
+    ],
+    "sources": [
+      "discogs"
+    ],
+    "dzUrl": null,
+    "spUrl": null,
+    "mbUrl": null,
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/3KMc2fY6MgdjJ9OOR8NFP7"
   },
   {
     "id": "dz-925622541",
@@ -3390,18 +5408,18 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-m4132135",
-    "title": "Cercando Il Mio Posto",
+    "id": "dc-m4087405",
+    "title": "Trauma",
     "kind": "album",
-    "genre": "Boom Bap",
-    "artist": "1 44 9 8",
-    "date": "2026",
-    "cover": "https://i.discogs.com/QewOgnvC-Xu2sqDsr0zTbCTiq-FlcUppz5fGt8XGkNw/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTAx/MDEzLTE3NzEwNjg2/NjctNjg2OS5qcGVn.jpeg",
+    "genre": "Trap",
+    "artist": "Tony Boy",
+    "date": "2026-01-02",
+    "cover": "https://i.discogs.com/WiOWHgnrNNExWER381dhCreF1rnDuxP-y2YZoKM6ZcU/rs:fit/g:sm/q:90/h:633/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDky/OTY4LTE3Njk1MzEy/MzYtMjI5NS5qcGVn.jpeg",
     "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/36501013-1-44-9-8-Cercando-Il-Mio-Posto",
-    "key": "1 44 9 8|cercando il mio posto",
+    "dcUrl": "https://www.discogs.com/release/36092968-Tony-Boy-Trauma",
+    "key": "tony boy|trauma",
     "covers": [
-      "https://i.discogs.com/QewOgnvC-Xu2sqDsr0zTbCTiq-FlcUppz5fGt8XGkNw/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTAx/MDEzLTE3NzEwNjg2/NjctNjg2OS5qcGVn.jpeg"
+      "https://i.discogs.com/WiOWHgnrNNExWER381dhCreF1rnDuxP-y2YZoKM6ZcU/rs:fit/g:sm/q:90/h:633/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDky/OTY4LTE3Njk1MzEy/MzYtMjI5NS5qcGVn.jpeg"
     ],
     "sources": [
       "discogs"
@@ -3409,7 +5427,9 @@
     "dzUrl": null,
     "spUrl": null,
     "mbUrl": null,
-    "editionsMerged": 1
+    "editionsMerged": 1,
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/09xCJhx72yNShO44mjQgF9"
   },
   {
     "id": "dc-m4173370",
@@ -3456,70 +5476,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-m4164460",
-    "title": "Varenne",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Comma Uno",
-    "date": "2026",
-    "cover": "https://i.discogs.com/DSBXIkjd0UtZIMP7XWYgUQ0PKwnNx-HooqtJRfSDcpk/rs:fit/g:sm/q:90/h:390/w:387/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzg4/MjkzLTE3NzM2NTg2/NjUtNjg2OC5wbmc.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/36788293-Comma-Uno-Varenne",
-    "key": "comma uno|varenne",
-    "covers": [
-      "https://i.discogs.com/DSBXIkjd0UtZIMP7XWYgUQ0PKwnNx-HooqtJRfSDcpk/rs:fit/g:sm/q:90/h:390/w:387/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzg4/MjkzLTE3NzM2NTg2/NjUtNjg2OC5wbmc.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4138114",
-    "title": "King Of Dark",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "Pyrex",
-    "date": "2026",
-    "cover": null,
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/36591919-Pyrex-King-Of-Dark",
-    "key": "pyrex|king of dark",
-    "covers": [],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4400036",
-    "title": "Islanders Veri",
-    "kind": "album",
-    "genre": "Rap",
-    "artist": "Sa Razza",
-    "date": "2026",
-    "cover": "https://i.discogs.com/HrhlDQO18FukSdaI5bSFOXA_5Xjh_wCubf_zqc4zaxI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTU2/ODQxLTE3OTQwMTEw/NzUtNzkzMi5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38956841-Sa-Razza-Islanders-Veri",
-    "key": "sa razza|islanders veri",
-    "covers": [
-      "https://i.discogs.com/HrhlDQO18FukSdaI5bSFOXA_5Xjh_wCubf_zqc4zaxI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTU2/ODQxLTE3OTQwMTEw/NzUtNzkzMi5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-m4314615",
     "title": "AREA CANI",
     "kind": "album",
@@ -3532,72 +5488,6 @@
     "key": "liffe 2|area cani",
     "covers": [
       "https://i.discogs.com/yVyPjxYoRfJRm5C4TK1SaPunP-9aq7C2MjF5reDiimw/rs:fit/g:sm/q:90/h:550/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTY0/MTgyLTE3ODA4NTE3/OTQtNDMyMy5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4267029",
-    "title": "Kamikaze",
-    "kind": "album",
-    "genre": "Rap",
-    "artist": "DJ Skizo",
-    "date": "2026",
-    "cover": "https://i.discogs.com/FBMtn3Xosjm0VadRJdyqeFqjsf4bHAoP3tvgkWhFYqw/rs:fit/g:sm/q:90/h:413/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzE1/NDI0LTE3ODIzODY5/ODUtNDYwMi5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37715424-DJ-Skizo-Kamikaze",
-    "key": "dj skizo|kamikaze",
-    "covers": [
-      "https://i.discogs.com/FBMtn3Xosjm0VadRJdyqeFqjsf4bHAoP3tvgkWhFYqw/rs:fit/g:sm/q:90/h:413/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzE1/NDI0LTE3ODIzODY5/ODUtNDYwMi5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4417071",
-    "title": "Guglielmo Calmo",
-    "kind": "ep",
-    "genre": "Rap",
-    "artist": "Nesiam, Dj Rogo",
-    "date": "2026",
-    "cover": "https://i.discogs.com/Fy1BAIhZl_wohTC-J89HDMSBmSmM8sT1qEi6oJq8pOY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTIz/NjQyLTE3OTU0MzI4/MDgtMjA4Ny5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/39123642-Nesiam-Dj-Rogo-Guglielmo-Calmo",
-    "key": "nesiam|guglielmo calmo",
-    "covers": [
-      "https://i.discogs.com/Fy1BAIhZl_wohTC-J89HDMSBmSmM8sT1qEi6oJq8pOY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTIz/NjQyLTE3OTU0MzI4/MDgtMjA4Ny5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4190271",
-    "title": "La Migliore Stagione",
-    "kind": "album",
-    "genre": "Rap",
-    "artist": "Claver Gold",
-    "date": "2026",
-    "cover": "https://i.discogs.com/L1gloJkp8yDS62sscouMlMqa6XyJjSsmp8u-L4PPRLQ/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDE3/NzIwLTE3NzU3MzQw/OTgtMjM4Ny5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37017720-Claver-Gold-La-Migliore-Stagione",
-    "key": "claver gold|la migliore stagione",
-    "covers": [
-      "https://i.discogs.com/L1gloJkp8yDS62sscouMlMqa6XyJjSsmp8u-L4PPRLQ/rs:fit/g:sm/q:90/h:610/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDE3/NzIwLTE3NzU3MzQw/OTgtMjM4Ny5qcGVn.jpeg"
     ],
     "sources": [
       "discogs"
@@ -3652,226 +5542,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-r37689942",
-    "title": "PAURA",
-    "kind": "album",
-    "genre": "Rap",
-    "artist": "Mervin",
-    "date": "2026",
-    "cover": "https://i.discogs.com/4sq9kGg_BUtfzMiJkOD9KnPC6EQqDyTCm6w1-lWeeS8/rs:fit/g:sm/q:90/h:504/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njg5/OTQyLTE3ODIxMTgw/NDQtMjIwMS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37689942-Mervin-PAURA",
-    "key": "mervin|paura",
-    "covers": [
-      "https://i.discogs.com/4sq9kGg_BUtfzMiJkOD9KnPC6EQqDyTCm6w1-lWeeS8/rs:fit/g:sm/q:90/h:504/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njg5/OTQyLTE3ODIxMTgw/NDQtMjIwMS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4146607",
-    "title": "La Cura, In Nome Di Miria",
-    "kind": "ep",
-    "genre": "Rap",
-    "artist": "22simba",
-    "date": "2026",
-    "cover": "https://i.discogs.com/KfLV6qEq9N2YGQD-YxMCAOhYpPYXgGQHSx_kMsyk0so/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjI3/NTc0LTE3NzI1NDc5/ODQtMTkxOC5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/36627574-22simba-La-Cura-In-Nome-Di-Miria",
-    "key": "22simba|la cura in nome di miria",
-    "covers": [
-      "https://i.discogs.com/KfLV6qEq9N2YGQD-YxMCAOhYpPYXgGQHSx_kMsyk0so/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjI3/NTc0LTE3NzI1NDc5/ODQtMTkxOC5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r38690484",
-    "title": "Geometria Delle Rose",
-    "kind": "ep",
-    "genre": "Hip Hop",
-    "artist": "Pepe Nocciola, Karlino Princip* & novenove",
-    "date": "2026",
-    "cover": "https://i.discogs.com/KubwetwZtHxOOILIoc9X2tA2284IZ0Vxos-VKNwPkxY/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njkw/NDg0LTE3OTE3MzEx/NjYtMzgzNi5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38690484-Pepe-Nocciola-Karlino-Princip-novenove-Geometria-Delle-Rose",
-    "key": "pepe nocciola|geometria delle rose",
-    "covers": [
-      "https://i.discogs.com/KubwetwZtHxOOILIoc9X2tA2284IZ0Vxos-VKNwPkxY/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njkw/NDg0LTE3OTE3MzEx/NjYtMzgzNi5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r36618520",
-    "title": "Madre Rabbia",
-    "kind": "album",
-    "genre": "Boom Bap",
-    "artist": "Michael Sorriso, Roy Zen",
-    "date": "2026",
-    "cover": "https://i.discogs.com/lccTulzHG54GYOFAQLHL939JvzKde8ucj2eUErFxlAM/rs:fit/g:sm/q:90/h:522/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjE4/NTIwLTE3NzIxMTQ0/OTAtMjcxNy5wbmc.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/36618520-Michael-Sorriso-Roy-Zen-Madre-Rabbia",
-    "key": "michael sorriso|madre rabbia",
-    "covers": [
-      "https://i.discogs.com/lccTulzHG54GYOFAQLHL939JvzKde8ucj2eUErFxlAM/rs:fit/g:sm/q:90/h:522/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjE4/NTIwLTE3NzIxMTQ0/OTAtMjcxNy5wbmc.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4115446",
-    "title": "Anche Gli Eroi Muoiono",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "Kid Yugi",
-    "date": "2026",
-    "cover": "https://i.discogs.com/X3m97wqsqid5FcbPcWTZtsP9ChxRWePkbZuKmieCx60/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDg1/NTk5LTE3NzA5MzIx/NDYtNzg0Ni5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/36485599-Kid-Yugi-Anche-Gli-Eroi-Muoiono",
-    "key": "kid yugi|anche gli eroi muoiono",
-    "covers": [
-      "https://i.discogs.com/X3m97wqsqid5FcbPcWTZtsP9ChxRWePkbZuKmieCx60/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDg1/NTk5LTE3NzA5MzIx/NDYtNzg0Ni5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4351743",
-    "title": "Miria",
-    "kind": "album",
-    "genre": "Rap",
-    "artist": "22simba",
-    "date": "2026",
-    "cover": "https://i.discogs.com/zLoJxCaiCkVX4fPZg6F8QN_Ik5OCl8FCs8bHoleffow/rs:fit/g:sm/q:90/h:1066/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjI0/MDI1LTE3OTEyMTQ0/ODMtMjIwMy5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38624025-22simba-Miria",
-    "key": "22simba|miria",
-    "covers": [
-      "https://i.discogs.com/zLoJxCaiCkVX4fPZg6F8QN_Ik5OCl8FCs8bHoleffow/rs:fit/g:sm/q:90/h:1066/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjI0/MDI1LTE3OTEyMTQ0/ODMtMjIwMy5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4178565",
-    "title": "Morendo Ad Occhi Aperti",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Promessa",
-    "date": "2026",
-    "cover": "https://i.discogs.com/HpmhWw9krFrYpTQXkZDJ_KPRpN5YCnLKqkbao0e9nQY/rs:fit/g:sm/q:90/h:800/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTAx/OTE0LTE3NzQ2OTU3/NjctMTYyNy5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/36901914-Promessa-Morendo-Ad-Occhi-Aperti",
-    "key": "promessa|morendo ad occhi aperti",
-    "covers": [
-      "https://i.discogs.com/HpmhWw9krFrYpTQXkZDJ_KPRpN5YCnLKqkbao0e9nQY/rs:fit/g:sm/q:90/h:800/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTAx/OTE0LTE3NzQ2OTU3/NjctMTYyNy5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4219956",
-    "title": "Santissimo",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Sayf",
-    "date": "2026",
-    "cover": "https://i.discogs.com/ExwTmdT8Dr1JImxdnx55-4BiEVqV1KvnxX4x4IMRFgY/rs:fit/g:sm/q:90/h:462/w:462/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTA4/MTk5LTE3ODAzNDY1/MjAtMjUwNi5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37508199-Sayf-Santissimo",
-    "key": "sayf|santissimo",
-    "covers": [
-      "https://i.discogs.com/ExwTmdT8Dr1JImxdnx55-4BiEVqV1KvnxX4x4IMRFgY/rs:fit/g:sm/q:90/h:462/w:462/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTA4/MTk5LTE3ODAzNDY1/MjAtMjUwNi5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4087405",
-    "title": "Trauma",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "Tony Boy",
-    "date": "2026",
-    "cover": "https://i.discogs.com/WiOWHgnrNNExWER381dhCreF1rnDuxP-y2YZoKM6ZcU/rs:fit/g:sm/q:90/h:633/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDky/OTY4LTE3Njk1MzEy/MzYtMjI5NS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/36092968-Tony-Boy-Trauma",
-    "key": "tony boy|trauma",
-    "covers": [
-      "https://i.discogs.com/WiOWHgnrNNExWER381dhCreF1rnDuxP-y2YZoKM6ZcU/rs:fit/g:sm/q:90/h:633/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDky/OTY4LTE3Njk1MzEy/MzYtMjI5NS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4410497",
-    "title": "Anche Gli Eroi Muoiono Post Mortem",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "Kid Yugi",
-    "date": "2026",
-    "cover": "https://i.discogs.com/ERzcyVcF12QaIJAddELo0dB2L3u-oSCi-EQHzNtm0gM/rs:fit/g:sm/q:90/h:507/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTEw/OTY2LTE3OTM2MjUz/MjMtNjM2MC5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38910966-Kid-Yugi-Anche-Gli-Eroi-Muoiono-Post-Mortem-",
-    "key": "kid yugi|anche gli eroi muoiono post mortem",
-    "covers": [
-      "https://i.discogs.com/ERzcyVcF12QaIJAddELo0dB2L3u-oSCi-EQHzNtm0gM/rs:fit/g:sm/q:90/h:507/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTEw/OTY2LTE3OTM2MjUz/MjMtNjM2MC5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-r38131212",
     "title": "Io (Vuoto Edition)",
     "kind": "album",
@@ -3883,7 +5553,8 @@
     "dcUrl": "https://www.discogs.com/release/37493505-18K-IO",
     "key": "18k|io",
     "covers": [
-      "https://i.discogs.com/pv0eg9sD4JrjnF7zA_maIBBwIuboWZ3MrVDD4vFFXys/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDkz/NTA1LTE3ODAyMzU0/OTAtNzQzMi5qcGVn.jpeg"
+      "https://i.discogs.com/pv0eg9sD4JrjnF7zA_maIBBwIuboWZ3MrVDD4vFFXys/rs:fit/g:sm/q:90/h:603/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDkz/NTA1LTE3ODAyMzU0/OTAtNzQzMi5qcGVn.jpeg",
+      "https://i.discogs.com/w9pUGLnH37ohEDytqxG859GYtGaXSR_GcZddKQORMNw/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTMx/MjEyLTE3ODY1NzI5/NTktOTMyNi5qcGVn.jpeg"
     ],
     "sources": [
       "discogs"
@@ -3892,50 +5563,6 @@
     "spUrl": null,
     "mbUrl": null,
     "editionsMerged": 2
-  },
-  {
-    "id": "dc-r37990485",
-    "title": "26",
-    "kind": "ep",
-    "genre": "Hip Hop",
-    "artist": "Ele A",
-    "date": "2026",
-    "cover": "https://i.discogs.com/FZ_hSfMKSazENBHnrasORrf9Z5BZ1il61V5U0VnJqKM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTkw/NDg1LTE3ODUxNDc2/ODAtNjI1MC5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37990485-Ele-A-26",
-    "key": "ele a|26",
-    "covers": [
-      "https://i.discogs.com/FZ_hSfMKSazENBHnrasORrf9Z5BZ1il61V5U0VnJqKM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTkw/NDg1LTE3ODUxNDc2/ODAtNjI1MC5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r37914681",
-    "title": "Show Flow Shao",
-    "kind": "album",
-    "genre": "Boom Bap",
-    "artist": "Roz OG",
-    "date": "2026",
-    "cover": "https://i.discogs.com/vCDnzEFFWYUwI1TMhSCM96juDQZ2X6-CGoFlAppqFP0/rs:fit/g:sm/q:90/h:538/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTE0/NjgxLTE3ODQzOTM2/NDUtNzcwMS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37914681-Roz-OG-Show-Flow-Shao",
-    "key": "roz og|show flow shao",
-    "covers": [
-      "https://i.discogs.com/vCDnzEFFWYUwI1TMhSCM96juDQZ2X6-CGoFlAppqFP0/rs:fit/g:sm/q:90/h:538/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTE0/NjgxLTE3ODQzOTM2/NDUtNzcwMS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
   },
   {
     "id": "dc-m4296825",
@@ -4026,28 +5653,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-m4355619",
-    "title": "Pensieri Cattivi",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "Macello",
-    "date": "2026",
-    "cover": "https://i.discogs.com/fzBxUIuK_n9tFShDyliybgCHLmvCdcSo6HEvklKmzN8/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTI1/MTcwLTE3NzQ4ODU5/NjAtNjMyNS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/36925170-Macello-Pensieri-Cattivi",
-    "key": "macello|pensieri cattivi",
-    "covers": [
-      "https://i.discogs.com/fzBxUIuK_n9tFShDyliybgCHLmvCdcSo6HEvklKmzN8/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTI1/MTcwLTE3NzQ4ODU5/NjAtNjMyNS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-r37411068",
     "title": "Bolo Tradizione",
     "kind": "album",
@@ -4070,94 +5675,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-r37049985",
-    "title": "Hammon Cinematic Universe",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "Hammon",
-    "date": "2026",
-    "cover": "https://i.discogs.com/mO5lbHrevEMLDEMq4ot_ZL8AQj5NYEOIkrctWb7SOiE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDQ5/OTg1LTE3NzYwMjYz/NzUtOTM5OC5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37049985-Hammon-Hammon-Cinematic-Universe",
-    "key": "hammon|hammon cinematic universe",
-    "covers": [
-      "https://i.discogs.com/mO5lbHrevEMLDEMq4ot_ZL8AQj5NYEOIkrctWb7SOiE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDQ5/OTg1LTE3NzYwMjYz/NzUtOTM5OC5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r38181888",
-    "title": "Vaniglia e Zenzero",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "Yele",
-    "date": "2026",
-    "cover": "https://i.discogs.com/Vxya2oqVu3_43LR3dM3tR-MF2adfGd2_aw3PznWiJK8/rs:fit/g:sm/q:90/h:615/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTgx/ODg4LTE3ODcwNTI1/OTQtMTM2OS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38181888-Yele-Vaniglia-e-Zenzero",
-    "key": "yele|vaniglia e zenzero",
-    "covers": [
-      "https://i.discogs.com/Vxya2oqVu3_43LR3dM3tR-MF2adfGd2_aw3PznWiJK8/rs:fit/g:sm/q:90/h:615/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTgx/ODg4LTE3ODcwNTI1/OTQtMTM2OS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r37377105",
-    "title": "Moonshiners",
-    "kind": "album",
-    "genre": "Rap",
-    "artist": "Pessimo 17, Sick Budd",
-    "date": "2026",
-    "cover": "https://i.discogs.com/HWQQscRYqb78GUl4j-ycmIbsePasT1gwr8T8BIG2Tw4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzc3/MTA1LTE3NzkxMjYx/NTgtNzE1OS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37377105-Pessimo-17-Sick-Budd-Moonshiners",
-    "key": "pessimo 17|moonshiners",
-    "covers": [
-      "https://i.discogs.com/HWQQscRYqb78GUl4j-ycmIbsePasT1gwr8T8BIG2Tw4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzc3/MTA1LTE3NzkxMjYx/NTgtNzE1OS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r38724312",
-    "title": "Truce Legacy",
-    "kind": "album",
-    "genre": "Rap",
-    "artist": "Metal Carter",
-    "date": "2026",
-    "cover": "https://i.discogs.com/CeUcZSQcTPTtzf__xt_wlQ1-Smg5EIkaD7uVmiuDSvo/rs:fit/g:sm/q:90/h:562/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NzI0/MzEyLTE3OTIwNDE0/ODktODE4My5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38724312-Metal-Carter-Truce-Legacy",
-    "key": "metal carter|truce legacy",
-    "covers": [
-      "https://i.discogs.com/CeUcZSQcTPTtzf__xt_wlQ1-Smg5EIkaD7uVmiuDSvo/rs:fit/g:sm/q:90/h:562/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NzI0/MzEyLTE3OTIwNDE0/ODktODE4My5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-m4162312",
     "title": "Crack Musica II",
     "kind": "album",
@@ -4170,72 +5687,6 @@
     "key": "tony|crack musica ii",
     "covers": [
       "https://i.discogs.com/OcRRo0eCVJm6B1UGQx3jCcYFGvcc7adopJMxkZXc8vc/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzkz/NTEzLTE3NzM2OTQ1/OTgtNDIzNi5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r38625747",
-    "title": "Bolo Unda",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Trashnikov",
-    "date": "2026",
-    "cover": "https://i.discogs.com/fd3-cRadv8fW8aXgWXsKZ50yvTdPkuitGX7KwytZmxs/rs:fit/g:sm/q:90/h:554/w:554/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjI1/NzQ3LTE3OTEyMjY2/ODctMzg3Ny5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38625747-Trashnikov-Bolo-Unda",
-    "key": "trashnikov|bolo unda",
-    "covers": [
-      "https://i.discogs.com/fd3-cRadv8fW8aXgWXsKZ50yvTdPkuitGX7KwytZmxs/rs:fit/g:sm/q:90/h:554/w:554/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjI1/NzQ3LTE3OTEyMjY2/ODctMzg3Ny5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r38254290",
-    "title": "Stinson Beach Holiday",
-    "kind": "ep",
-    "genre": "Hip Hop",
-    "artist": "Arcobaledo, Nesiam, Big Swords",
-    "date": "2026",
-    "cover": "https://i.discogs.com/LQKUELq9iBzDO3JDkhuKWa95-MFUnpodJTZCobprDII/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjU0/MjkwLTE3ODc3Mzg3/NDMtOTc4NS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38254290-Arcobaledo-Nesiam-Big-Swords-Stinson-Beach-Holiday",
-    "key": "arcobaledo|stinson beach holiday",
-    "covers": [
-      "https://i.discogs.com/LQKUELq9iBzDO3JDkhuKWa95-MFUnpodJTZCobprDII/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MjU0/MjkwLTE3ODc3Mzg3/NDMtOTc4NS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r38890626",
-    "title": "Millennial",
-    "kind": "album",
-    "genre": "Boom Bap",
-    "artist": "Oyoshe",
-    "date": "2026",
-    "cover": "https://i.discogs.com/NiunVPfw8oEABiCHBNkNggK45gDGX4bpuLbQIqnwV00/rs:fit/g:sm/q:90/h:559/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODkw/NjI2LTE3OTM0MzMw/MDUtMTkwNS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38890626-Oyoshe-Millennial",
-    "key": "oyoshe|millennial",
-    "covers": [
-      "https://i.discogs.com/NiunVPfw8oEABiCHBNkNggK45gDGX4bpuLbQIqnwV00/rs:fit/g:sm/q:90/h:559/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODkw/NjI2LTE3OTM0MzMw/MDUtMTkwNS5qcGVn.jpeg"
     ],
     "sources": [
       "discogs"
@@ -4291,28 +5742,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-r39168786",
-    "title": "M.E.R.D.A. The Azukori Files",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Egreen*, Peter Wit*, Azukori",
-    "date": "2026",
-    "cover": "https://i.discogs.com/PQAbWjDhk306DcJ5K4YqlYG0wgl8pjw6k-XLBfGZqws/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTY4/Nzg2LTE3OTU4MTc5/ODUtNDg3NS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/39168786-Egreen-Peter-Wit-Azukori-MERDA-The-Azukori-Files",
-    "key": "egreen|m e r d a the azukori files",
-    "covers": [
-      "https://i.discogs.com/PQAbWjDhk306DcJ5K4YqlYG0wgl8pjw6k-XLBfGZqws/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTY4/Nzg2LTE3OTU4MTc5/ODUtNDg3NS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-m4348257",
     "title": "Marra / Guè",
     "kind": "album",
@@ -4357,70 +5786,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-r37217553",
-    "title": "Esemplari",
-    "kind": "album",
-    "genre": "Rap",
-    "artist": "Kazawi, Pepe Nocciola, Biga",
-    "date": "2026",
-    "cover": "https://i.discogs.com/R1698u-9KWBCbBKS1IfTsej2vrJRVGZ3vFg1GAue5PE/rs:fit/g:sm/q:90/h:533/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjE3/NTUzLTE3Nzc1Nzk2/MDYtOTg5NS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37217553-Kazawi-Pepe-Nocciola-Biga-Esemplari",
-    "key": "kazawi|esemplari",
-    "covers": [
-      "https://i.discogs.com/R1698u-9KWBCbBKS1IfTsej2vrJRVGZ3vFg1GAue5PE/rs:fit/g:sm/q:90/h:533/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjE3/NTUzLTE3Nzc1Nzk2/MDYtOTg5NS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r37571304",
-    "title": "Lounge Music",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "YD Frost, YD Teddy",
-    "date": "2026",
-    "cover": null,
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37571304-YD-Frost-YD-Teddy-Lounge-Music",
-    "key": "yd frost|lounge music",
-    "covers": [],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r39021140",
-    "title": "Disgusto. Splendore. Coglione.",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Antonovvi*",
-    "date": "2026",
-    "cover": "https://i.discogs.com/6bbF-dAJVPDd6aoV-MiWs70fvyVSSS3JQesiqRJAnyk/rs:fit/g:sm/q:90/h:544/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDIx/MTQwLTE3OTQ1ODA2/MDktMTI4Ny5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/39021140-Antonovvi-Disgusto-Splendore-Coglione",
-    "key": "antonovvi|disgusto splendore coglione",
-    "covers": [
-      "https://i.discogs.com/6bbF-dAJVPDd6aoV-MiWs70fvyVSSS3JQesiqRJAnyk/rs:fit/g:sm/q:90/h:544/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDIx/MTQwLTE3OTQ1ODA2/MDktMTI4Ny5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-m4223553",
     "title": "Doppia Mozzarella",
     "kind": "album",
@@ -4455,28 +5820,6 @@
     "key": "j levis|rmcses",
     "covers": [
       "https://i.discogs.com/kLY-VJ8QAKukL4Lx-vNhhA_2SyFgqxNp2vZDKIbLduA/rs:fit/g:sm/q:90/h:482/w:481/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzU4/OTU2LTE3NzMzOTgy/NjgtNDkxMS5wbmc.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r37561965",
-    "title": "Chimera",
-    "kind": "ep",
-    "genre": "Hip Hop",
-    "artist": "William Pascal",
-    "date": "2026",
-    "cover": "https://i.discogs.com/ebbGffc8guwcvPXj6vkhnrsxbxYUYvufqUZqFOUy35c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTYx/OTY1LTE3ODA4MzU5/NDAtNjg1MC5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37561965-William-Pascal-Chimera",
-    "key": "william pascal|chimera",
-    "covers": [
-      "https://i.discogs.com/ebbGffc8guwcvPXj6vkhnrsxbxYUYvufqUZqFOUy35c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTYx/OTY1LTE3ODA4MzU5/NDAtNjg1MC5qcGVn.jpeg"
     ],
     "sources": [
       "discogs"
@@ -4597,50 +5940,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-m4110712",
-    "title": "Milano Docet",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Armani Doc, Bassi Maestro",
-    "date": "2026",
-    "cover": "https://i.discogs.com/eckipywcZjiwCwy6mEftULdcaMn4qtM1eeugpkpVG6o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MzE0/MjU0LTE3NzAwMzI4/ODctODU4Ni5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/36314254-Armani-Doc-Bassi-Maestro-Milano-Docet",
-    "key": "armani doc|milano docet",
-    "covers": [
-      "https://i.discogs.com/eckipywcZjiwCwy6mEftULdcaMn4qtM1eeugpkpVG6o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MzE0/MjU0LTE3NzAwMzI4/ODctODU4Ni5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4307793",
-    "title": "TRUVATURA",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Toni Zeno",
-    "date": "2026",
-    "cover": "https://i.discogs.com/nEtk4aUuOkwK76yYg2eKFDyZq4SltWfPDICFFDmOKLo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDY5/MzQzLTE3ODU5NTA2/NDMtMTQyNy5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38069343-Toni-Zeno-TRUVATURA",
-    "key": "toni zeno|truvatura",
-    "covers": [
-      "https://i.discogs.com/nEtk4aUuOkwK76yYg2eKFDyZq4SltWfPDICFFDmOKLo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDY5/MzQzLTE3ODU5NTA2/NDMtMTQyNy5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-m4214940",
     "title": "Darker Medieval Times",
     "kind": "album",
@@ -4727,28 +6026,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-m4193151",
-    "title": "Vangelo",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "Shiva",
-    "date": "2026",
-    "cover": "https://i.discogs.com/6DO85UIyAL35SYuzPOzyTdeD7jFGtQzzLVEUA8QsEW0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjE3/ODMyLTE3Nzc1ODI4/OTUtOTgwMy5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37217832-Shiva-Vangelo",
-    "key": "shiva|vangelo",
-    "covers": [
-      "https://i.discogs.com/6DO85UIyAL35SYuzPOzyTdeD7jFGtQzzLVEUA8QsEW0/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjE3/ODMyLTE3Nzc1ODI4/OTUtOTgwMy5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-m4164715",
     "title": "Weltanschauung Sambusoda",
     "kind": "album",
@@ -4825,50 +6102,6 @@
     "key": "dj baro|peffa 2 spicci",
     "covers": [
       "https://i.discogs.com/Q8RW2ocBtFkhPyvrwTDlQcua3AvsE_w-JcahL94c9EM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Nzc3/NzgyLTE3ODU1OTI4/MDgtNjM1OS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4417077",
-    "title": "EVERY REAPER HAS HIS BLADE",
-    "kind": "album",
-    "genre": "Rap",
-    "artist": "The Grxm Reaper, Big Swords",
-    "date": "2026",
-    "cover": "https://i.discogs.com/OH3ABGu_HJd1k08HiQOUlCjEzMDd0evReQDYDnFbFWY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDcz/NzU5LTE3ODYwMDc2/MDktMzg5NS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38073759-The-Grxm-Reaper-Big-Swords-EVERY-REAPER-HAS-HIS-BLADE",
-    "key": "the grxm reaper|every reaper has his blade",
-    "covers": [
-      "https://i.discogs.com/OH3ABGu_HJd1k08HiQOUlCjEzMDd0evReQDYDnFbFWY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDcz/NzU5LTE3ODYwMDc2/MDktMzg5NS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r36845734",
-    "title": "VT3SOR",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "Vaz Tè",
-    "date": "2026",
-    "cover": "https://i.discogs.com/h0eKyxu7KyQo6lB2cEp4HP1jyngtUJ2DAQrk6ZB1S8M/rs:fit/g:sm/q:90/h:564/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODQ1/NzM0LTE3NzQxODQ5/ODAtNzAxNS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/36845734-Vaz-T%C3%A8-VT3SOR",
-    "key": "vaz te|vt3sor",
-    "covers": [
-      "https://i.discogs.com/h0eKyxu7KyQo6lB2cEp4HP1jyngtUJ2DAQrk6ZB1S8M/rs:fit/g:sm/q:90/h:564/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODQ1/NzM0LTE3NzQxODQ5/ODAtNzAxNS5qcGVn.jpeg"
     ],
     "sources": [
       "discogs"
@@ -4967,72 +6200,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-r38293479",
-    "title": "Il mondo",
-    "kind": "album",
-    "genre": "Boom Bap",
-    "artist": "Crispò",
-    "date": "2026",
-    "cover": "https://i.discogs.com/wDmdIODr307CEZsJ6y5W0mLL44rb6bffSAJljxU9xKI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjkz/NDc5LTE3ODgxMTIw/ODktMTQ4Ny5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38293479-Crisp%C3%B2-Il-mondo",
-    "key": "crispo|il mondo",
-    "covers": [
-      "https://i.discogs.com/wDmdIODr307CEZsJ6y5W0mLL44rb6bffSAJljxU9xKI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjkz/NDc5LTE3ODgxMTIw/ODktMTQ4Ny5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r38280030",
-    "title": "Risveglio",
-    "kind": "album",
-    "genre": "Boom Bap",
-    "artist": "Crispò",
-    "date": "2026",
-    "cover": "https://i.discogs.com/QSR21Dq2_Dysi03q2d86RZOMZfY0_8_ymSTIF3PymUo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjgw/MDMwLTE3ODc5ODY2/MzUtNTM4Ny5wbmc.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38280030-Crisp%C3%B2-Risveglio",
-    "key": "crispo|risveglio",
-    "covers": [
-      "https://i.discogs.com/QSR21Dq2_Dysi03q2d86RZOMZfY0_8_ymSTIF3PymUo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjgw/MDMwLTE3ODc5ODY2/MzUtNTM4Ny5wbmc.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4144093",
-    "title": "Mario III",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "Low-Red",
-    "date": "2026",
-    "cover": "https://i.discogs.com/qGZ-cgIK7R26I4zdi5m-gmdGZVzX_mAvjH-IwTxkVtU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTYw/NzkxLTE3NzE1OTkw/NjgtNzU2Ni5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/36560791-Low-Red-Mario-III",
-    "key": "low red|mario iii",
-    "covers": [
-      "https://i.discogs.com/qGZ-cgIK7R26I4zdi5m-gmdGZVzX_mAvjH-IwTxkVtU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTYw/NzkxLTE3NzE1OTkw/NjgtNzU2Ni5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-r37246521",
     "title": "Pasta al Pesto (Flow Casero)",
     "kind": "album",
@@ -5045,28 +6212,6 @@
     "key": "makkia|pasta al pesto flow casero",
     "covers": [
       "https://i.discogs.com/WHDPeeGxZ6_CqlFargeM0iP9dbnsznEBgokZ1m321to/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjQ2/NTIxLTE3Nzc4Nzkx/NjktMzQ4OS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4404284",
-    "title": "M.E.R.D.A.",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Egreen*, Dj Craim, Peter Wit*",
-    "date": "2026",
-    "cover": "https://i.discogs.com/YbExVPUfCv739ZmgaViUiNt0P5WQIVfoVTFyQCeZS5g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDAy/NTY0LTE3OTQ0MTQ2/NjEtMzUwMS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/39002564-Egreen-Dj-Craim-Peter-Wit-MERDA",
-    "key": "egreen|m e r d a",
-    "covers": [
-      "https://i.discogs.com/YbExVPUfCv739ZmgaViUiNt0P5WQIVfoVTFyQCeZS5g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDAy/NTY0LTE3OTQ0MTQ2/NjEtMzUwMS5qcGVn.jpeg"
     ],
     "sources": [
       "discogs"
@@ -5141,50 +6286,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-r37698261",
-    "title": "Martini 'N Soda",
-    "kind": "album",
-    "genre": "Boom Bap",
-    "artist": "Pablito",
-    "date": "2026",
-    "cover": "https://i.discogs.com/v5t0EH-25Ojh63J3TPavq4FTg0SL0uiqHsGbD5EJe2Q/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njk4/MjYxLTE3ODIyMDI2/OTctMzEwMC5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37698261-Pablito-Martini-N-Soda",
-    "key": "pablito|martini n soda",
-    "covers": [
-      "https://i.discogs.com/v5t0EH-25Ojh63J3TPavq4FTg0SL0uiqHsGbD5EJe2Q/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njk4/MjYxLTE3ODIyMDI2/OTctMzEwMC5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r36748195",
-    "title": "ARROGANZA MERIDIONALE",
-    "kind": "album",
-    "genre": "Boom Bap",
-    "artist": "Mark The Red",
-    "date": "2026",
-    "cover": "https://i.discogs.com/_aALn__Mn2Eez5gDan2_NdBCNaQ_KqCb1L7x1uTxjTk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzQ4/MTk1LTE3NzMyODIy/MzYtMzA5My5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/36748195-Mark-The-Red-ARROGANZA-MERIDIONALE",
-    "key": "mark the red|arroganza meridionale",
-    "covers": [
-      "https://i.discogs.com/_aALn__Mn2Eez5gDan2_NdBCNaQ_KqCb1L7x1uTxjTk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzQ4/MTk1LTE3NzMyODIy/MzYtMzA5My5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-r37714947",
     "title": "Disco Dell'Anno",
     "kind": "album",
@@ -5197,48 +6298,6 @@
     "key": "sandro su|disco dell anno",
     "covers": [
       "https://i.discogs.com/ZyesI6cf3NDNahW31VJw5GBHPlJYP6l7blZMPb2ZFiU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzE0/OTQ3LTE3ODIzODIw/NzUtNDU2OS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r38746731",
-    "title": "Brother From Another Mother 2",
-    "kind": "ep",
-    "genre": "Hip Hop",
-    "artist": "JayJhona, Zoro (Inversi OTM)",
-    "date": "2026",
-    "cover": null,
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38746731-JayJhona-Zoro-Inversi-OTM-Brother-From-Another-Mother-2",
-    "key": "jayjhona|brother from another mother 2",
-    "covers": [],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4268463",
-    "title": "Mattone",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "Over Lapa",
-    "date": "2026",
-    "cover": "https://i.discogs.com/9qkUQBZAScLV2TA4lGptLsTfc8KTv0d31O9nqrdKG7Q/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjUz/NTczLTE3ODE3OTgx/MTgtODUxMy5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37653573-Over-Lapa-Mattone",
-    "key": "over lapa|mattone",
-    "covers": [
-      "https://i.discogs.com/9qkUQBZAScLV2TA4lGptLsTfc8KTv0d31O9nqrdKG7Q/rs:fit/g:sm/q:90/h:606/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjUz/NTczLTE3ODE3OTgx/MTgtODUxMy5qcGVn.jpeg"
     ],
     "sources": [
       "discogs"
@@ -5311,72 +6370,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-r37312158",
-    "title": "Clean",
-    "kind": "ep",
-    "genre": "Rap",
-    "artist": "Nepho Rogodentro, Carlito Shak3",
-    "date": "2026",
-    "cover": "https://i.discogs.com/iWn5yZPlJ0u503_quIZXl80K7ZnT0G9L1ytb5_5LhuA/rs:fit/g:sm/q:90/h:536/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzEy/MTU4LTE3Nzg1MjAz/NTQtNzQxNC5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37312158-Nepho-Rogodentro-Carlito-Shak3-Clean",
-    "key": "nepho rogodentro|clean",
-    "covers": [
-      "https://i.discogs.com/iWn5yZPlJ0u503_quIZXl80K7ZnT0G9L1ytb5_5LhuA/rs:fit/g:sm/q:90/h:536/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzEy/MTU4LTE3Nzg1MjAz/NTQtNzQxNC5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r37112943",
-    "title": "JUDAS",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Alessandro Petacca",
-    "date": "2026",
-    "cover": "https://i.discogs.com/tGMZbuOu7pDK4Tzw0OHgGEzHfgE0IEGvmnip4HYdCmc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTEy/OTQzLTE3NzY1OTM1/MzUtNDc3MS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37112943-Alessandro-Petacca-JUDAS",
-    "key": "alessandro petacca|judas",
-    "covers": [
-      "https://i.discogs.com/tGMZbuOu7pDK4Tzw0OHgGEzHfgE0IEGvmnip4HYdCmc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTEy/OTQzLTE3NzY1OTM1/MzUtNDc3MS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r36942153",
-    "title": "Fondazione Strada",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Vacca, Inoki",
-    "date": "2026",
-    "cover": "https://i.discogs.com/hBYEQIEZvJMfB5lWg5mA0XjmGQw4EoJ2S6FFHoCJf54/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTQy/MTUzLTE3NzUwNDcw/NDQtNjIzMS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/36942153-Vacca-Inoki-Fondazione-Strada",
-    "key": "vacca|fondazione strada",
-    "covers": [
-      "https://i.discogs.com/hBYEQIEZvJMfB5lWg5mA0XjmGQw4EoJ2S6FFHoCJf54/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTQy/MTUzLTE3NzUwNDcw/NDQtNjIzMS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-r38049615",
     "title": "ATLANTE",
     "kind": "album",
@@ -5399,48 +6392,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-m4372458",
-    "title": "Pluk",
-    "kind": "album",
-    "genre": "Boom Bap",
-    "artist": "Erma",
-    "date": "2026",
-    "cover": "https://i.discogs.com/9R0KI2hj6Nf_HZFzcXUfI6q8znwZjjmTEIXIY4kCLyE/rs:fit/g:sm/q:90/h:496/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njk3/NDY4LTE3OTE3OTU0/MTQtOTQ1Ny5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38697468-Erma-Pluk",
-    "key": "erma|pluk",
-    "covers": [
-      "https://i.discogs.com/9R0KI2hj6Nf_HZFzcXUfI6q8znwZjjmTEIXIY4kCLyE/rs:fit/g:sm/q:90/h:496/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njk3/NDY4LTE3OTE3OTU0/MTQtOTQ1Ny5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r39060575",
-    "title": "MICHAEL J FLOW",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Waysco",
-    "date": "2026",
-    "cover": null,
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/39060575-Waysco-MICHAEL-J-FLOW",
-    "key": "waysco|michael j flow",
-    "covers": [],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-r39020402",
     "title": "Live - Circus Maximus august 7, 2023",
     "kind": "album",
@@ -5453,116 +6404,6 @@
     "key": "travis scott|live circus maximus august 7 2023",
     "covers": [
       "https://i.discogs.com/dQ9NNFaJAb83KbLmferLu9473bp7sEpe0UdWd3KWqjk/rs:fit/g:sm/q:90/h:565/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDIw/NDAyLTE3OTQ1NzY2/NjYtMjQ2OS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r38922364",
-    "title": "N Profeta",
-    "kind": "album",
-    "genre": "Boom Bap",
-    "artist": "Ganji Killah, Biga",
-    "date": "2026",
-    "cover": "https://i.discogs.com/CDhBmDNcuvm-fTbfBLOfgZxqEqvrvE5fDl0_LI5GBmA/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTIy/MzY0LTE3OTM3MjEz/NjAtODczNC5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38922364-Ganji-Killah-Biga-N-Profeta",
-    "key": "ganji killah|n profeta",
-    "covers": [
-      "https://i.discogs.com/CDhBmDNcuvm-fTbfBLOfgZxqEqvrvE5fDl0_LI5GBmA/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTIy/MzY0LTE3OTM3MjEz/NjAtODczNC5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r38948496",
-    "title": "Q.P.N.",
-    "kind": "album",
-    "genre": "Boom Bap",
-    "artist": "Ess Quiss",
-    "date": "2026",
-    "cover": "https://i.discogs.com/tfXcL1vXpnnHFkUAQ2BqsgQBq5GKuxy155MfuFp5H4U/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTQ4/NDk2LTE3OTM5NTQw/ODgtMzY0NS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38948496-Ess-Quiss-QPN",
-    "key": "ess quiss|q p n",
-    "covers": [
-      "https://i.discogs.com/tfXcL1vXpnnHFkUAQ2BqsgQBq5GKuxy155MfuFp5H4U/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTQ4/NDk2LTE3OTM5NTQw/ODgtMzY0NS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r38967389",
-    "title": "Altra M.E.R.D.A.",
-    "kind": "ep",
-    "genre": "Hip Hop",
-    "artist": "Egreen*, Dj Craim, Peter Wit*",
-    "date": "2026",
-    "cover": "https://i.discogs.com/4SU5sfKkgrKV43K7yEL10Ry-8lCKHfe7fHrUFJYlSnE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTY3/Mzg5LTE3OTQxMjY5/NzktNTQ0MC5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38967389-Egreen-Dj-Craim-Peter-Wit-Altra-MERDA",
-    "key": "egreen|altra m e r d a",
-    "covers": [
-      "https://i.discogs.com/4SU5sfKkgrKV43K7yEL10Ry-8lCKHfe7fHrUFJYlSnE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTY3/Mzg5LTE3OTQxMjY5/NzktNTQ0MC5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r38372229",
-    "title": "Samuele",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Golya Guzman",
-    "date": "2026",
-    "cover": "https://i.discogs.com/BbseqH-6o0pA_6l9CHZAENUhrnj6eJiBz7ZXWHHjxiE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mzcy/MjI5LTE3ODg4NzM4/MTctNDMxNS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38372229-Golya-Guzman-Samuele",
-    "key": "golya guzman|samuele",
-    "covers": [
-      "https://i.discogs.com/BbseqH-6o0pA_6l9CHZAENUhrnj6eJiBz7ZXWHHjxiE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mzcy/MjI5LTE3ODg4NzM4/MTctNDMxNS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4239549",
-    "title": "Non È Solo Swag",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "Diss Gacha",
-    "date": "2026",
-    "cover": "https://i.discogs.com/Ef1pPyhl2sv5by0v15JBQI-DqGFuIASvJ3tLDbVbouk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDcw/MjAxLTE3ODAwNjY0/MTMtNTM5Ny5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37470201-Diss-Gacha-Non-%C3%88-Solo-Swag",
-    "key": "diss gacha|non e solo swag",
-    "covers": [
-      "https://i.discogs.com/Ef1pPyhl2sv5by0v15JBQI-DqGFuIASvJ3tLDbVbouk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDcw/MjAxLTE3ODAwNjY0/MTMtNTM5Ny5qcGVn.jpeg"
     ],
     "sources": [
       "discogs"
@@ -5595,50 +6436,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-r38492550",
-    "title": "²GeeeeKED",
-    "kind": "ep",
-    "genre": "Trap",
-    "artist": "Pitta",
-    "date": "2026",
-    "cover": "https://i.discogs.com/H15qzkr6G3Hq1ajf-H1PkQK5sUthMmknYcsri4yrTH0/rs:fit/g:sm/q:90/h:800/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDky/NTUwLTE3OTAwMDkx/ODUtMzk5OS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38492550-Pitta-%C2%B2GeeeeKED",
-    "key": "pitta|geeeeked",
-    "covers": [
-      "https://i.discogs.com/H15qzkr6G3Hq1ajf-H1PkQK5sUthMmknYcsri4yrTH0/rs:fit/g:sm/q:90/h:800/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDky/NTUwLTE3OTAwMDkx/ODUtMzk5OS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r39004481",
-    "title": "Maldivita: Brokenboy",
-    "kind": "album",
-    "genre": "Rap",
-    "artist": "Plant",
-    "date": "2026",
-    "cover": "https://i.discogs.com/Crd3sbigCRSXWgpoLJrGFiJj6P0ASnzvc0UTXzHsR6k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDA0/NDgxLTE3OTQ0Mjg5/NzctNDkwMy5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/39004481-Plant-Maldivita-Brokenboy",
-    "key": "plant|maldivita brokenboy",
-    "covers": [
-      "https://i.discogs.com/Crd3sbigCRSXWgpoLJrGFiJj6P0ASnzvc0UTXzHsR6k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDA0/NDgxLTE3OTQ0Mjg5/NzctNDkwMy5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-r37606215",
     "title": "Gelatology",
     "kind": "album",
@@ -5651,72 +6448,6 @@
     "key": "gsq|gelatology",
     "covers": [
       "https://i.discogs.com/pAQW8BpUVqiP4IM0FboeoccVEtXIYRE8CY1rfA3OP-k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA2/MjE1LTE3ODEyNTg5/MDMtNzM5Ni5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4342383",
-    "title": "Freestyle",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "Glocky",
-    "date": "2026",
-    "cover": "https://i.discogs.com/ftbv_tvsexVmygU2kuo6s-Qgts6YdIMD48wjVLW5DFo/rs:fit/g:sm/q:90/h:464/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDA3/NDA3LTE3ODkxOTYz/NDgtMjA2Ni5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38407407-Glocky-Freestyle",
-    "key": "glocky|freestyle",
-    "covers": [
-      "https://i.discogs.com/ftbv_tvsexVmygU2kuo6s-Qgts6YdIMD48wjVLW5DFo/rs:fit/g:sm/q:90/h:464/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDA3/NDA3LTE3ODkxOTYz/NDgtMjA2Ni5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r38519931",
-    "title": "Pills",
-    "kind": "album",
-    "genre": "Boom Bap",
-    "artist": "Suarez",
-    "date": "2026",
-    "cover": "https://i.discogs.com/wKaX5Qt30Nap6MEWzlFPD0JDF_PryvOV0kA_1EDB4H8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTE5/OTMxLTE3OTAyNjU2/OTUtNDc2Ni5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38519931-Suarez-Pills",
-    "key": "suarez|pills",
-    "covers": [
-      "https://i.discogs.com/wKaX5Qt30Nap6MEWzlFPD0JDF_PryvOV0kA_1EDB4H8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NTE5/OTMxLTE3OTAyNjU2/OTUtNDc2Ni5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r37767804",
-    "title": "Mikkel",
-    "kind": "album",
-    "genre": "Rap",
-    "artist": "Mudimbi",
-    "date": "2026",
-    "cover": "https://i.discogs.com/W76HjG5rBUorqJpemI1pYgowU_1r7_hMvOsezj1D2EA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzY3/ODA0LTE3ODI5MTU2/MzItNzQzNi5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37767804-Mudimbi-Mikkel",
-    "key": "mudimbi|mikkel",
-    "covers": [
-      "https://i.discogs.com/W76HjG5rBUorqJpemI1pYgowU_1r7_hMvOsezj1D2EA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzY3/ODA0LTE3ODI5MTU2/MzItNzQzNi5qcGVn.jpeg"
     ],
     "sources": [
       "discogs"
@@ -5749,28 +6480,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-r38864661",
-    "title": "Tutto E' Possibile Atto II",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "Geolier",
-    "date": "2026",
-    "cover": "https://i.discogs.com/Ihvt-wOVsB-F6Ikz_24Td9FeJoLYlLjRlOo4ZQs2HBs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODY0/NjYxLTE3OTMzNTc4/MzgtNDM2Ni5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38864661-Geolier-Tutto-E-Possibile-Atto-II",
-    "key": "geolier|tutto e possibile atto ii",
-    "covers": [
-      "https://i.discogs.com/Ihvt-wOVsB-F6Ikz_24Td9FeJoLYlLjRlOo4ZQs2HBs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODY0/NjYxLTE3OTMzNTc4/MzgtNDM2Ni5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-r38161305",
     "title": "Legacy",
     "kind": "album",
@@ -5783,50 +6492,6 @@
     "key": "montenero|legacy",
     "covers": [
       "https://i.discogs.com/tDDgjoJEhjWfQfPob3Z9Is47vPsAEpBw6ueSFxhmdr0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MTYx/MzA1LTE3ODY4NzE1/NzgtOTYyNC5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r36741352",
-    "title": "LIMITLESS",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "Fashion Forty",
-    "date": "2026",
-    "cover": "https://i.discogs.com/4L7CAfCQOGamKDi8MWlG3U-IFcGCKSjNCv2IB9JA16o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzQx/MzUyLTE3NzMyMjY0/NjktODkzMy5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/36741352-Fashion-Forty-LIMITLESS",
-    "key": "fashion forty|limitless",
-    "covers": [
-      "https://i.discogs.com/4L7CAfCQOGamKDi8MWlG3U-IFcGCKSjNCv2IB9JA16o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NzQx/MzUyLTE3NzMyMjY0/NjktODkzMy5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r37017603",
-    "title": "Mitridate 2",
-    "kind": "album",
-    "genre": "Rap",
-    "artist": "Axos",
-    "date": "2026",
-    "cover": "https://i.discogs.com/u2H__1BA7Kkdq61A1dszXIySNsKlOpUS0izCLKisVfU/rs:fit/g:sm/q:90/h:357/w:354/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDE3/NjAzLTE3NzU3MzMw/ODctNjYzNi5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37017603-Axos-Mitridate-2",
-    "key": "axos|mitridate 2",
-    "covers": [
-      "https://i.discogs.com/u2H__1BA7Kkdq61A1dszXIySNsKlOpUS0izCLKisVfU/rs:fit/g:sm/q:90/h:357/w:354/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDE3/NjAzLTE3NzU3MzMw/ODctNjYzNi5qcGVn.jpeg"
     ],
     "sources": [
       "discogs"
@@ -5869,28 +6534,6 @@
     "key": "zaghe|moustaches wheelie",
     "covers": [
       "https://i.discogs.com/YxwsaKD9FveokYEFenMvmpQOiSqsRTthvLIUxrYFup0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Njk4/ODU0LTE3NzI4MzU5/ODEtNDM3MS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r38381700",
-    "title": "Non Lasciar Morire La Giornata",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Golya Guzman & Han",
-    "date": "2026",
-    "cover": "https://i.discogs.com/-8KHj_ooSnUbafbZLQ7fV0ybGC-zY53zbSFzNR8i250/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mzgx/NzAwLTE3ODg5NTYx/NzgtMzQwMy5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38381700-Golya-Guzman-Han-Non-Lasciar-Morire-La-Giornata",
-    "key": "golya guzman|non lasciar morire la giornata",
-    "covers": [
-      "https://i.discogs.com/-8KHj_ooSnUbafbZLQ7fV0ybGC-zY53zbSFzNR8i250/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mzgx/NzAwLTE3ODg5NTYx/NzgtMzQwMy5qcGVn.jpeg"
     ],
     "sources": [
       "discogs"
@@ -5945,28 +6588,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-r38000499",
-    "title": "BARS & ARROWS",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Dj Rogo, Marinskij",
-    "date": "2026",
-    "cover": "https://i.discogs.com/BqF9UeYmnuIY5PpeDlj1vO90j3xzQakComC92BNjyaY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDAw/NDk5LTE3ODUyNDQ5/OTUtODAxNC5wbmc.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38000499-Dj-Rogo-Marinskij-BARS-ARROWS",
-    "key": "dj rogo|bars arrows",
-    "covers": [
-      "https://i.discogs.com/BqF9UeYmnuIY5PpeDlj1vO90j3xzQakComC92BNjyaY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDAw/NDk5LTE3ODUyNDQ5/OTUtODAxNC5wbmc.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-r39166767",
     "title": "LEGENDARY SHIT ONLY MIXTAPE",
     "kind": "mixtape",
@@ -5979,28 +6600,6 @@
     "key": "squito babe|legendary shit only mixtape",
     "covers": [
       "https://i.discogs.com/EM-6hEJdKAogyBE5rgDofAYdZsuGL1gv1k2Hzt_rNa0/rs:fit/g:sm/q:90/h:614/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTY2/NzY3LTE3OTU4MDA0/MTktMTU0NS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r37690038",
-    "title": "BAD MODE",
-    "kind": "album",
-    "genre": "Boom Bap",
-    "artist": "Hardfiz",
-    "date": "2026",
-    "cover": "https://i.discogs.com/0gUmXj8F9VQj37CivlMiwDdalZkyRg2MzE4d8zp_99M/rs:fit/g:sm/q:90/h:552/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njkw/MDM4LTE3ODIxMTg3/ODMtOTU5MC5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37690038-Hardfiz-BAD-MODE",
-    "key": "hardfiz|bad mode",
-    "covers": [
-      "https://i.discogs.com/0gUmXj8F9VQj37CivlMiwDdalZkyRg2MzE4d8zp_99M/rs:fit/g:sm/q:90/h:552/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njkw/MDM4LTE3ODIxMTg3/ODMtOTU5MC5qcGVn.jpeg"
     ],
     "sources": [
       "discogs"
@@ -6077,50 +6676,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-m4269396",
-    "title": "Essenza",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "Lilcr",
-    "date": "2026",
-    "cover": "https://i.discogs.com/XC7TUlOm4YtlrmYNjTmQp-vaylHokepoav7BQKLkmUU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzE1/MjgwLTE3ODIzODgw/NjMtNjQ3OC5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37715280-Lilcr-Essenza",
-    "key": "lilcr|essenza",
-    "covers": [
-      "https://i.discogs.com/XC7TUlOm4YtlrmYNjTmQp-vaylHokepoav7BQKLkmUU/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzE1/MjgwLTE3ODIzODgw/NjMtNjQ3OC5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4363704",
-    "title": "Dal Golfo Degli Angeli",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "Praci",
-    "date": "2026",
-    "cover": "https://i.discogs.com/h08g3NVMFwBsSQX_wpdsPvIh-75hAkTaDyW5SZcmCXA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjA2/Mjc3LTE3OTEwNTEw/NDYtMjgzNC5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38606277-Praci-Dal-Golfo-Degli-Angeli",
-    "key": "praci|dal golfo degli angeli",
-    "covers": [
-      "https://i.discogs.com/h08g3NVMFwBsSQX_wpdsPvIh-75hAkTaDyW5SZcmCXA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NjA2/Mjc3LTE3OTEwNTEw/NDYtMjgzNC5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-r37828899",
     "title": "Identità",
     "kind": "ep",
@@ -6165,70 +6720,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-r39164451",
-    "title": "Hermelin",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Pufuleti",
-    "date": "2026",
-    "cover": "https://i.discogs.com/xagZgnckwbTPQDcU5e1LG1xGTwdsEUmiwtvVPAiWL9E/rs:fit/g:sm/q:90/h:617/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTY0/NDUxLTE3OTU3ODU1/MzctMzgwNS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/39164451-Pufuleti-Hermelin",
-    "key": "pufuleti|hermelin",
-    "covers": [
-      "https://i.discogs.com/xagZgnckwbTPQDcU5e1LG1xGTwdsEUmiwtvVPAiWL9E/rs:fit/g:sm/q:90/h:617/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTY0/NDUxLTE3OTU3ODU1/MzctMzgwNS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r36412213",
-    "title": "Floema",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Faer",
-    "date": "2026",
-    "cover": null,
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/36412213-Faer-Floema",
-    "key": "faer|floema",
-    "covers": [],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r37161861",
-    "title": "Crash Out",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "Aira",
-    "date": "2026",
-    "cover": "https://i.discogs.com/WGFGhB6bihkr7IuNoJkJMiAd02JPs_MgB_A6M5kGvdM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTYx/ODYxLTE3NzcwNDc1/MDUtNTY5MC5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37161861-Aira-Crash-Out",
-    "key": "aira|crash out",
-    "covers": [
-      "https://i.discogs.com/WGFGhB6bihkr7IuNoJkJMiAd02JPs_MgB_A6M5kGvdM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTYx/ODYxLTE3NzcwNDc1/MDUtNTY5MC5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-m4101691",
     "title": "Skipless Skratch Tool + Beats",
     "kind": "album",
@@ -6240,28 +6731,6 @@
     "dcUrl": "https://www.discogs.com/release/36239236-DJ-IQ-Skipless-Skratch-Tool-Beats",
     "key": "dj iq|skipless skratch tool beats",
     "covers": [],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r38073066",
-    "title": "Mantra del mentre",
-    "kind": "album",
-    "genre": "Rap",
-    "artist": "STAPERA",
-    "date": "2026",
-    "cover": "https://i.discogs.com/BFFmZguTwNHG8afTH-l1tcSBSdnZRVEpvvDn3MblPxg/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDcz/MDY2LTE3ODU5OTkz/MzQtMzU5NC5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38073066-STAPERA-Mantra-del-mentre",
-    "key": "stapera|mantra del mentre",
-    "covers": [
-      "https://i.discogs.com/BFFmZguTwNHG8afTH-l1tcSBSdnZRVEpvvDn3MblPxg/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDcz/MDY2LTE3ODU5OTkz/MzQtMzU5NC5qcGVn.jpeg"
-    ],
     "sources": [
       "discogs"
     ],
@@ -6357,28 +6826,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-r37987698",
-    "title": "Palude",
-    "kind": "album",
-    "genre": "Rap",
-    "artist": "Blue Virus",
-    "date": "2026",
-    "cover": "https://i.discogs.com/_mzqSnScCI20Zij4YCds86mzHPAJal6SnGOQ1Ctt2Vc/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTg3/Njk4LTE3ODUxMDk2/MjgtMjAxMS5wbmc.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37987698-Blue-Virus-Palude",
-    "key": "blue virus|palude",
-    "covers": [
-      "https://i.discogs.com/_mzqSnScCI20Zij4YCds86mzHPAJal6SnGOQ1Ctt2Vc/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTg3/Njk4LTE3ODUxMDk2/MjgtMjAxMS5wbmc.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-r37020231",
     "title": "Si Riparano Ricordi",
     "kind": "album",
@@ -6411,116 +6858,6 @@
     "key": "clementino|the album",
     "covers": [
       "https://i.discogs.com/iW5Zx2rRKEBVWkg2r7tAzYSV9QYIcdXIR-FwFGEonBg/rs:fit/g:sm/q:90/h:604/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTQx/NDQxLTE3OTU1NjU3/NDgtOTE1OC5wbmc.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r38072991",
-    "title": "Hourglass",
-    "kind": "album",
-    "genre": "Rap",
-    "artist": "STAPERA",
-    "date": "2026",
-    "cover": "https://i.discogs.com/aOzhJyrLR6kEdUNlejg5JINHQVpylA3Aio5277PlkpQ/rs:fit/g:sm/q:90/h:521/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDcy/OTkxLTE3ODU5OTg3/MTMtMjMwMC5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38072991-STAPERA-Hourglass",
-    "key": "stapera|hourglass",
-    "covers": [
-      "https://i.discogs.com/aOzhJyrLR6kEdUNlejg5JINHQVpylA3Aio5277PlkpQ/rs:fit/g:sm/q:90/h:521/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDcy/OTkxLTE3ODU5OTg3/MTMtMjMwMC5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r38747340",
-    "title": "No Ice",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Maskk",
-    "date": "2026",
-    "cover": "https://i.discogs.com/kU0Bfw4X0y3u9-eZony9fa6Y1dqxpQzF2n2vSteqZMU/rs:fit/g:sm/q:90/h:622/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NzQ3/MzQwLTE3OTIyNDIz/NjYtNTY1NC5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38747340-Maskk-No-Ice",
-    "key": "maskk|no ice",
-    "covers": [
-      "https://i.discogs.com/kU0Bfw4X0y3u9-eZony9fa6Y1dqxpQzF2n2vSteqZMU/rs:fit/g:sm/q:90/h:622/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NzQ3/MzQwLTE3OTIyNDIz/NjYtNTY1NC5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-m4280307",
-    "title": "Bang Bang (Including Marcoradi Remixes)",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Dynamix",
-    "date": "2026",
-    "cover": "https://i.discogs.com/w_5DoA-CPEjdTUG1_vgPfOGjfwPJH5N_tw3bn-zyVFU/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Nzky/NDk0LTE3ODMxNzEx/MDQtNDQ2Ny5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37792494-Dynamix-Bang-Bang-Including-Marcoradi-Remixes",
-    "key": "dynamix|bang bang including marcoradi remixes",
-    "covers": [
-      "https://i.discogs.com/w_5DoA-CPEjdTUG1_vgPfOGjfwPJH5N_tw3bn-zyVFU/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Nzky/NDk0LTE3ODMxNzEx/MDQtNDQ2Ny5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r36782461",
-    "title": "Portrait Of Blue",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Marco Palmieri",
-    "date": "2026",
-    "cover": "https://i.discogs.com/L7MK4D5xG7V0m8u7vPUGsnAaTSZ_Ewe43vp0DL9Gy1E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzgy/NDYxLTE3NzM1OTcy/NjYtNTY2OS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/36782461-Marco-Palmieri-Portrait-Of-Blue",
-    "key": "marco palmieri|portrait of blue",
-    "covers": [
-      "https://i.discogs.com/L7MK4D5xG7V0m8u7vPUGsnAaTSZ_Ewe43vp0DL9Gy1E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Nzgy/NDYxLTE3NzM1OTcy/NjYtNTY2OS5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r37637301",
-    "title": "Fase Rem",
-    "kind": "album",
-    "genre": "Rap",
-    "artist": "Leon Faun",
-    "date": "2026",
-    "cover": "https://i.discogs.com/V7d3mpGAFEWT72CqGBwse_pXdp71qYB6BYlsdQTuVyY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjM3/MzAxLTE3ODE1NTQ4/MDgtNDc0OS5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37637301-Leon-Faun-Fase-Rem",
-    "key": "leon faun|fase rem",
-    "covers": [
-      "https://i.discogs.com/V7d3mpGAFEWT72CqGBwse_pXdp71qYB6BYlsdQTuVyY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjM3/MzAxLTE3ODE1NTQ4/MDgtNDc0OS5qcGVn.jpeg"
     ],
     "sources": [
       "discogs"
@@ -6575,28 +6912,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-r38373135",
-    "title": "Glitter Ep",
-    "kind": "ep",
-    "genre": "Hip Hop",
-    "artist": "Glitter Boy",
-    "date": "2026",
-    "cover": "https://i.discogs.com/FjUtzk7TTXOYDZIlSa4HAToEKwQEVtVg3PhRDISouas/rs:fit/g:sm/q:90/h:424/w:431/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mzcz/MTM1LTE3ODg4Nzk0/NjYtNzI1Ni5wbmc.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/38373135-Glitter-Boy-Glitter-Ep",
-    "key": "glitter boy|glitter",
-    "covers": [
-      "https://i.discogs.com/FjUtzk7TTXOYDZIlSa4HAToEKwQEVtVg3PhRDISouas/rs:fit/g:sm/q:90/h:424/w:431/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mzcz/MTM1LTE3ODg4Nzk0/NjYtNzI1Ni5wbmc.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-r37081914",
     "title": "Ben Venga / Manifesto",
     "kind": "album",
@@ -6608,72 +6923,6 @@
     "dcUrl": "https://www.discogs.com/release/37081914-Pooglia-Tribe-Ben-Venga-Manifesto",
     "key": "pooglia tribe|ben venga manifesto",
     "covers": [],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r39164085",
-    "title": "Sangha",
-    "kind": "album",
-    "genre": "Rap",
-    "artist": "Mace",
-    "date": "2026",
-    "cover": "https://i.discogs.com/mDlg6F3cS2Ho_TC2mFpjAmbA5TuEPJYxzvYYPOwUs5c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTY0/MDg1LTE3OTU3ODI5/NzMtMjg0Ni5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/39164085-Mace-Sangha",
-    "key": "mace|sangha",
-    "covers": [
-      "https://i.discogs.com/mDlg6F3cS2Ho_TC2mFpjAmbA5TuEPJYxzvYYPOwUs5c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTY0/MDg1LTE3OTU3ODI5/NzMtMjg0Ni5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r36850126",
-    "title": "Back Again",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Smile in progress CRU",
-    "date": "2026",
-    "cover": "https://i.discogs.com/fRFXqzqJdrXvUib-T9rPnBWc6OsMs5miplK3DeYVLNE/rs:fit/g:sm/q:90/h:630/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODUw/MTI2LTE3NzQyMTk1/MDgtNDA1Mi5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/36850126-Smile-in-progress-CRU-Back-Again",
-    "key": "smile in progress cru|back again",
-    "covers": [
-      "https://i.discogs.com/fRFXqzqJdrXvUib-T9rPnBWc6OsMs5miplK3DeYVLNE/rs:fit/g:sm/q:90/h:630/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODUw/MTI2LTE3NzQyMTk1/MDgtNDA1Mi5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r37437210",
-    "title": "Welcome To My Mind",
-    "kind": "album",
-    "genre": "Rap",
-    "artist": "Michele Maria 'The Thunderous Magician' Cuccovillo",
-    "date": "2026",
-    "cover": "https://i.discogs.com/xT4u6G6LaQWPa3Y7qAyqk3g3-ZgZw5nrAG_bSi0h1pY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDM3/MjEwLTE3Nzk3MDQx/MzctNjg3OC5wbmc.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37437210-Michele-Maria-The-Thunderous-Magician-Cuccovillo-Welcome-To-My-Mind",
-    "key": "michele maria the thunderous magician cuccovillo|welcome to my mind",
-    "covers": [
-      "https://i.discogs.com/xT4u6G6LaQWPa3Y7qAyqk3g3-ZgZw5nrAG_bSi0h1pY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDM3/MjEwLTE3Nzk3MDQx/MzctNjg3OC5wbmc.jpeg"
-    ],
     "sources": [
       "discogs"
     ],
@@ -6815,28 +7064,6 @@
     "editionsMerged": 1
   },
   {
-    "id": "dc-r37578501",
-    "title": "Next Generation Grooves (Vol.1)",
-    "kind": "ep",
-    "genre": "Hip Hop",
-    "artist": "Tazio Aprile",
-    "date": "2026",
-    "cover": "https://i.discogs.com/irWvd4T1pVp59YrXnnHlQXz1Ma-8f0_zFZYlCKwLWNQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTc4/NTAxLTE3ODA5OTIw/NDUtNzQwNS5wbmc.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37578501-Tazio-Aprile-Next-Generation-Grooves-Vol1",
-    "key": "tazio aprile|next generation grooves vol 1",
-    "covers": [
-      "https://i.discogs.com/irWvd4T1pVp59YrXnnHlQXz1Ma-8f0_zFZYlCKwLWNQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTc4/NTAxLTE3ODA5OTIw/NDUtNzQwNS5wbmc.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
     "id": "dc-r37456707",
     "title": "1000%",
     "kind": "album",
@@ -6871,28 +7098,6 @@
     "key": "dasto|if i can t remix",
     "covers": [
       "https://i.discogs.com/GrSZvgY-oK9hkWtgJTjKxFSn7yhbhlYLhjJSsbO6nj4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mjgw/MTAwLTE3NzgyMDUw/MzYtOTE3My5qcGVn.jpeg"
-    ],
-    "sources": [
-      "discogs"
-    ],
-    "dzUrl": null,
-    "spUrl": null,
-    "mbUrl": null,
-    "editionsMerged": 1
-  },
-  {
-    "id": "dc-r37739313",
-    "title": "Ghosting",
-    "kind": "album",
-    "genre": "Hip Hop",
-    "artist": "Artura",
-    "date": "2026",
-    "cover": "https://i.discogs.com/zQbTeGr_RMjad7NB90SrQ3EIBf9oSkDxUVVnszpBAro/rs:fit/g:sm/q:90/h:552/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzM5/MzEzLTE3ODI3MTA0/NDItNTQ3Mi5qcGVn.jpeg",
-    "source": "discogs",
-    "dcUrl": "https://www.discogs.com/release/37739313-Artura-Ghosting",
-    "key": "artura|ghosting",
-    "covers": [
-      "https://i.discogs.com/zQbTeGr_RMjad7NB90SrQ3EIBf9oSkDxUVVnszpBAro/rs:fit/g:sm/q:90/h:552/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzM5/MzEzLTE3ODI3MTA0/NDItNTQ3Mi5qcGVn.jpeg"
     ],
     "sources": [
       "discogs"
