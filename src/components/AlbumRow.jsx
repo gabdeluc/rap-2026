@@ -27,7 +27,7 @@ export default function AlbumRow({ album, onOpen }) {
         </div>
         <div className="flex items-center gap-gutter-md shrink-0">
           <span className="inline-flex px-2 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface font-mono text-mono-sm uppercase">
-            {album.kind}
+            {album.editionLabel ?? album.kind}
           </span>
         </div>
       </button>

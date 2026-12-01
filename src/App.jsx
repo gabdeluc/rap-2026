@@ -70,6 +70,20 @@ export default function App() {
     [filters, hiddenKeys, showHidden],
   );
 
+  const hiddenMatches = useMemo(
+    () =>
+      showHidden
+        ? 0
+        : ALBUMS.filter(
+            (a) =>
+              hiddenKeys.has(a.key) &&
+              (filters.month === "Tutti" || a.monthKey === filters.month) &&
+              (filters.kind === "Tutti" || a.kind === filters.kind) &&
+              matchesQuery(a, filters.query),
+          ).length,
+    [filters, hiddenKeys, showHidden],
+  );
+
   return (
     <div className="min-h-screen flex flex-col">
       {/* Header */}
@@ -248,8 +262,34 @@ export default function App() {
                   ? "Lancia gli script in /scripts per generare src/data/albums.json."
                   : "Prova a cambiare mese di uscita, formato o parola chiave."}
               </p>
+              {hiddenMatches > 0 && (
+                <p className="font-body text-body-md text-light-on-surface-variant">
+                  {hiddenMatches === 1
+                    ? "C'è 1 risultato corrispondente tra gli album nascosti."
+                    : `Ci sono ${hiddenMatches} risultati corrispondenti tra gli album nascosti.`}
+                </p>
+              )}
             </div>
-            {ALBUMS.length > 0 && (
+            <div className="flex flex-wrap items-center justify-center gap-gutter-sm">
+              {hiddenMatches > 0 && (
+                <button
+                  type="button"
+                  onClick={() => setShowHidden(true)}
+                  className="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant text-light-on-surface hover:border-light-on-surface transition-colors duration-state-change"
+                >
+                  <span className="font-label text-label-lg">Mostra risultati nascosti</span>
+                </button>
+              )}
+              {filters.query && (filters.month !== "Tutti" || filters.kind !== "Tutti") && (
+                <button
+                  type="button"
+                  onClick={() => setFilters((f) => ({ ...f, month: "Tutti", kind: "Tutti" }))}
+                  className="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant text-light-on-surface hover:border-light-on-surface transition-colors duration-state-change"
+                >
+                  <span className="font-label text-label-lg">Cerca in tutto il catalogo</span>
+                </button>
+              )}
+              {ALBUMS.length > 0 && (
               <button
                 type="button"
                 onClick={() => setFilters(INITIAL_FILTERS)}
@@ -258,6 +298,7 @@ export default function App() {
                 <span className="font-label text-label-lg">Azzera filtri</span>
               </button>
             )}
+            </div>
           </section>
         ) : view === "grid" ? (
           <section

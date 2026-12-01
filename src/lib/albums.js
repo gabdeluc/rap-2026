@@ -21,7 +21,16 @@ export const KIND_OPTIONS = [
 ];
 
 const fold = (s) =>
-  s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  String(s ?? "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
+    .trim();
+
+function getEditionLabel(title) {
+  return /\bdeluxe\b/i.test(String(title ?? "")) ? "Deluxe" : null;
+}
 
 function enrich(album) {
   const [year, mm, dd] = (album.date ?? "").split("-");
@@ -41,6 +50,12 @@ function enrich(album) {
       : year;
 
   const age = hasDay ? Date.now() - Date.parse(album.date) : null;
+  const editionLabel = getEditionLabel(album.title);
+  const creditedArtists = Array.isArray(album.artistCredits)
+    ? album.artistCredits
+        .map((credit) => (typeof credit === "string" ? credit : credit?.name))
+        .filter(Boolean)
+    : [];
 
   return {
     ...album,
@@ -51,7 +66,8 @@ function enrich(album) {
     fullDate,
     dateIsPartial: !hasDay,
     isNew: age !== null && age >= 0 && age <= NEW_WINDOW_DAYS * DAY,
-    searchText: fold(`${album.title} ${album.artist}`),
+    editionLabel,
+    searchText: fold([album.title, album.artist, ...creditedArtists, editionLabel].filter(Boolean).join(" ")),
   };
 }
 
@@ -74,6 +90,6 @@ export const MONTH_OPTIONS = (() => {
 })();
 
 export function matchesQuery(album, query) {
-  const q = fold(query.trim());
-  return !q || album.searchText.includes(q);
+  const terms = fold(query).split(" ").filter(Boolean);
+  return terms.length === 0 || terms.every((term) => album.searchText.includes(term));
 }

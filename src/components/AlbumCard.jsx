@@ -15,7 +15,7 @@ export default function AlbumCard({ album, onOpen }) {
           iconClassName="text-5xl"
         />
         <span className="absolute top-2 left-2 px-1.5 py-0.5 rounded-sm bg-light-inverse-surface text-light-inverse-on-surface font-mono text-mono-sm uppercase">
-          {album.kind}
+          {album.editionLabel ?? album.kind}
         </span>
         {album.isNew && (
           <span className="absolute top-2 right-2 px-1.5 py-0.5 rounded-sm bg-light-primary text-light-on-primary font-mono text-mono-sm">

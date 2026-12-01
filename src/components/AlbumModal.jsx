@@ -58,7 +58,7 @@ export default function AlbumModal({ album, hidden, onToggleHidden, onClose }) {
             />
             <div className="flex flex-col gap-1 min-w-0">
               <span className="font-mono text-mono-sm text-light-primary uppercase">
-                {album.kind} · {album.fullDate}
+                {album.editionLabel ?? album.kind} · {album.fullDate}
               </span>
               <h2 id="modal-title" className="font-headline text-headline-md text-light-on-surface">
                 {album.title}
