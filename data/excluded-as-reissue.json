@@ -1,9 +1,21 @@
 [
   {
-    "key": "jovanotti|niuiorcherubini brooklyn studio jova session 25",
-    "artist": "Jovanotti",
-    "title": "NIUIORCHERUBINI (BROOKLYN STUDIO, JOVA SESSION 25)",
-    "date": "2026-01-28",
+    "key": "o k h o|la caffetteria",
+    "artist": "o k h o",
+    "title": "La Caffetteria",
+    "date": "2026-08-12",
+    "sources": [
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "MusicBrainz"
+    ]
+  },
+  {
+    "key": "o k h o|panacea",
+    "artist": "o k h o",
+    "title": "Panacèa",
+    "date": "2026-08-08",
     "sources": [
       "deezer"
     ],
@@ -25,24 +37,35 @@
     ]
   },
   {
-    "key": "ernia|per soldi e per amore",
-    "artist": "Ernia",
-    "title": "PER SOLDI E PER AMORE",
-    "date": "2026-05-11",
+    "key": "achille lauro|comuni immortali",
+    "artist": "Achille Lauro",
+    "title": "Comuni Immortali",
+    "date": "2026-04-17",
     "sources": [
       "deezer",
-      "deezer"
+      "spotify"
     ],
     "olderSeenOn": [
-      "MusicBrainz",
       "Deezer"
     ]
   },
   {
-    "key": "articolo 31|e natale ma io non ci sto dentro",
-    "artist": "Articolo 31",
-    "title": "È Natale (Ma io non ci sto dentro)",
+    "key": "jovanotti|niuiorcherubini brooklyn studio jova session 25",
+    "artist": "Jovanotti",
+    "title": "NIUIORCHERUBINI (BROOKLYN STUDIO, JOVA SESSION 25)",
     "date": "2026-01-28",
+    "sources": [
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "MusicBrainz"
+    ]
+  },
+  {
+    "key": "dj gruff|o tutto o niente",
+    "artist": "Dj Gruff",
+    "title": "O tutto o niente (Remastered 2026)",
+    "date": "2026-03-28",
     "sources": [
       "deezer"
     ],
@@ -87,30 +110,6 @@
     ]
   },
   {
-    "key": "saito|la caffetteria",
-    "artist": "Saito",
-    "title": "La Caffetteria",
-    "date": "2026-08-12",
-    "sources": [
-      "deezer"
-    ],
-    "olderSeenOn": [
-      "MusicBrainz"
-    ]
-  },
-  {
-    "key": "saito|panacea",
-    "artist": "Saito",
-    "title": "Panacèa",
-    "date": "2026-08-08",
-    "sources": [
-      "deezer"
-    ],
-    "olderSeenOn": [
-      "MusicBrainz"
-    ]
-  },
-  {
     "key": "o k h o|dog days",
     "artist": "o k h o",
     "title": "Dog Days",
@@ -123,35 +122,22 @@
     ]
   },
   {
-    "key": "achille lauro|comuni immortali",
-    "artist": "Achille Lauro",
-    "title": "Comuni Immortali",
-    "date": "2026-04-17",
+    "key": "blue virus|fosse per lei",
+    "artist": "Blue Virus",
+    "title": "Fosse Per Lei (10th Anniversary)",
+    "date": "2026-11-02",
     "sources": [
-      "deezer",
-      "spotify"
+      "deezer"
     ],
     "olderSeenOn": [
       "Deezer"
     ]
   },
   {
-    "key": "dj gruff|o tutto o niente",
-    "artist": "DJ Gruff",
-    "title": "O tutto o niente (Remastered 2026)",
-    "date": "2026-03-28",
-    "sources": [
-      "deezer"
-    ],
-    "olderSeenOn": [
-      "MusicBrainz"
-    ]
-  },
-  {
-    "key": "emis killa|terza stagione",
-    "artist": "Emis Killa",
-    "title": "Terza Stagione",
-    "date": "2026-10-14",
+    "key": "articolo 31|e natale ma io non ci sto dentro",
+    "artist": "Articolo 31",
+    "title": "È Natale (Ma io non ci sto dentro)",
+    "date": "2026-01-28",
     "sources": [
       "deezer"
     ],
@@ -170,6 +156,240 @@
     ],
     "olderSeenOn": [
       "MusicBrainz"
+    ]
+  },
+  {
+    "key": "ernia|per soldi e per amore",
+    "artist": "Ernia",
+    "title": "PER SOLDI E PER AMORE",
+    "date": "2026-05-11",
+    "sources": [
+      "deezer",
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "MusicBrainz",
+      "Deezer"
+    ]
+  },
+  {
+    "key": "emis killa|terza stagione",
+    "artist": "Emis Killa",
+    "title": "Terza Stagione",
+    "date": "2026-10-14",
+    "sources": [
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "MusicBrainz"
+    ]
+  },
+  {
+    "key": "tredici pietro|non guardare giu",
+    "artist": "Tredici Pietro",
+    "title": "NON GUARDARE + GIÙ",
+    "date": "2026-02-23",
+    "sources": [
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "Deezer"
+    ]
+  },
+  {
+    "key": "mondo marcio|solo un uomo",
+    "artist": "Mondo Marcio",
+    "title": "Solo Un Uomo - XX Anniversary",
+    "date": "2026-01-23",
+    "sources": [
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "Deezer"
+    ]
+  },
+  {
+    "key": "kuremino|best",
+    "artist": "Kuremino",
+    "title": "Best",
+    "date": "2026-02-19",
+    "sources": [
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "Deezer"
+    ]
+  },
+  {
+    "key": "ocha|",
+    "artist": "Ocha",
+    "title": "ぜんぶだれかの二番手だった",
+    "date": "2026-07-07",
+    "sources": [
+      "deezer",
+      "deezer",
+      "deezer",
+      "deezer",
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "Deezer"
+    ]
+  },
+  {
+    "key": "slings|too clean",
+    "artist": "Slings",
+    "title": "Too Clean (Deluxe)",
+    "date": "2026-01-22",
+    "sources": [
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "Deezer"
+    ]
+  },
+  {
+    "key": "rooc lee|rockstar syndrome",
+    "artist": "rooc lee",
+    "title": "Rockstar Syndrome",
+    "date": "2026",
+    "sources": [
+      "discogs"
+    ],
+    "olderSeenOn": [
+      "Deezer"
+    ]
+  },
+  {
+    "key": "og bigg dabb|ranking slackest",
+    "artist": "OG Bigg Dabb, Il Torsolo",
+    "title": "Ranking Slackest",
+    "date": "2026",
+    "sources": [
+      "discogs"
+    ],
+    "olderSeenOn": [
+      "Deezer"
+    ]
+  },
+  {
+    "key": "arcobaledo|stalin veste asics",
+    "artist": "Arcobaledo",
+    "title": "Stalin Veste Asics",
+    "date": "2026",
+    "sources": [
+      "discogs"
+    ],
+    "olderSeenOn": [
+      "Deezer"
+    ]
+  },
+  {
+    "key": "pepe nocciola|baci da busca",
+    "artist": "Pepe Nocciola, G Farmerz",
+    "title": "Baci Da Busca",
+    "date": "2026",
+    "sources": [
+      "discogs"
+    ],
+    "olderSeenOn": [
+      "Deezer"
+    ]
+  },
+  {
+    "key": "toni zeno|weltanschauung sambusoda",
+    "artist": "Toni Zeno, Fid Mella",
+    "title": "Weltanschauung Sambusoda",
+    "date": "2026",
+    "sources": [
+      "discogs"
+    ],
+    "olderSeenOn": [
+      "Deezer"
+    ]
+  },
+  {
+    "key": "cwus|the butterfly that stung the bee",
+    "artist": "CWus",
+    "title": "The Butterfly That Stung The Bee",
+    "date": "2026",
+    "sources": [
+      "discogs"
+    ],
+    "olderSeenOn": [
+      "Deezer"
+    ]
+  },
+  {
+    "key": "sonny purini|murdat",
+    "artist": "Sonny Purini",
+    "title": "MURDAT",
+    "date": "2026",
+    "sources": [
+      "discogs"
+    ],
+    "olderSeenOn": [
+      "Deezer"
+    ]
+  },
+  {
+    "key": "simba la rue|crimi",
+    "artist": "Simba la Rue",
+    "title": "CRIMI",
+    "date": "2026",
+    "sources": [
+      "discogs"
+    ],
+    "olderSeenOn": [
+      "Deezer"
+    ]
+  },
+  {
+    "key": "montenero|legacy",
+    "artist": "Montenero",
+    "title": "Legacy",
+    "date": "2026",
+    "sources": [
+      "discogs"
+    ],
+    "olderSeenOn": [
+      "Deezer"
+    ]
+  },
+  {
+    "key": "peter wit|giovani d oggi",
+    "artist": "Peter Wit",
+    "title": "Giovani D'oggi",
+    "date": "2026",
+    "sources": [
+      "discogs"
+    ],
+    "olderSeenOn": [
+      "Deezer"
+    ]
+  },
+  {
+    "key": "dj jad|alboom",
+    "artist": "DJ Jad, Wlady",
+    "title": "Alboom",
+    "date": "2026",
+    "sources": [
+      "discogs"
+    ],
+    "olderSeenOn": [
+      "Deezer"
+    ]
+  },
+  {
+    "key": "stapera|sospesi nel mai",
+    "artist": "STAPERA",
+    "title": "SOSpesi nel mai",
+    "date": "2026",
+    "sources": [
+      "discogs"
+    ],
+    "olderSeenOn": [
+      "Deezer"
     ]
   },
   {

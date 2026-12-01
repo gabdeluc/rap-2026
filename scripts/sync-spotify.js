@@ -84,11 +84,20 @@ const log = (...a) => console.log(...a);
 class StopError extends Error {}
 
 // ---------------------------------------------------------------- stato
-let db = { version: 1, poolDoneAt: null, validGenres: [], artists: {}, rejected: {}, albums: {}, older: {} };
+let db = { version: 1, sweepVersion: 2, poolDoneAt: null, validGenres: [], artists: {}, rejected: {}, albums: {}, older: {} };
 
 async function loadDb() {
   try {
-    db = { ...db, ...JSON.parse(await readFile(DB_FILE, "utf8")) };
+    const loaded = JSON.parse(await readFile(DB_FILE, "utf8"));
+    db = { ...db, ...loaded };
+    // Le ricerche per genere salvate da versioni precedenti si fermavano alla prima pagina
+    // corta: le rifaccio una volta con la versione corretta.
+    if ((loaded.sweepVersion ?? 1) < 2) {
+      db.sweptGenres = [];
+      db.validGenres = [];
+      db.sweepVersion = 2;
+      log("Lo stato salvato viene da una versione precedente: rifaccio la ricerca per genere.");
+    }
     log(
       `Stato caricato: ${Object.keys(db.artists).length} artisti, ${Object.keys(db.albums).length} album 2026 gia' trovati.`,
     );
