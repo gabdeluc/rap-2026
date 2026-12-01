@@ -18,6 +18,7 @@ import {
 const INPUTS = [
   "src/data/albums-raw.json", // MusicBrainz
   "src/data/albums-deezer.json",
+  "src/data/albums-deezer-discovered.json", // discovery Deezer separata
   "src/data/albums-discogs.json",
   "src/data/albums-spotify.json",
 ];
@@ -35,13 +36,14 @@ for (const file of INPUTS) {
   }
 }
 
-// Uscite precedenti al 2026 degli stessi artisti (MusicBrainz e Deezer):
+// Uscite precedenti al 2026 degli stessi artisti (MusicBrainz, Deezer e Spotify):
 // se un "album 2026" coincide con una di queste e' una ristampa, non una novita'
 // Per ogni chiave ricordo anche QUALE fonte ha segnalato la versione precedente: serve a
 // controllare le esclusioni a mano.
 const OLDER_FILES = {
   "data/older-mb.json": "MusicBrainz",
   "data/older-dz.json": "Deezer",
+  "data/older-dz-discovered.json": "Deezer discovery",
   "data/older-sp.json": "Spotify",
 };
 const olderKeys = new Map(); // chiave -> Set di fonti

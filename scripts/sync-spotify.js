@@ -3,6 +3,7 @@
 //   node scripts/sync-spotify.js              sincronizza (riprende da dove era arrivato)
 //   node scripts/sync-spotify.js --force      ricontrolla tutti gli artisti
 //   node scripts/sync-spotify.js --no-discover  salta la ricerca per genere
+//   node scripts/sync-spotify.js --rescan-genres riscopre i generi senza forzare tutti gli artisti
 //   node scripts/sync-spotify.js --deep       ricerca approfondita (molte piu' richieste)
 //   node scripts/sync-spotify.js --use-known  parte anche da data/artists-v2.json (i vecchi 191)
 //   node scripts/sync-spotify.js --standalone scrive direttamente src/data/albums.json (di solito NON serve)
@@ -28,6 +29,7 @@
 //     e src/data/albums.json viene rigenerato alla fine.
 
 import { Buffer } from "node:buffer";
+import { execFileSync } from "node:child_process";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import process from "node:process";
 import {
@@ -64,6 +66,7 @@ const GENRE_QUERIES = [
 
 const args = new Set(process.argv.slice(2));
 const FORCE = args.has("--force");
+const RESCAN_GENRES = args.has("--rescan-genres");
 const NO_DISCOVER = args.has("--no-discover");
 const REBUILD = args.has("--rebuild");
 const DEEP = args.has("--deep");
@@ -284,7 +287,7 @@ async function sweepGenre(query, { stopWhenDry = false } = {}) {
 async function discoverByGenre() {
   const swept = new Set(db.sweptGenres ?? []);
   for (const genre of GENRE_QUERIES) {
-    if (!FORCE && !DEEP && swept.has(genre)) continue; // gia' fatto in un lancio precedente
+    if (!FORCE && !DEEP && !RESCAN_GENRES && swept.has(genre)) continue; // gia' fatto, salvo scansione esplicita
     const base = `genre:"${genre}"`;
     const r = await sweepGenre(base);
     if (r.seen > 0) swept.add(genre);
@@ -694,6 +697,9 @@ async function main() {
 
   if (REBUILD) {
     await writeOutput();
+    if (!STANDALONE) {
+      execFileSync(process.execPath, ["scripts/clean-albums.js"], { stdio: "inherit" });
+    }
     return;
   }
 
@@ -713,7 +719,7 @@ async function main() {
   process.on("SIGINT", async () => {
     log("\nInterrotto: salvo lo stato...");
     await saveDb();
-    process.exit(0);
+    process.exit(130);
   });
 
   if (!NO_DISCOVER) await discoverByGenre();
@@ -753,6 +759,7 @@ try {
   } else {
     console.error("\nErrore imprevisto:", err);
   }
+  process.exitCode = 1;
   await saveDb();
   console.log("Stato salvato: rilanciando lo script riparte da qui.");
 }

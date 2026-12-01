@@ -16,8 +16,8 @@
 //  3. Un candidato entra solo se ha almeno un album del 2026 classificato da Deezer come
 //     Rap/Hip Hop. L'elenco completo dei candidati (accettati e scartati) e' in
 //     data/deezer-candidates.json, da controllare a occhio.
-//  4. Scrive src/data/albums-deezer.json e data/older-dz.json, gli stessi file di fetch-deezer.js
-//     (lo sostituisce): poi lancia clean-albums.js come sempre.
+//  4. Scrive src/data/albums-deezer-discovered.json e data/older-dz-discovered.json,
+//     separati da fetch-deezer.js; clean-albums.js unisce entrambe le fonti.
 
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import process from "node:process";
@@ -200,11 +200,10 @@ for (const [i, artist] of list.entries()) {
   }
 
   let accepted = true;
-  let reason = "artista noto";
   if (artist.via === "related") {
     // un candidato entra solo se almeno uno dei suoi album 2026 e' Rap/Hip Hop
     accepted = false;
-    reason = mine.length ? "nessun album 2026 Rap/Hip Hop" : "nessun album 2026";
+    let reason = mine.length ? "nessun album 2026 Rap/Hip Hop" : "nessun album 2026";
     for (const a of mine.slice(0, 3)) {
       if (await isRapAlbum(a)) {
         accepted = true;
@@ -241,8 +240,8 @@ for (const [i, artist] of list.entries()) {
 
 await mkdir("src/data", { recursive: true });
 await mkdir("data", { recursive: true });
-await writeFile("src/data/albums-deezer.json", JSON.stringify([...albums.values()], null, 2));
-await writeFile("data/older-dz.json", JSON.stringify(older, null, 2));
+await writeFile("src/data/albums-deezer-discovered.json", JSON.stringify([...albums.values()], null, 2));
+await writeFile("data/older-dz-discovered.json", JSON.stringify(older, null, 2));
 report.sort((a, b) => b.links - a.links);
 await writeFile("data/deezer-candidates.json", JSON.stringify(report, null, 2));
 
@@ -256,5 +255,5 @@ if (!NO_EXPAND) {
   }
   console.log("  Elenco completo, anche scartati: data/deezer-candidates.json");
 }
-console.log("Salvati src/data/albums-deezer.json e data/older-dz.json.");
+console.log("Salvati src/data/albums-deezer-discovered.json e data/older-dz-discovered.json.");
 console.log("Ora lancia:  node scripts/clean-albums.js");
