@@ -586,5 +586,19 @@
     "dateSource": "Spotify Web API",
     "dateSourceUrl": "https://open.spotify.com/album/1QGXWCX2wriyaa9a1HH7yD",
     "automatic": true
+  },
+  {
+    "key": "click head|winter warz",
+    "date": "2026-02-27",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4dIr5LzGtnGrcw5pZma8iE",
+    "automatic": true
+  },
+  {
+    "key": "sadturs|no regular music 2 5",
+    "date": "2026-04-03",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/7jfo9OmUMjGCPM2Ad0SS6n",
+    "automatic": true
   }
 ]

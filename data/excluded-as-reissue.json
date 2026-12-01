@@ -1,21 +1,9 @@
 [
   {
-    "key": "o k h o|la caffetteria",
-    "artist": "o k h o",
-    "title": "La Caffetteria",
-    "date": "2026-08-12",
-    "sources": [
-      "deezer"
-    ],
-    "olderSeenOn": [
-      "MusicBrainz"
-    ]
-  },
-  {
-    "key": "o k h o|panacea",
-    "artist": "o k h o",
-    "title": "Panacèa",
-    "date": "2026-08-08",
+    "key": "jovanotti|niuiorcherubini brooklyn studio jova session 25",
+    "artist": "Jovanotti",
+    "title": "NIUIORCHERUBINI (BROOKLYN STUDIO, JOVA SESSION 25)",
+    "date": "2026-01-28",
     "sources": [
       "deezer"
     ],
@@ -33,39 +21,30 @@
     ],
     "olderSeenOn": [
       "MusicBrainz",
-      "Deezer"
+      "Deezer",
+      "Deezer discovery"
     ]
   },
   {
-    "key": "achille lauro|comuni immortali",
-    "artist": "Achille Lauro",
-    "title": "Comuni Immortali",
-    "date": "2026-04-17",
+    "key": "ernia|per soldi e per amore",
+    "artist": "Ernia",
+    "title": "PER SOLDI E PER AMORE",
+    "date": "2026-05-11",
     "sources": [
       "deezer",
-      "spotify"
-    ],
-    "olderSeenOn": [
-      "Deezer"
-    ]
-  },
-  {
-    "key": "jovanotti|niuiorcherubini brooklyn studio jova session 25",
-    "artist": "Jovanotti",
-    "title": "NIUIORCHERUBINI (BROOKLYN STUDIO, JOVA SESSION 25)",
-    "date": "2026-01-28",
-    "sources": [
       "deezer"
     ],
     "olderSeenOn": [
-      "MusicBrainz"
+      "MusicBrainz",
+      "Deezer",
+      "Deezer discovery"
     ]
   },
   {
-    "key": "dj gruff|o tutto o niente",
-    "artist": "Dj Gruff",
-    "title": "O tutto o niente (Remastered 2026)",
-    "date": "2026-03-28",
+    "key": "articolo 31|e natale ma io non ci sto dentro",
+    "artist": "Articolo 31",
+    "title": "È Natale (Ma io non ci sto dentro)",
+    "date": "2026-01-28",
     "sources": [
       "deezer"
     ],
@@ -110,6 +89,30 @@
     ]
   },
   {
+    "key": "o k h o|la caffetteria",
+    "artist": "o k h o",
+    "title": "La Caffetteria",
+    "date": "2026-08-12",
+    "sources": [
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "MusicBrainz"
+    ]
+  },
+  {
+    "key": "o k h o|panacea",
+    "artist": "o k h o",
+    "title": "Panacèa",
+    "date": "2026-08-08",
+    "sources": [
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "MusicBrainz"
+    ]
+  },
+  {
     "key": "o k h o|dog days",
     "artist": "o k h o",
     "title": "Dog Days",
@@ -122,22 +125,36 @@
     ]
   },
   {
-    "key": "blue virus|fosse per lei",
-    "artist": "Blue Virus",
-    "title": "Fosse Per Lei (10th Anniversary)",
-    "date": "2026-11-02",
+    "key": "achille lauro|comuni immortali",
+    "artist": "Achille Lauro",
+    "title": "Comuni Immortali",
+    "date": "2026-04-17",
+    "sources": [
+      "deezer",
+      "spotify"
+    ],
+    "olderSeenOn": [
+      "Deezer",
+      "Deezer discovery"
+    ]
+  },
+  {
+    "key": "dj gruff|o tutto o niente",
+    "artist": "Dj Gruff",
+    "title": "O tutto o niente (Remastered 2026)",
+    "date": "2026-03-28",
     "sources": [
       "deezer"
     ],
     "olderSeenOn": [
-      "Deezer"
+      "MusicBrainz"
     ]
   },
   {
-    "key": "articolo 31|e natale ma io non ci sto dentro",
-    "artist": "Articolo 31",
-    "title": "È Natale (Ma io non ci sto dentro)",
-    "date": "2026-01-28",
+    "key": "emis killa|terza stagione",
+    "artist": "Emis Killa",
+    "title": "Terza Stagione",
+    "date": "2026-10-14",
     "sources": [
       "deezer"
     ],
@@ -159,29 +176,15 @@
     ]
   },
   {
-    "key": "ernia|per soldi e per amore",
-    "artist": "Ernia",
-    "title": "PER SOLDI E PER AMORE",
-    "date": "2026-05-11",
-    "sources": [
-      "deezer",
-      "deezer"
-    ],
-    "olderSeenOn": [
-      "MusicBrainz",
-      "Deezer"
-    ]
-  },
-  {
-    "key": "emis killa|terza stagione",
-    "artist": "Emis Killa",
-    "title": "Terza Stagione",
-    "date": "2026-10-14",
+    "key": "blue virus|fosse per lei",
+    "artist": "Blue Virus",
+    "title": "Fosse Per Lei (10th Anniversary)",
+    "date": "2026-11-02",
     "sources": [
       "deezer"
     ],
     "olderSeenOn": [
-      "MusicBrainz"
+      "Deezer discovery"
     ]
   },
   {
@@ -193,7 +196,7 @@
       "deezer"
     ],
     "olderSeenOn": [
-      "Deezer"
+      "Deezer discovery"
     ]
   },
   {
@@ -205,7 +208,7 @@
       "deezer"
     ],
     "olderSeenOn": [
-      "Deezer"
+      "Deezer discovery"
     ]
   },
   {
@@ -217,7 +220,7 @@
       "deezer"
     ],
     "olderSeenOn": [
-      "Deezer"
+      "Deezer discovery"
     ]
   },
   {
@@ -233,7 +236,7 @@
       "deezer"
     ],
     "olderSeenOn": [
-      "Deezer"
+      "Deezer discovery"
     ]
   },
   {
@@ -245,7 +248,7 @@
       "deezer"
     ],
     "olderSeenOn": [
-      "Deezer"
+      "Deezer discovery"
     ]
   },
   {
@@ -257,7 +260,7 @@
       "discogs"
     ],
     "olderSeenOn": [
-      "Deezer"
+      "Deezer discovery"
     ]
   },
   {
@@ -269,19 +272,7 @@
       "discogs"
     ],
     "olderSeenOn": [
-      "Deezer"
-    ]
-  },
-  {
-    "key": "arcobaledo|stalin veste asics",
-    "artist": "Arcobaledo",
-    "title": "Stalin Veste Asics",
-    "date": "2026",
-    "sources": [
-      "discogs"
-    ],
-    "olderSeenOn": [
-      "Deezer"
+      "Deezer discovery"
     ]
   },
   {
@@ -293,19 +284,19 @@
       "discogs"
     ],
     "olderSeenOn": [
-      "Deezer"
+      "Deezer discovery"
     ]
   },
   {
-    "key": "toni zeno|weltanschauung sambusoda",
-    "artist": "Toni Zeno, Fid Mella",
-    "title": "Weltanschauung Sambusoda",
+    "key": "arcobaledo|stalin veste asics",
+    "artist": "Arcobaledo",
+    "title": "Stalin Veste Asics",
     "date": "2026",
     "sources": [
       "discogs"
     ],
     "olderSeenOn": [
-      "Deezer"
+      "Deezer discovery"
     ]
   },
   {
@@ -317,7 +308,7 @@
       "discogs"
     ],
     "olderSeenOn": [
-      "Deezer"
+      "Deezer discovery"
     ]
   },
   {
@@ -329,19 +320,44 @@
       "discogs"
     ],
     "olderSeenOn": [
-      "Deezer"
+      "Deezer discovery"
     ]
   },
   {
-    "key": "simba la rue|crimi",
-    "artist": "Simba la Rue",
-    "title": "CRIMI",
+    "key": "fablo seed|hyperion",
+    "artist": "Fablo Seed & Nezra",
+    "title": "Hyperion",
     "date": "2026",
     "sources": [
       "discogs"
     ],
     "olderSeenOn": [
-      "Deezer"
+      "Deezer discovery"
+    ]
+  },
+  {
+    "key": "toni zeno|weltanschauung sambusoda",
+    "artist": "Toni Zeno, Fid Mella",
+    "title": "Weltanschauung Sambusoda",
+    "date": "2026",
+    "sources": [
+      "discogs"
+    ],
+    "olderSeenOn": [
+      "Deezer discovery"
+    ]
+  },
+  {
+    "key": "peter wit|giovani d oggi",
+    "artist": "Peter Wit",
+    "title": "Giovani D'oggi (54 Edition)",
+    "date": "2026",
+    "sources": [
+      "discogs",
+      "discogs"
+    ],
+    "olderSeenOn": [
+      "Deezer discovery"
     ]
   },
   {
@@ -353,19 +369,7 @@
       "discogs"
     ],
     "olderSeenOn": [
-      "Deezer"
-    ]
-  },
-  {
-    "key": "peter wit|giovani d oggi",
-    "artist": "Peter Wit",
-    "title": "Giovani D'oggi",
-    "date": "2026",
-    "sources": [
-      "discogs"
-    ],
-    "olderSeenOn": [
-      "Deezer"
+      "Deezer discovery"
     ]
   },
   {
@@ -377,7 +381,7 @@
       "discogs"
     ],
     "olderSeenOn": [
-      "Deezer"
+      "Deezer discovery"
     ]
   },
   {
@@ -389,7 +393,7 @@
       "discogs"
     ],
     "olderSeenOn": [
-      "Deezer"
+      "Deezer discovery"
     ]
   },
   {
@@ -402,7 +406,8 @@
     ],
     "olderSeenOn": [
       "MusicBrainz",
-      "Deezer"
+      "Deezer",
+      "Deezer discovery"
     ]
   }
 ]

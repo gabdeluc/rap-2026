@@ -28,5 +28,75 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b2738004c9c39043c3dc4cabc7ae",
     "source": "spotify",
     "spUrl": "https://open.spotify.com/album/1JECSmRP5x8CoAUQ0tiOXP"
+  },
+  {
+    "id": "sp-6NZ9QrHumWIuyZdMSoKk9C",
+    "title": "Il Santo",
+    "kind": "album",
+    "artist": "Giso, DJ Fede",
+    "date": "2026-10-02",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27344dafb3713f3f30126ce59fa",
+    "source": "spotify",
+    "spUrl": "https://open.spotify.com/album/6NZ9QrHumWIuyZdMSoKk9C"
+  },
+  {
+    "id": "sp-2WoCqaisIDVeM0kYnFHpMw",
+    "title": "Young Veterans Street Elegant Music",
+    "kind": "ep",
+    "artist": "DJ Fede, Dafa",
+    "date": "2026-05-29",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273045692ed6f02841c62e1169d",
+    "source": "spotify",
+    "spUrl": "https://open.spotify.com/album/2WoCqaisIDVeM0kYnFHpMw"
+  },
+  {
+    "id": "sp-1BUH5YPibtMoGeUcxniDRR",
+    "title": "ODNOM",
+    "kind": "ep",
+    "artist": "Swelto, Xenon, Io-shey",
+    "date": "2026-11-10",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273874be85701466e2622a197e4",
+    "source": "spotify",
+    "spUrl": "https://open.spotify.com/album/1BUH5YPibtMoGeUcxniDRR"
+  },
+  {
+    "id": "sp-5BJ1RaQg0t5LAvGWXMirvw",
+    "title": "FONDAZIONE STRADA",
+    "kind": "album",
+    "artist": "Vacca, Inoki",
+    "date": "2026-02-20",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273890455a087e6b5409934a5d4",
+    "source": "spotify",
+    "spUrl": "https://open.spotify.com/album/5BJ1RaQg0t5LAvGWXMirvw"
+  },
+  {
+    "id": "sp-0jgiRzmjMwuSYxmdyTu8vw",
+    "title": "Cantina dei Ricordi",
+    "kind": "ep",
+    "artist": "Vacca",
+    "date": "2026-06-25",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e743a4f7b2f707f340827a70",
+    "source": "spotify",
+    "spUrl": "https://open.spotify.com/album/0jgiRzmjMwuSYxmdyTu8vw"
+  },
+  {
+    "id": "sp-0ji5c8yOmNgeNHRLGLeHyA",
+    "title": "NILNY (Naples is like New York)",
+    "kind": "album",
+    "artist": "DJ Gruff, RayZa, Dope One",
+    "date": "2026-09-18",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273008ee8c632c5d74b9e93a8c1",
+    "source": "spotify",
+    "spUrl": "https://open.spotify.com/album/0ji5c8yOmNgeNHRLGLeHyA"
+  },
+  {
+    "id": "sp-04WzJ7cxlVoN77nNXvxHm1",
+    "title": "Si riparano ricordi",
+    "kind": "album",
+    "artist": "Piotta",
+    "date": "2026-03-27",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27346871be1220311002d65d7e0",
+    "source": "spotify",
+    "spUrl": "https://open.spotify.com/album/04WzJ7cxlVoN77nNXvxHm1"
   }
 ]

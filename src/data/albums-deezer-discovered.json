@@ -1,0 +1,4662 @@
+[
+  {
+    "id": "dz-1131264931",
+    "title": "Long Story Short...",
+    "kind": "album",
+    "artist": "Joejoe",
+    "date": "2026-11-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6dd8a463300ed0158640484077af52f4/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1131264931"
+  },
+  {
+    "id": "dz-977632681",
+    "title": "POV",
+    "kind": "album",
+    "artist": "Joejoe",
+    "date": "2026-04-24",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3986bfc6c57ecedbd77a755fb245b152/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/977632681"
+  },
+  {
+    "id": "dz-1127628071",
+    "title": "Christmas With You (EP)",
+    "kind": "ep",
+    "artist": "Joejoe",
+    "date": "2026-10-23",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c52edb2b8293894904ce62c0349564fb/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1127628071"
+  },
+  {
+    "id": "dz-1062567021",
+    "title": "Replay",
+    "kind": "album",
+    "artist": "Saïto",
+    "date": "2026-09-18",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ce8f1bee47f25b32b85116a09e4f6504/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1062567021"
+  },
+  {
+    "id": "dz-921740581",
+    "title": "Luz Amora",
+    "kind": "album",
+    "artist": "Saïto",
+    "date": "2026-02-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/242c13f12e393ff3adf6c5af3e65ffcc/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/921740581"
+  },
+  {
+    "id": "dz-898220812",
+    "title": "Lose",
+    "kind": "album",
+    "artist": "Saïto",
+    "date": "2026-02-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bb4f6943dfd781e04b405bccb05a2699/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/898220812"
+  },
+  {
+    "id": "dz-1046675872",
+    "title": "Beentrill",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-08-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b5cbb3a9afae9060c96514bbf99181a3/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046675872"
+  },
+  {
+    "id": "dz-1046853022",
+    "title": "La Caffetteria",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-08-12",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5a6dd349cf996e92da073171c66c8d8e/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046853022"
+  },
+  {
+    "id": "dz-1045921392",
+    "title": "Panacèa",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-08-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7f88a158cd3c366b6c0e2fd52f875095/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1045921392"
+  },
+  {
+    "id": "dz-1137713121",
+    "title": "Closer",
+    "kind": "ep",
+    "artist": "Saïto",
+    "date": "2026-11-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c51f522b6c6dab2bd708483af6bf91a4/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1137713121"
+  },
+  {
+    "id": "dz-1133720851",
+    "title": "Mistério",
+    "kind": "ep",
+    "artist": "Saïto",
+    "date": "2026-11-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c2b5552728bce10e4fb13ebbd66e866a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1133720851"
+  },
+  {
+    "id": "dz-1115007632",
+    "title": "Conto Var",
+    "kind": "ep",
+    "artist": "Saïto",
+    "date": "2026-10-16",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/be80d573929481a6bcb82f7c922372db/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1115007632"
+  },
+  {
+    "id": "dz-1045211242",
+    "title": "I Don't Know",
+    "kind": "ep",
+    "artist": "Saïto",
+    "date": "2026-08-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8f3aff450e4b7ef6684107ad922ed814/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1045211242"
+  },
+  {
+    "id": "dz-1041052882",
+    "title": "Caliente",
+    "kind": "ep",
+    "artist": "Saïto",
+    "date": "2026-08-21",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/55f87a64c96b665e60d75a29a8744c2b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1041052882"
+  },
+  {
+    "id": "dz-1035350292",
+    "title": "Viu Passar",
+    "kind": "ep",
+    "artist": "Saïto",
+    "date": "2026-08-07",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/df6815764eb2b31e157e355ff9705ee1/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1035350292"
+  },
+  {
+    "id": "dz-1007177651",
+    "title": "Luar Praça",
+    "kind": "ep",
+    "artist": "Saïto",
+    "date": "2026-06-26",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0233687e762bb57113728bdda2231540/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1007177651"
+  },
+  {
+    "id": "dz-983528421",
+    "title": "Где была ты (Remixes)",
+    "kind": "ep",
+    "artist": "Saïto",
+    "date": "2026-06-12",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a434445f88795a6fcad4781eea33e990/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/983528421"
+  },
+  {
+    "id": "dz-957920201",
+    "title": "New Blood",
+    "kind": "ep",
+    "artist": "Saïto",
+    "date": "2026-04-24",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8b6ffb270d792e475b942cda00f7f7ab/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/957920201"
+  },
+  {
+    "id": "dz-937395601",
+    "title": "Control",
+    "kind": "ep",
+    "artist": "Saïto",
+    "date": "2026-03-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dd2ffd539a3b1fb122ad02417863a713/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/937395601"
+  },
+  {
+    "id": "dz-1156545391",
+    "title": "SANGHA",
+    "kind": "album",
+    "artist": "Mace",
+    "date": "2026-11-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d6b44442abb5b25b1fe2fcc1d5c48d9f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1156545391"
+  },
+  {
+    "id": "dz-1115639062",
+    "title": "M.E.R.D.A. THE AZUKORI FILES",
+    "kind": "album",
+    "artist": "Azukori",
+    "date": "2026-11-24",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/226a11e73f8f778757f468b1339d667d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1115639062"
+  },
+  {
+    "id": "dz-1068005601",
+    "title": "M.E.R.D.A.",
+    "kind": "album",
+    "artist": "DJ Craim",
+    "date": "2026-10-16",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c8590194d9c3872a54cabe7df7737ba0/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1068005601"
+  },
+  {
+    "id": "dz-1109647172",
+    "title": "ALTRA M.E.R.D.A.",
+    "kind": "ep",
+    "artist": "DJ Craim",
+    "date": "2026-10-30",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/54e150dd1cbb9112beb18c4136210342/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1109647172"
+  },
+  {
+    "id": "dz-1151206241",
+    "title": "PUROSANGUE",
+    "kind": "album",
+    "artist": "Sfera Ebbasta",
+    "date": "2026-11-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f2111508cabdbb2c4e34b2286fed6fb7/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1151206241"
+  },
+  {
+    "id": "dz-1145292591",
+    "title": "COSÌ PARLÒ ZOROASTER",
+    "kind": "album",
+    "artist": "Aster",
+    "date": "2026-11-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fdf3bf3ce583df8877db0e9df4d54bf3/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1145292591"
+  },
+  {
+    "id": "dz-1072407652",
+    "title": "Strike a Chord",
+    "kind": "album",
+    "artist": "Aster",
+    "date": "2026-09-16",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/038ab92e8c7db9fbd7c7e2ff879170c3/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1072407652"
+  },
+  {
+    "id": "dz-993223981",
+    "title": "A Esfinge",
+    "kind": "album",
+    "artist": "Aster",
+    "date": "2026-04-09",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6afd95b2913d2b2f20c11c17ff6a8b3b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/993223981"
+  },
+  {
+    "id": "dz-1116839582",
+    "title": "Light in the Valley",
+    "kind": "album",
+    "artist": "Aster",
+    "date": "2026-10-07",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/834856a6f708a96762d16409d7191b60/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1116839582"
+  },
+  {
+    "id": "dz-973563461",
+    "title": "Second Place",
+    "kind": "ep",
+    "artist": "Aster",
+    "date": "2026-05-01",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d633dc4165cb7d5f274514f06f3a8ff3/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/973563461"
+  },
+  {
+    "id": "dz-1138495041",
+    "title": "Hermelin",
+    "kind": "album",
+    "artist": "Pufuleti",
+    "date": "2026-11-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/37a88826e4c240994098041a71594ab6/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1138495041"
+  },
+  {
+    "id": "dz-1151173341",
+    "title": "Un Tripudio di Pelle e di Baci",
+    "kind": "album",
+    "artist": "Margherita Vicario",
+    "date": "2026-11-19",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4a3e34b12819b9abf9c32d20918663bf/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1151173341"
+  },
+  {
+    "id": "dz-1134666291",
+    "title": "MANNEQUIN",
+    "kind": "album",
+    "artist": "Blade",
+    "date": "2026-11-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a9720e3e70a99a8088c1a9ed499043bc/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1134666291"
+  },
+  {
+    "id": "dz-1074163132",
+    "title": "INTERVIEW WITH THE DAYWALKER",
+    "kind": "album",
+    "artist": "Blade",
+    "date": "2026-09-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0069a758a9b1de3d8ac56dbe7b3852bb/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1074163132"
+  },
+  {
+    "id": "dz-1103932412",
+    "title": "Ashen Mercy",
+    "kind": "album",
+    "artist": "Blade",
+    "date": "2026-09-25",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c1bdfcbfb5a85de1e2945daca9826278/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1103932412"
+  },
+  {
+    "id": "dz-1081128932",
+    "title": "Accent After Dark",
+    "kind": "album",
+    "artist": "Blade",
+    "date": "2026-09-18",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3719c2039191e59aca01da475624bc42/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1081128932"
+  },
+  {
+    "id": "dz-1155671771",
+    "title": "Seraph",
+    "kind": "ep",
+    "artist": "Blade",
+    "date": "2026-11-16",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2e2e2888bed7b19e0ee775f75f2fae63/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1155671771"
+  },
+  {
+    "id": "dz-1137820091",
+    "title": "CLARO & OSCURO",
+    "kind": "ep",
+    "artist": "Blade",
+    "date": "2026-11-15",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/029b1a353a1c418304c9b8c6ccab4ed9/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1137820091"
+  },
+  {
+    "id": "dz-983177541",
+    "title": "Chic Nisello 2",
+    "kind": "album",
+    "artist": "Vegas Jones",
+    "date": "2026-05-22",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/67fdec0a82905bd770137bcf66b996ce/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/983177541"
+  },
+  {
+    "id": "dz-1142408681",
+    "title": "New Nisello",
+    "kind": "ep",
+    "artist": "Vegas Jones",
+    "date": "2026-11-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2f4a4c33b834acbb54fabd968a04943b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1142408681"
+  },
+  {
+    "id": "dz-1114128662",
+    "title": "Truce Legacy",
+    "kind": "album",
+    "artist": "Metal Carter",
+    "date": "2026-11-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4a8c41d88a624c06349011dcf4e45974/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1114128662"
+  },
+  {
+    "id": "dz-1139259061",
+    "title": "ODNOM",
+    "kind": "ep",
+    "artist": "Io-shey",
+    "date": "2026-11-10",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4a2a0371ce8da51f2c84797658fbe80f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1139259061"
+  },
+  {
+    "id": "dz-981188171",
+    "title": "탈혼",
+    "kind": "album",
+    "artist": "Xenon",
+    "date": "2026-05-19",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/47adc8735588fa8a81e832c2784894bc/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/981188171"
+  },
+  {
+    "id": "dz-967713831",
+    "title": "PESO",
+    "kind": "ep",
+    "artist": "Io-shey",
+    "date": "2026-05-22",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0e9f9cd2fab8f780faeb9933098251e5/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/967713831"
+  },
+  {
+    "id": "dz-1139580371",
+    "title": "THE ALBUM",
+    "kind": "album",
+    "artist": "Clementino",
+    "date": "2026-11-06",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2e96f049c0354659e110ccf7ba35b4e4/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1139580371"
+  },
+  {
+    "id": "dz-963100861",
+    "title": "RAGAZZO DI GIÙ DELUXE",
+    "kind": "album",
+    "artist": "Rocco Hunt",
+    "date": "2026-04-17",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9454c675da10899ca160b804116ceda2/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/963100861"
+  },
+  {
+    "id": "dz-1106349682",
+    "title": "MÉMOIRES DE VERRE",
+    "kind": "album",
+    "artist": "Sillage",
+    "date": "2026-09-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8d482491e483b33f182f7b3dff1c7aa5/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1106349682"
+  },
+  {
+    "id": "dz-1141058341",
+    "title": "Dreamweaver",
+    "kind": "ep",
+    "artist": "Sillage",
+    "date": "2026-11-05",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6fb5d9db072597f2bb8cf0b503611ea9/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1141058341"
+  },
+  {
+    "id": "dz-1036176042",
+    "title": "Islanders veri",
+    "kind": "album",
+    "artist": "Sa Razza",
+    "date": "2026-10-23",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d09ab6d6ebc80af3fbefd4811137ee73/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1036176042"
+  },
+  {
+    "id": "dz-1132999861",
+    "title": "Final Nacional Colombia 2026 (Live)",
+    "kind": "album",
+    "artist": "Coffy",
+    "date": "2026-10-22",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2b84d89ef61d9b149950af17288581b8/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1132999861"
+  },
+  {
+    "id": "dz-1121008932",
+    "title": "CHISPA",
+    "kind": "album",
+    "artist": "Gegen",
+    "date": "2026-10-22",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e2b3a0d5bb16baba2890390104b3db1c/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1121008932"
+  },
+  {
+    "id": "dz-902303752",
+    "title": "AKA DANNO",
+    "kind": "album",
+    "artist": "Danno",
+    "date": "2026-02-06",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/793035d5293ee78f54e5a2efc246f82e/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/902303752"
+  },
+  {
+    "id": "dz-1000636721",
+    "title": "AKA DANNO (DELUXE)",
+    "kind": "album",
+    "artist": "Danno",
+    "date": "2026-06-19",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/cd5342d4b6c51c13792d6e9a08a58244/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1000636721"
+  },
+  {
+    "id": "dz-1122617112",
+    "title": "TUTTO È POSSIBILE - ATTO II",
+    "kind": "album",
+    "artist": "Geolier",
+    "date": "2026-10-16",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c5666617821b755cdff36637da7e7d70/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1122617112"
+  },
+  {
+    "id": "dz-1117909172",
+    "title": "BBDV6?",
+    "kind": "ep",
+    "artist": "M¥SS KETA",
+    "date": "2026-10-14",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a5d638d33ad828b405a2510cc4140578/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1117909172"
+  },
+  {
+    "id": "dz-1121588562",
+    "title": "Zarathustra Style",
+    "kind": "album",
+    "artist": "Neffa",
+    "date": "2026-10-09",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fde2dd6377599db7e971067e98f95ad4/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1121588562"
+  },
+  {
+    "id": "dz-1009044941",
+    "title": "Mentre Los Angeles Brucia (Deluxe)",
+    "kind": "album",
+    "artist": "Fabri Fibra",
+    "date": "2026-06-19",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f9861ad7acd54cf0680c288f632fabe0/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1009044941"
+  },
+  {
+    "id": "dz-893800652",
+    "title": "FASTLIFE 5 : Audio Luxury",
+    "kind": "album",
+    "artist": "Guè",
+    "date": "2026-01-09",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5ce31246d4b9b848ee2e7c1a09afa91d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/893800652"
+  },
+  {
+    "id": "dz-1114399902",
+    "title": "RMB (Ring My Bell) - Italian Remix",
+    "kind": "ep",
+    "artist": "Guè",
+    "date": "2026-10-09",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f6852b44784156211bc459112eaf9c2c/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1114399902"
+  },
+  {
+    "id": "dz-1117274382",
+    "title": "A MILANO",
+    "kind": "ep",
+    "artist": "Rkomi",
+    "date": "2026-10-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9469f1552df33fcae9de3cf48ed47c3f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1117274382"
+  },
+  {
+    "id": "dz-1137163011",
+    "title": "A MILANO",
+    "kind": "ep",
+    "artist": "Rkomi",
+    "date": "2026-11-02",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9469f1552df33fcae9de3cf48ed47c3f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1137163011"
+  },
+  {
+    "id": "dz-1143710801",
+    "title": "A MILANO",
+    "kind": "ep",
+    "artist": "Rkomi",
+    "date": "2026-11-10",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9469f1552df33fcae9de3cf48ed47c3f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1143710801"
+  },
+  {
+    "id": "dz-1115960222",
+    "title": "COMUNI IMMORTALI LIVE SAN SIRO 2026",
+    "kind": "album",
+    "artist": "Achille Lauro",
+    "date": "2026-10-02",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2d445e25b7506eda52c90db41c8dd99a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1115960222"
+  },
+  {
+    "id": "dz-1003617931",
+    "title": "Comuni Immortali",
+    "kind": "album",
+    "artist": "Achille Lauro",
+    "date": "2026-04-17",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3c2aec11a02a0ef618f6e42448718723/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1003617931"
+  },
+  {
+    "id": "dz-1078572562",
+    "title": "Bolo Unda",
+    "kind": "album",
+    "artist": "Trashnikov",
+    "date": "2026-10-02",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/51961bc9a917e1798a342b6404090e08/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1078572562"
+  },
+  {
+    "id": "dz-1100775682",
+    "title": "Il Santo",
+    "kind": "album",
+    "artist": "DJ Fede",
+    "date": "2026-10-02",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a79c37f9d23c45490646c508b0693ec0/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1100775682"
+  },
+  {
+    "id": "dz-906136482",
+    "title": "Young Veterans Street Elegant Music",
+    "kind": "ep",
+    "artist": "DJ Fede",
+    "date": "2026-05-29",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/08506c92b63b8e67a5eaa691fbe18a78/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/906136482"
+  },
+  {
+    "id": "dz-1079247132",
+    "title": "Swiller",
+    "kind": "ep",
+    "artist": "Olly",
+    "date": "2026-10-01",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/77681f4be768e4d817f97278b7479d63/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1079247132"
+  },
+  {
+    "id": "dz-989247931",
+    "title": "#EGYPT",
+    "kind": "ep",
+    "artist": "Olly",
+    "date": "2026-06-01",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1e509f362b8746463b5ced4bca3b4f59/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/989247931"
+  },
+  {
+    "id": "dz-1100194912",
+    "title": "LE CONNESSIONI",
+    "kind": "album",
+    "artist": "Jovanotti",
+    "date": "2026-09-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c593d1419e364ef70ffb6bee7fc40f9f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1100194912"
+  },
+  {
+    "id": "dz-1081527762",
+    "title": "IL NUOVO MONDO (2012-2026)",
+    "kind": "album",
+    "artist": "Jovanotti",
+    "date": "2026-09-25",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/61c4f61191b979f20e722d6f3209dfeb/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1081527762"
+  },
+  {
+    "id": "dz-1081528242",
+    "title": "LA LUCE E IL RITMO (2005-2011)",
+    "kind": "album",
+    "artist": "Jovanotti",
+    "date": "2026-09-24",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9e6f5f2a2fc1f445a0bdd2b9bbdc68d2/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1081528242"
+  },
+  {
+    "id": "dz-1081527632",
+    "title": "IL VIAGGIO (1997-2002)",
+    "kind": "album",
+    "artist": "Jovanotti",
+    "date": "2026-09-23",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e83ea3bc25db38b668724b44ed369ae9/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1081527632"
+  },
+  {
+    "id": "dz-1081527562",
+    "title": "LA TRIBÙ (1991-1995)",
+    "kind": "album",
+    "artist": "Jovanotti",
+    "date": "2026-09-22",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9f53749cd711976106d601d8c3fdef2a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1081527562"
+  },
+  {
+    "id": "dz-1081527412",
+    "title": "LA PRIMA ONDA (1988-1990)",
+    "kind": "album",
+    "artist": "Jovanotti",
+    "date": "2026-09-21",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7c53f5f442b1382bf0174569609ec392/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1081527412"
+  },
+  {
+    "id": "dz-902295852",
+    "title": "NIUIORCHERUBINI (BROOKLYN STUDIO, JOVA SESSION 25)",
+    "kind": "album",
+    "artist": "Jovanotti",
+    "date": "2026-01-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/47c816afa83e048eca9fcaebb6cf5ef3/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/902295852"
+  },
+  {
+    "id": "dz-1060644412",
+    "title": "Cabras",
+    "kind": "album",
+    "artist": "Paolo Zou",
+    "date": "2026-09-25",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6aeeeb256bed1ebf5587250590dc1d13/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1060644412"
+  },
+  {
+    "id": "dz-1074862902",
+    "title": "NILNY (Naples is like New York)",
+    "kind": "album",
+    "artist": "Dj Gruff",
+    "date": "2026-09-18",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1e302a0392c4153b385f8f68a4fa0716/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1074862902"
+  },
+  {
+    "id": "dz-951281061",
+    "title": "O tutto o niente (Remastered 2026)",
+    "kind": "album",
+    "artist": "Dj Gruff",
+    "date": "2026-03-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7b16e1d9d9be20f31f37f69da76e2ed1/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/951281061"
+  },
+  {
+    "id": "dz-1040756272",
+    "title": "BIGROOM LEGACY",
+    "kind": "album",
+    "artist": "KMC",
+    "date": "2026-09-18",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/656adb073abc337885a177057adebc6f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1040756272"
+  },
+  {
+    "id": "dz-922354901",
+    "title": "ripples of reflection",
+    "kind": "album",
+    "artist": "KMC",
+    "date": "2026-02-22",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7a6ed27b8d5965f108ea0f78f9d406cb/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/922354901"
+  },
+  {
+    "id": "dz-1150826251",
+    "title": "Live au Théâtre Royal de Mons (2026)",
+    "kind": "album",
+    "artist": "Suarez",
+    "date": "2026-11-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3e49dd3ab5bb90d9024e06c75bfedaf5/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1150826251"
+  },
+  {
+    "id": "dz-1055236652",
+    "title": "D'Amour et D'Aléas",
+    "kind": "album",
+    "artist": "Suarez",
+    "date": "2026-09-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fb782a4a00bfb41c285687a1213211f6/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1055236652"
+  },
+  {
+    "id": "dz-1104660102",
+    "title": "Miria",
+    "kind": "album",
+    "artist": "22simba",
+    "date": "2026-09-25",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3a7670d11902cabf0e9bf621b9b77b17/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1104660102"
+  },
+  {
+    "id": "dz-903240492",
+    "title": "La Cura, in nome di Miria",
+    "kind": "album",
+    "artist": "22simba",
+    "date": "2026-01-22",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/64890cfd60a396f5d51361e653730794/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/903240492"
+  },
+  {
+    "id": "dz-1117391352",
+    "title": "Falene",
+    "kind": "ep",
+    "artist": "22simba",
+    "date": "2026-10-16",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/08525b90b968ce4bd53f046114f20144/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1117391352"
+  },
+  {
+    "id": "dz-940997941",
+    "title": "The Essence of Time",
+    "kind": "album",
+    "artist": "Strong.AL&",
+    "date": "2026-04-15",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/49bc06b36aeef2d484b4ae294f8b16c9/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/940997941"
+  },
+  {
+    "id": "dz-1059795542",
+    "title": "Tales of the Eternal Kingdom (Acoustic Edit)",
+    "kind": "ep",
+    "artist": "Strong.AL&",
+    "date": "2026-09-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/39662735e33c28f06e00dfffc4c6866b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1059795542"
+  },
+  {
+    "id": "dz-1043442202",
+    "title": "Surfin' EP",
+    "kind": "ep",
+    "artist": "$MASH",
+    "date": "2026-09-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ae66091c751b4a37b5cd0c87d4aec957/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1043442202"
+  },
+  {
+    "id": "dz-1070195512",
+    "title": "The Summer SmAsher",
+    "kind": "ep",
+    "artist": "DrefGold",
+    "date": "2026-09-04",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/32b9a61de30ef94231c6f45635f11e93/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1070195512"
+  },
+  {
+    "id": "dz-1009041581",
+    "title": "The Spring Breaker",
+    "kind": "ep",
+    "artist": "DrefGold",
+    "date": "2026-06-19",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/930c008a151ae96359f2da5bbd3b8e77/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1009041581"
+  },
+  {
+    "id": "dz-1067373531",
+    "title": "Mistakes Project",
+    "kind": "ep",
+    "artist": "Rnla",
+    "date": "2026-09-04",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/564fdd5bd5a97d778a6c066bb485e25c/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1067373531"
+  },
+  {
+    "id": "dz-1057131982",
+    "title": "Ocean sunset",
+    "kind": "album",
+    "artist": "Gipsy Vesuvio",
+    "date": "2026-09-04",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/84efb7a63c3c42bbd9e9a66da4e0f794/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1057131982"
+  },
+  {
+    "id": "dz-993263021",
+    "title": "On and On",
+    "kind": "ep",
+    "artist": "Unwind Project",
+    "date": "2026-08-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/80b5e844081f6f9fe53503050c983a79/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/993263021"
+  },
+  {
+    "id": "dz-868797792",
+    "title": "Finding My Way",
+    "kind": "ep",
+    "artist": "Unwind Project",
+    "date": "2026-03-12",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/74207724b8ea7f43c997d13ce0972e5e/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/868797792"
+  },
+  {
+    "id": "dz-960690431",
+    "title": "IO",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-05-06",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d92fb77911ba0e36ee8e62db337dffca/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/960690431"
+  },
+  {
+    "id": "dz-907071952",
+    "title": "JEEP MUSIK",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-02-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/08ead049a851204cb60ce16833306016/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/907071952"
+  },
+  {
+    "id": "dz-1047559052",
+    "title": "Aurora",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-08-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dc8d158282c2d5657a47b501e5a3ad5b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1047559052"
+  },
+  {
+    "id": "dz-1047693802",
+    "title": "KEEPDRY",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-08-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d394ce682a9f42ef16731412495f5db2/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1047693802"
+  },
+  {
+    "id": "dz-1046985532",
+    "title": "MIDSOMMAR",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-08-12",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5a24614b39b573564b17f06236aba9de/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046985532"
+  },
+  {
+    "id": "dz-1052320802",
+    "title": "CROSSROADS",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-08-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9ff8fe5b86c1167daee1575c1291a513/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1052320802"
+  },
+  {
+    "id": "dz-1047693492",
+    "title": "41057",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-08-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6f4e52647cabb52329fa236e49adffa9/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1047693492"
+  },
+  {
+    "id": "dz-1046710372",
+    "title": "DISFORIA",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-08-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4c777e148bebd6d3f36ac4b89abee119/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046710372"
+  },
+  {
+    "id": "dz-1046780242",
+    "title": "Alprazolam [3]",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-08-12",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dd2adb60cc9382fbb284bdd8479f7e44/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046780242"
+  },
+  {
+    "id": "dz-1046728582",
+    "title": "STONE",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-08-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/da19c1f9ab97c7739283b3266b914b28/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046728582"
+  },
+  {
+    "id": "dz-1046845402",
+    "title": "As We Age Under the Porch",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-08-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a578f465a445bc755fd3679d834693c6/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046845402"
+  },
+  {
+    "id": "dz-1046657672",
+    "title": "Phone Gripp",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-08-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e43f4a6a9569685e7ee2e2629f1c243b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046657672"
+  },
+  {
+    "id": "dz-1046675862",
+    "title": "Wornout",
+    "kind": "album",
+    "artist": "Lester Nowhere",
+    "date": "2026-08-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b5abab150b5f992f0b6ad7b37fb8d142/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046675862"
+  },
+  {
+    "id": "dz-1046115492",
+    "title": "River Thrown",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-08-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7723ddd0e4c569c0bc7187634445281c/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046115492"
+  },
+  {
+    "id": "dz-1046845352",
+    "title": "Stargazing",
+    "kind": "album",
+    "artist": "Lester Nowhere",
+    "date": "2026-08-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c60c70546c4e52d26d7b45438029f1fa/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046845352"
+  },
+  {
+    "id": "dz-1046815762",
+    "title": "Pimpin' Hustlaz Murder in Miami",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-08-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/33e738f3e0b06d1b1563b51a4a9bcdd1/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046815762"
+  },
+  {
+    "id": "dz-1046115512",
+    "title": "Vignola",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-08-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fa010e2ef26d3c26ba2999b537717fc2/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046115512"
+  },
+  {
+    "id": "dz-1045786492",
+    "title": "Alprazolam [2]",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-08-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4cf419fda29d6f3aa0a6e35db7c3e0c4/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1045786492"
+  },
+  {
+    "id": "dz-1045774582",
+    "title": "Sacrilegio",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-08-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5aad565abfb2da69bd7a7d58fb58791a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1045774582"
+  },
+  {
+    "id": "dz-1045879842",
+    "title": "Alprazolam",
+    "kind": "album",
+    "artist": "o k h o",
+    "date": "2026-08-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/25bc9f1a837ac6c79da00c5f41ba7f0d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1045879842"
+  },
+  {
+    "id": "dz-1046985562",
+    "title": "Infiore",
+    "kind": "ep",
+    "artist": "o k h o",
+    "date": "2026-08-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d492bb36be7c5ecede021341854e0594/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046985562"
+  },
+  {
+    "id": "dz-1046845382",
+    "title": "Dog Days",
+    "kind": "ep",
+    "artist": "o k h o",
+    "date": "2026-08-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7f0a6f6d77c81f28d087670ab5f1b449/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046845382"
+  },
+  {
+    "id": "dz-1046728392",
+    "title": "Ataraxia",
+    "kind": "ep",
+    "artist": "o k h o",
+    "date": "2026-08-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d84975369c1b892b398591eb7119d28f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046728392"
+  },
+  {
+    "id": "dz-1046985542",
+    "title": "STARRY EYES",
+    "kind": "ep",
+    "artist": "Lester Nowhere",
+    "date": "2026-08-12",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2bb24975ff95e2c55ef1668ecdf31a4a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046985542"
+  },
+  {
+    "id": "dz-1012791841",
+    "title": "Easy Listening",
+    "kind": "ep",
+    "artist": "Silvaa.beats",
+    "date": "2026-08-07",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9b1088498329be5f4bf92053caaf0d0b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1012791841"
+  },
+  {
+    "id": "dz-971638021",
+    "title": "Musicophilia",
+    "kind": "ep",
+    "artist": "Silvaa.beats",
+    "date": "2026-06-12",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7ae39728fff53bc0d2937008107322b4/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/971638021"
+  },
+  {
+    "id": "dz-953273841",
+    "title": "Hellvisback 10 Years Later",
+    "kind": "album",
+    "artist": "Salmo",
+    "date": "2026-04-03",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/977a412a925003fe6c4898393df109c3/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/953273841"
+  },
+  {
+    "id": "dz-1111480572",
+    "title": "BARS",
+    "kind": "ep",
+    "artist": "Salmo",
+    "date": "2026-07-31",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/706dc40cd65e3aa2b43996297617937c/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1111480572"
+  },
+  {
+    "id": "dz-1031352692",
+    "title": "Stinson Beach Holiday",
+    "kind": "ep",
+    "artist": "Big Swords",
+    "date": "2026-07-29",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a72ae48f6e9c90d52924d5f7f401c518/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1031352692"
+  },
+  {
+    "id": "dz-961959761",
+    "title": "NOSTALGIA CANAGLIA",
+    "kind": "album",
+    "artist": "Big Swords",
+    "date": "2026-01-15",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c0b802af1efe5d76dd9fbbf4cb89d0db/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/961959761"
+  },
+  {
+    "id": "dz-989130961",
+    "title": "Guglielmo Calmo",
+    "kind": "ep",
+    "artist": "DJ Rogo",
+    "date": "2026-06-05",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/58381ac03e13997e796691e23d0ae7dc/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/989130961"
+  },
+  {
+    "id": "dz-996888481",
+    "title": "ALMIGHTY VOICES (Bladed & Stunned)",
+    "kind": "album",
+    "artist": "Big Swords",
+    "date": "2026-06-12",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1ee50b684e7796875823648fd461729d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/996888481"
+  },
+  {
+    "id": "dz-951744991",
+    "title": "Le Tentazioni di Sant'Antonio",
+    "kind": "album",
+    "artist": "Big Swords",
+    "date": "2026-04-03",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0c6c268d154c58217e90e57537e698a7/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/951744991"
+  },
+  {
+    "id": "dz-1072554452",
+    "title": "I€E €REAM",
+    "kind": "ep",
+    "artist": "The GRXM Reaper",
+    "date": "2026-09-10",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2a9683021e93a33bee435bd4aa3de2e1/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1072554452"
+  },
+  {
+    "id": "dz-986427921",
+    "title": "EVERY REAPER HAS HIS BLADE",
+    "kind": "ep",
+    "artist": "The GRXM Reaper",
+    "date": "2026-05-21",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3ba9abd4790ce95f0ed4600ee1461c27/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/986427921"
+  },
+  {
+    "id": "dz-1036637432",
+    "title": "FREESTYLE",
+    "kind": "album",
+    "artist": "Glocky",
+    "date": "2026-07-24",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e381cd8c99abd77bd14ac9c54a5a2079/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1036637432"
+  },
+  {
+    "id": "dz-1034534752",
+    "title": "BARS & ARROWS",
+    "kind": "album",
+    "artist": "Marinskij",
+    "date": "2026-07-24",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b9a7c96a2ddeead019b18f37a9352ee1/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1034534752"
+  },
+  {
+    "id": "dz-1154661941",
+    "title": "PROFEZIA",
+    "kind": "album",
+    "artist": "Marinskij",
+    "date": "2026-11-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/af687e7d76ca0a8dda8edd1919ce13c1/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1154661941"
+  },
+  {
+    "id": "dz-946090421",
+    "title": "FORTEZZA DELLE SCIENZE",
+    "kind": "album",
+    "artist": "Marinskij",
+    "date": "2026-03-14",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/130a453cd0a288fe4e2a31bd4df76b51/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/946090421"
+  },
+  {
+    "id": "dz-1129508551",
+    "title": "Durodurissimo",
+    "kind": "ep",
+    "artist": "Marinskij",
+    "date": "2026-10-30",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/adafdd0e5b790c2fc62bdd661a4cede3/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1129508551"
+  },
+  {
+    "id": "dz-1103048252",
+    "title": "Alla Nostra",
+    "kind": "ep",
+    "artist": "Marinskij",
+    "date": "2026-09-25",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9f3753e8a0dd4431d6c2298d7008abe3/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1103048252"
+  },
+  {
+    "id": "dz-1031106282",
+    "title": "DAL GOLFO DEGLI ANGELI",
+    "kind": "album",
+    "artist": "Praci",
+    "date": "2026-07-16",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/934c095a4eac15086cb3198e44f763f9/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1031106282"
+  },
+  {
+    "id": "dz-1008391751",
+    "title": "Clou",
+    "kind": "album",
+    "artist": "WISM",
+    "date": "2026-07-10",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3b22c5ee66df4f2165f5b91a06a4ee42/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1008391751"
+  },
+  {
+    "id": "dz-1024999281",
+    "title": "Show Flow Shao",
+    "kind": "album",
+    "artist": "Roz OG",
+    "date": "2026-07-10",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0a16cea73636ec5cd4920cebc2fad9e4/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1024999281"
+  },
+  {
+    "id": "dz-1025474992",
+    "title": "MILLION DOLLAR BABE",
+    "kind": "album",
+    "artist": "ANNA",
+    "date": "2026-07-09",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/df7ed8fbedfec22c5617b7481eaeed21/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1025474992"
+  },
+  {
+    "id": "dz-931734391",
+    "title": "Plantae",
+    "kind": "album",
+    "artist": "Lock",
+    "date": "2026-03-25",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/987906816c2f8b578d370d29425e78fe/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/931734391"
+  },
+  {
+    "id": "dz-1009738311",
+    "title": "Room Conversations",
+    "kind": "ep",
+    "artist": "Lock",
+    "date": "2026-07-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e56aa05f1713041b103efce4062d9efb/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1009738311"
+  },
+  {
+    "id": "dz-982086001",
+    "title": "A Sigh of You",
+    "kind": "ep",
+    "artist": "Lock",
+    "date": "2026-06-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9df4fbc06f22ec308ee595729eeb9b83/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/982086001"
+  },
+  {
+    "id": "dz-998193421",
+    "title": "Brother From Another Mother 2",
+    "kind": "album",
+    "artist": "JayJhona",
+    "date": "2026-07-03",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/28afe0c671199c9f35f5f9eb7d71f382/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/998193421"
+  },
+  {
+    "id": "dz-1006379331",
+    "title": "CERCANDO IL MIO POSTO",
+    "kind": "album",
+    "artist": "1 44 9 8",
+    "date": "2026-06-26",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7918dc28a5bb4963080d80a2f041eee4/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1006379331"
+  },
+  {
+    "id": "dz-957059221",
+    "title": "As The Moon Flees",
+    "kind": "ep",
+    "artist": "Enra",
+    "date": "2026-06-25",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e4876a5f0e68976e06a87bc7677408e7/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/957059221"
+  },
+  {
+    "id": "dz-928578691",
+    "title": "FONDAZIONE STRADA",
+    "kind": "album",
+    "artist": "Inoki",
+    "date": "2026-02-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aae982ea385d5fcdfdab1b7fa087b502/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/928578691"
+  },
+  {
+    "id": "dz-1109493272",
+    "title": "Quelli Del Weekend",
+    "kind": "ep",
+    "artist": "Vacca",
+    "date": "2026-10-02",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f94eacbf61c9e6e8694bab950ce794b8/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1109493272"
+  },
+  {
+    "id": "dz-1003604831",
+    "title": "Cantina dei Ricordi",
+    "kind": "ep",
+    "artist": "Vacca",
+    "date": "2026-06-25",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9ced6348b14608ff9747251ccb4b54f7/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1003604831"
+  },
+  {
+    "id": "dz-973630411",
+    "title": "Desvelo Mexican (Demo)",
+    "kind": "ep",
+    "artist": "Crispo",
+    "date": "2026-05-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ccdda878202c77d2a0adc3042a48ab55/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/973630411"
+  },
+  {
+    "id": "dz-986276361",
+    "title": "Millennial",
+    "kind": "album",
+    "artist": "Oyoshe",
+    "date": "2026-06-19",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/79bd55bbc240f96224a1ef8500254155/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/986276361"
+  },
+  {
+    "id": "dz-987864521",
+    "title": "A.M.E.N.",
+    "kind": "album",
+    "artist": "Oyoshe",
+    "date": "2026-05-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e554c0a7108bb836cfd48375316f6fda/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/987864521"
+  },
+  {
+    "id": "dz-1000507101",
+    "title": "BAD MODE",
+    "kind": "album",
+    "artist": "Hardfiz",
+    "date": "2026-06-10",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b568fd3319b096fc3e5be189045e144c/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1000507101"
+  },
+  {
+    "id": "dz-994063021",
+    "title": "K-1000-A",
+    "kind": "ep",
+    "artist": "Grillo",
+    "date": "2026-05-29",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3e3d8850ef4f717c85d1a5a96e1417cc/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/994063021"
+  },
+  {
+    "id": "dz-983463401",
+    "title": "KAMIKAZE",
+    "kind": "album",
+    "artist": "DJ Skizo",
+    "date": "2026-05-29",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6ecce325590153025165eff5d5aa7dfa/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/983463401"
+  },
+  {
+    "id": "dz-1004390751",
+    "title": "LA MACCHINA DEL FUNK",
+    "kind": "album",
+    "artist": "DJ Skizo",
+    "date": "2026-02-18",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1899e9598fea3ed529c6415d71afefbe/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1004390751"
+  },
+  {
+    "id": "dz-993461441",
+    "title": "Lounge Music",
+    "kind": "album",
+    "artist": "YD Teddy",
+    "date": "2026-05-29",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/86dafadf80c8f3ffb99d1eb6bb271ab5/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/993461441"
+  },
+  {
+    "id": "dz-993339151",
+    "title": "ESSENZA",
+    "kind": "ep",
+    "artist": "LILCR",
+    "date": "2026-05-29",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/13ee706b72cbd6b4a93734f950bd8c3f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/993339151"
+  },
+  {
+    "id": "dz-993545271",
+    "title": "MM Vol. 5",
+    "kind": "album",
+    "artist": "MadMan",
+    "date": "2026-05-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f7ce5da891b557c139ef36689abd6276/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/993545271"
+  },
+  {
+    "id": "dz-987320441",
+    "title": "Due Volte il Fuoco",
+    "kind": "ep",
+    "artist": "Go Dugong",
+    "date": "2026-05-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b45aa940dcdaf9dc381a2c80b89f4544/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/987320441"
+  },
+  {
+    "id": "dz-1026051932",
+    "title": "Digital Dusk",
+    "kind": "album",
+    "artist": "Electric Dreams",
+    "date": "2026-05-25",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f787adf5512055b4ad236355f56c0322/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1026051932"
+  },
+  {
+    "id": "dz-981669611",
+    "title": "Mikkel",
+    "kind": "album",
+    "artist": "Mudimbi",
+    "date": "2026-05-25",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/219c44330ce2c2b1b7cb9293eab0bae4/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/981669611"
+  },
+  {
+    "id": "dz-988351991",
+    "title": "RYAN TED",
+    "kind": "album",
+    "artist": "Tedua",
+    "date": "2026-05-22",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/809a6c2b6d4446db0cbe8cc039e702c3/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/988351991"
+  },
+  {
+    "id": "dz-966374521",
+    "title": "YETI",
+    "kind": "album",
+    "artist": "Bassi Maestro",
+    "date": "2026-05-22",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7abf358ba079710c8b7b0b75233e8e42/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/966374521"
+  },
+  {
+    "id": "dz-876073542",
+    "title": "Milano Docet",
+    "kind": "album",
+    "artist": "Armani Doc",
+    "date": "2026-01-16",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ecbd576c7534959087170271c7df1f02/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/876073542"
+  },
+  {
+    "id": "dz-975259451",
+    "title": "VACATIONS",
+    "kind": "ep",
+    "artist": "Nrg",
+    "date": "2026-05-22",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3d387b991d0c8a068bd925c7e67380d3/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/975259451"
+  },
+  {
+    "id": "dz-985109381",
+    "title": "Glitter Ep",
+    "kind": "ep",
+    "artist": "Glitter Boy",
+    "date": "2026-05-22",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5600ac4c89a8045b927032d0d554cd5b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/985109381"
+  },
+  {
+    "id": "dz-970250601",
+    "title": "Fase REM",
+    "kind": "album",
+    "artist": "Leon Faun",
+    "date": "2026-05-22",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6808564bc2f335aea5ca5fec0a2424cc/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/970250601"
+  },
+  {
+    "id": "dz-977597781",
+    "title": "Next Generation Grooves, Vol. 1",
+    "kind": "ep",
+    "artist": "Tazio Aprile",
+    "date": "2026-05-22",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a7887dbe6f25ae65be1e5f5564451eaf/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/977597781"
+  },
+  {
+    "id": "dz-1125760482",
+    "title": "SCARECROW & TINMAN",
+    "kind": "album",
+    "artist": "The GRXM Reaper",
+    "date": "2026-10-31",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4d14a311ef50e84b9d001de6c3d25d14/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1125760482"
+  },
+  {
+    "id": "dz-925663651",
+    "title": "CASTELLO",
+    "kind": "ep",
+    "artist": "RIPPER ROO",
+    "date": "2026-03-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9d0d25508ffeeb5c354ff9985a6e4cbc/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/925663651"
+  },
+  {
+    "id": "dz-943305001",
+    "title": "MOONSHINERS",
+    "kind": "album",
+    "artist": "Sick Budd",
+    "date": "2026-05-15",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/41f3e10d58b647e888b6ef33825879cd/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/943305001"
+  },
+  {
+    "id": "dz-973092121",
+    "title": "DISGUSTO. SPLENDORE. COGLIONE.",
+    "kind": "album",
+    "artist": "Antonovvi",
+    "date": "2026-05-15",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bbad02938877f59c8c7ecf27feceab0f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/973092121"
+  },
+  {
+    "id": "dz-1073813112",
+    "title": "Antonovvi Folk Legacy",
+    "kind": "ep",
+    "artist": "Antonovvi",
+    "date": "2026-10-30",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/14778e2252377c43a529cd2cf2f8c3a4/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1073813112"
+  },
+  {
+    "id": "dz-1074483662",
+    "title": "Anatomia di uno schianto prolungato",
+    "kind": "album",
+    "artist": "Willie Peyote",
+    "date": "2026-09-16",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/28f25ca58f2a5c29e61d4edb062b4819/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1074483662"
+  },
+  {
+    "id": "dz-1116717142",
+    "title": "Welcome To My Mind",
+    "kind": "album",
+    "artist": "Michele Maria 'The Thunderous Magician' Cuccovillo",
+    "date": "2026-05-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f8908244bc442ebccbde38d69fe06068/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1116717142"
+  },
+  {
+    "id": "dz-977956181",
+    "title": "STATO DI COSCIENZA",
+    "kind": "album",
+    "artist": "Jesto",
+    "date": "2026-05-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/11eba6fed8b5997ae2f0a12ef48e6953/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/977956181"
+  },
+  {
+    "id": "dz-974769871",
+    "title": "SOUTH STAR MIXTAPE, vol. 1",
+    "kind": "album",
+    "artist": "Peppe Soks",
+    "date": "2026-05-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/812717bb3494eefbc58aa44b307e8778/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/974769871"
+  },
+  {
+    "id": "dz-1120522342",
+    "title": "Plenitud",
+    "kind": "album",
+    "artist": "Yele",
+    "date": "2026-10-16",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3f5d7d68f2fc4b43719411bc7c99383b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1120522342"
+  },
+  {
+    "id": "dz-978028771",
+    "title": "Vaniglia e Zenzero",
+    "kind": "album",
+    "artist": "Yele",
+    "date": "2026-05-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7a37c912cd6d0ee5549a7905c9565a9a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/978028771"
+  },
+  {
+    "id": "dz-1081501972",
+    "title": "Connecting Culture",
+    "kind": "ep",
+    "artist": "Yele",
+    "date": "2026-09-24",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7100f3536ead28a0abf3578605350788/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1081501972"
+  },
+  {
+    "id": "dz-1145525471",
+    "title": "SANTISSIMO",
+    "kind": "album",
+    "artist": "saYf",
+    "date": "2026-05-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f146c30ff4d4d676417038d5cc6ebdeb/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1145525471"
+  },
+  {
+    "id": "dz-938461341",
+    "title": "Planting Seeds II",
+    "kind": "album",
+    "artist": "saYf",
+    "date": "2026-03-18",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2c0dae405847df46287261f900ca5810/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/938461341"
+  },
+  {
+    "id": "dz-943416671",
+    "title": "Mind Games",
+    "kind": "album",
+    "artist": "saYf",
+    "date": "2026-03-24",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e3cbfa28911280596d1b3ff3a8f2fb5f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/943416671"
+  },
+  {
+    "id": "dz-1156545351",
+    "title": "NON È SOLO SWAG",
+    "kind": "album",
+    "artist": "Diss Gacha",
+    "date": "2026-05-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bbe949ff9afc84e517be86033c71a538/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1156545351"
+  },
+  {
+    "id": "dz-1132953751",
+    "title": "Fosse Per Lei (10th Anniversary)",
+    "kind": "album",
+    "artist": "Blue Virus",
+    "date": "2026-11-02",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8fabfe0f9bab5a8aab81a7cb803f274b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1132953751"
+  },
+  {
+    "id": "dz-959722971",
+    "title": "Palude",
+    "kind": "album",
+    "artist": "Blue Virus",
+    "date": "2026-05-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/356c409afdea58beee8dd02563427e2e/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/959722971"
+  },
+  {
+    "id": "dz-1139230721",
+    "title": "Quante storie",
+    "kind": "album",
+    "artist": "Stapera",
+    "date": "2026-11-04",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/94b4b6f759eaf04c2ad3eea171c69f5f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1139230721"
+  },
+  {
+    "id": "dz-975839411",
+    "title": "Mantra del mentre",
+    "kind": "album",
+    "artist": "Stapera",
+    "date": "2026-05-04",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5cec4c8378bb55257cae2bbac681bf93/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/975839411"
+  },
+  {
+    "id": "dz-906553082",
+    "title": "Hourglass",
+    "kind": "album",
+    "artist": "Stapera",
+    "date": "2026-01-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f53b2994bc0ab0654c6056a4abdb7658/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/906553082"
+  },
+  {
+    "id": "dz-961466931",
+    "title": "VOCE e BATTERIA",
+    "kind": "album",
+    "artist": "Frankie Hi-NRG MC",
+    "date": "2026-04-24",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/10cddd41f95625eceae8599f25a166ab/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/961466931"
+  },
+  {
+    "id": "dz-942660041",
+    "title": "CHIMERA",
+    "kind": "album",
+    "artist": "William Pascal",
+    "date": "2026-04-17",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ff6146c79770de7ac3be627d0a854029/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/942660041"
+  },
+  {
+    "id": "dz-1009239981",
+    "title": "DISINCANTO",
+    "kind": "album",
+    "artist": "Madame",
+    "date": "2026-06-18",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3ef91d24649be6698d62654bb9ea0855/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1009239981"
+  },
+  {
+    "id": "dz-1015036811",
+    "title": "MATTONE",
+    "kind": "album",
+    "artist": "Over Lapa",
+    "date": "2026-06-25",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0653bc4a9976bcf95039677a62d0ebef/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1015036811"
+  },
+  {
+    "id": "dz-1063955471",
+    "title": "Vangelo",
+    "kind": "album",
+    "artist": "Shiva",
+    "date": "2026-04-10",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/655d313d66edbe4496ca0509b05c42ba/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1063955471"
+  },
+  {
+    "id": "dz-951510571",
+    "title": "TRUVATURA",
+    "kind": "album",
+    "artist": "Toni Zeno",
+    "date": "2026-04-10",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/75e21a75b477dd5f85b31304f7e93729/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/951510571"
+  },
+  {
+    "id": "dz-888468172",
+    "title": "Winds",
+    "kind": "album",
+    "artist": "Furlan Sebastiano",
+    "date": "2026-04-04",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/68e60e166dae8647c402d0a0984508c5/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/888468172"
+  },
+  {
+    "id": "dz-948469311",
+    "title": "TAREK DA COLORARE",
+    "kind": "album",
+    "artist": "Rancore",
+    "date": "2026-04-03",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/672e1b90a079e8a0d98d15f8480c6c63/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/948469311"
+  },
+  {
+    "id": "dz-1057062992",
+    "title": "SAMUELE",
+    "kind": "album",
+    "artist": "Golya Guzman",
+    "date": "2026-08-21",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/60ee87df4fb9f36c1561656098b6217b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1057062992"
+  },
+  {
+    "id": "dz-949174391",
+    "title": "Non Lasciar Morire La Giornata",
+    "kind": "album",
+    "artist": "Golya Guzman",
+    "date": "2026-04-03",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/462b99ca95f93517815bee0f3524acd1/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/949174391"
+  },
+  {
+    "id": "dz-939403861",
+    "title": "Si riparano ricordi",
+    "kind": "album",
+    "artist": "Piotta",
+    "date": "2026-03-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1261aa7079d980c4d256716c92b6aa08/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/939403861"
+  },
+  {
+    "id": "dz-1020088581",
+    "title": "MORENDO AD OCCHI APERTI",
+    "kind": "album",
+    "artist": "Promessa",
+    "date": "2026-07-02",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/db901ff82facbb91f882409fd7be7b21/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1020088581"
+  },
+  {
+    "id": "dz-1002693481",
+    "title": "MALAVITA",
+    "kind": "album",
+    "artist": "Niko Pandetta",
+    "date": "2026-03-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1006ba48938fb62a5e1e7452017b1d7b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1002693481"
+  },
+  {
+    "id": "dz-943577721",
+    "title": "io Individuo",
+    "kind": "album",
+    "artist": "Nayt",
+    "date": "2026-03-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/28ee4d658910ad3189cb8ac3c22c48dc/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/943577721"
+  },
+  {
+    "id": "dz-932516101",
+    "title": "MITRIDATE 2",
+    "kind": "album",
+    "artist": "Axos",
+    "date": "2026-03-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/679da26f47980529219ea32143a2939d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/932516101"
+  },
+  {
+    "id": "dz-951940321",
+    "title": "Back Again",
+    "kind": "album",
+    "artist": "Smile in progress CRU",
+    "date": "2026-03-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9c50484b37c259dd52d111bb69258b77/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/951940321"
+  },
+  {
+    "id": "dz-943681141",
+    "title": "Agonia",
+    "kind": "album",
+    "artist": "chiello",
+    "date": "2026-03-19",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9cf3e874a250b3974bcec1c2f6150cf7/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/943681141"
+  },
+  {
+    "id": "dz-929579061",
+    "title": "sacred",
+    "kind": "ep",
+    "artist": "Stream_error",
+    "date": "2026-03-15",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8a575c381c659aab51fb0f75785dc53/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/929579061"
+  },
+  {
+    "id": "dz-938780811",
+    "title": "CRACK MUSICA II",
+    "kind": "album",
+    "artist": "Side Baby",
+    "date": "2026-03-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3769badfca4a646d569cfe116531c7ca/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/938780811"
+  },
+  {
+    "id": "dz-938531171",
+    "title": "VT3SOR",
+    "kind": "album",
+    "artist": "Vaz Tè",
+    "date": "2026-03-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d395e2e607b835bec287404dd383f95a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/938531171"
+  },
+  {
+    "id": "dz-953449761",
+    "title": "Ma'",
+    "kind": "album",
+    "artist": "Blanco",
+    "date": "2026-04-02",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9c187dd65e9435f4ab7fc77d0d02dbb0/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/953449761"
+  },
+  {
+    "id": "dz-977956191",
+    "title": "Poesie Clandestine",
+    "kind": "album",
+    "artist": "LDA",
+    "date": "2026-03-06",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/64c146b61ed0af812d561012e6e44d1a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/977956191"
+  },
+  {
+    "id": "dz-921007511",
+    "title": "La Migliore Stagione",
+    "kind": "album",
+    "artist": "Claver Gold",
+    "date": "2026-03-06",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fbd5754596f80eaabe228c004e13c4b1/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/921007511"
+  },
+  {
+    "id": "dz-928231711",
+    "title": "MOZZICONI",
+    "kind": "ep",
+    "artist": "Carl Brave",
+    "date": "2026-02-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/193023d67deeb305a1120e0d3de5d93c/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/928231711"
+  },
+  {
+    "id": "dz-924375651",
+    "title": "Varenne",
+    "kind": "album",
+    "artist": "Comma Uno",
+    "date": "2026-02-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d8e3b789e1c172d5753a2142ba1f7512/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/924375651"
+  },
+  {
+    "id": "dz-933494071",
+    "title": "Ghosting",
+    "kind": "album",
+    "artist": "Artura",
+    "date": "2026-02-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/994112960e41db52ec9315447a40c717/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/933494071"
+  },
+  {
+    "id": "dz-1078099332",
+    "title": "cwtch 004",
+    "kind": "ep",
+    "artist": "L!aW",
+    "date": "2026-02-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b1855bfdd610ab14f95978b751d3852a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1078099332"
+  },
+  {
+    "id": "dz-937792041",
+    "title": "PENSIERI CATTIVI",
+    "kind": "album",
+    "artist": "Macello",
+    "date": "2026-02-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/772d1e0eb38b5072baba5d12e29cac9f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/937792041"
+  },
+  {
+    "id": "dz-1009215891",
+    "title": "MARIO III",
+    "kind": "album",
+    "artist": "Low-Red",
+    "date": "2026-06-18",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/596e9e4bfc86d8986b7c0f4352645660/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1009215891"
+  },
+  {
+    "id": "dz-910797631",
+    "title": "Hammon Cinematic Universe",
+    "kind": "album",
+    "artist": "Hammon",
+    "date": "2026-02-18",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a8d26a4239362bb9b2c2fe098dffc182/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/910797631"
+  },
+  {
+    "id": "dz-917880611",
+    "title": "4U EP",
+    "kind": "ep",
+    "artist": "Capo Plaza",
+    "date": "2026-02-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8052db85b38cdc903df4582bfb2a8c0b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/917880611"
+  },
+  {
+    "id": "dz-917804501",
+    "title": "SHAYTAN",
+    "kind": "ep",
+    "artist": "Melons",
+    "date": "2026-02-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0a8e3069b384e4f7136fedd514e43bb4/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/917804501"
+  },
+  {
+    "id": "dz-893045292",
+    "title": "VISION+",
+    "kind": "album",
+    "artist": "Pyrex",
+    "date": "2026-01-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/df37f277a5577d7008a20e07caaf12e3/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/893045292"
+  },
+  {
+    "id": "dz-883345362",
+    "title": "VISION",
+    "kind": "album",
+    "artist": "Pyrex",
+    "date": "2026-01-01",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d381b5e147832709038c1c8ac5a79605/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/883345362"
+  },
+  {
+    "id": "dz-1110123312",
+    "title": "Split EP",
+    "kind": "ep",
+    "artist": "Pyrex",
+    "date": "2026-11-05",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/405318bcf42cbf1d31578f86e5dc4f18/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1110123312"
+  },
+  {
+    "id": "dz-996590141",
+    "title": "RAYYREXWHIPPA",
+    "kind": "ep",
+    "artist": "Pyrex",
+    "date": "2026-06-12",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e3ca21bf86527b123dfea1b5f8c26d2b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/996590141"
+  },
+  {
+    "id": "dz-900602452",
+    "title": "Olympia",
+    "kind": "ep",
+    "artist": "Roberto Cacciapaglia",
+    "date": "2026-02-09",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f72b35f3d50935f54d692b727af31cf8/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/900602452"
+  },
+  {
+    "id": "dz-1012092301",
+    "title": "Anche gli Eroi Muoiono",
+    "kind": "album",
+    "artist": "Kid Yugi",
+    "date": "2026-06-23",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0fe892ceaa7501cadb9eeeeea1812a2b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1012092301"
+  },
+  {
+    "id": "dz-1134247451",
+    "title": "Anche gli Eroi Muoiono Post Mortem",
+    "kind": "album",
+    "artist": "Kid Yugi",
+    "date": "2026-10-30",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3da71673a784b0e9ec02585223c80888/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1134247451"
+  },
+  {
+    "id": "dz-1072883352",
+    "title": "Passi Lenti",
+    "kind": "ep",
+    "artist": "Faer",
+    "date": "2026-10-09",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d8065020c650387d522eb53fc45ab71f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1072883352"
+  },
+  {
+    "id": "dz-823767661",
+    "title": "Floema",
+    "kind": "ep",
+    "artist": "Faer",
+    "date": "2026-01-30",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/264ced9963ad9ac035ece9edbb7a24b5/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/823767661"
+  },
+  {
+    "id": "dz-873053802",
+    "title": "Vai bello (Bonus Track Version)",
+    "kind": "album",
+    "artist": "Articolo 31",
+    "date": "2026-01-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/afdd5448622d8f73d5c1b5bb239c1f33/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/873053802"
+  },
+  {
+    "id": "dz-873167942",
+    "title": "Pere (Remixes / Live Version)",
+    "kind": "ep",
+    "artist": "Articolo 31",
+    "date": "2026-01-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/11fa0b7af36c5eed8802e32fcc3689eb/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/873167942"
+  },
+  {
+    "id": "dz-878080782",
+    "title": "Guapa loca / Tu me fai cantare (Remixes)",
+    "kind": "ep",
+    "artist": "Articolo 31",
+    "date": "2026-01-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/57190c3be524ea713357f7e392353a5f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/878080782"
+  },
+  {
+    "id": "dz-878080442",
+    "title": "Così e cosà",
+    "kind": "ep",
+    "artist": "Articolo 31",
+    "date": "2026-01-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bbf1b2060b747d87c0d3de21538e49e0/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/878080442"
+  },
+  {
+    "id": "dz-873159842",
+    "title": "2030",
+    "kind": "ep",
+    "artist": "Articolo 31",
+    "date": "2026-01-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3c5dc7fc23c01bb6782d7522b4560012/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/873159842"
+  },
+  {
+    "id": "dz-873167092",
+    "title": "Mollami Remix Pesante",
+    "kind": "ep",
+    "artist": "Articolo 31",
+    "date": "2026-01-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e99bb6e67a609514a394d4e190e5232e/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/873167092"
+  },
+  {
+    "id": "dz-878080542",
+    "title": "Il funkytarro",
+    "kind": "ep",
+    "artist": "Articolo 31",
+    "date": "2026-01-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ad4d2a33600e5cd5b5fc9ece966419a8/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/878080542"
+  },
+  {
+    "id": "dz-902088012",
+    "title": "Tranqi Funky",
+    "kind": "ep",
+    "artist": "Articolo 31",
+    "date": "2026-01-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a10bed0dd2a3081a3d7ac15881babc51/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/902088012"
+  },
+  {
+    "id": "dz-878080602",
+    "title": "Il mio fuoco",
+    "kind": "ep",
+    "artist": "Articolo 31",
+    "date": "2026-01-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/18bc507aeffa50051405b8f705d7c301/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/878080602"
+  },
+  {
+    "id": "dz-878080722",
+    "title": "Voglio una lurida",
+    "kind": "ep",
+    "artist": "Articolo 31",
+    "date": "2026-01-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/be0266367bca00ed762a0e8338083b1b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/878080722"
+  },
+  {
+    "id": "dz-900627672",
+    "title": "Un'altra cosa che ho perso / Mr. Gilet di pelle",
+    "kind": "ep",
+    "artist": "Articolo 31",
+    "date": "2026-01-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f08d36c85f87660867620536ac90bebb/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/900627672"
+  },
+  {
+    "id": "dz-902088192",
+    "title": "Ohi Maria",
+    "kind": "ep",
+    "artist": "Articolo 31",
+    "date": "2026-01-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5c75b0ef9ea59c29afa75325cd3f9f03/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/902088192"
+  },
+  {
+    "id": "dz-897278452",
+    "title": "È Natale (Ma io non ci sto dentro)",
+    "kind": "ep",
+    "artist": "Articolo 31",
+    "date": "2026-01-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/18d836cae7437d906be4d7d382dd3f49/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/897278452"
+  },
+  {
+    "id": "dz-904955872",
+    "title": "West Coast Resurrection (Deluxe Version)",
+    "kind": "album",
+    "artist": "Game",
+    "date": "2026-01-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/23a99e4fd7065593b002395e6cc97946/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/904955872"
+  },
+  {
+    "id": "dz-932563521",
+    "title": "Gotta take your Love",
+    "kind": "album",
+    "artist": "Game",
+    "date": "2026-03-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/80ac4144a37644c27ff5f626fca6e166/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/932563521"
+  },
+  {
+    "id": "dz-932558611",
+    "title": "Gotta take your Love (Remastered 2019)",
+    "kind": "ep",
+    "artist": "Game",
+    "date": "2026-03-06",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/48e0dfc41ebd3ef062cf6870d8dbc4e3/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/932558611"
+  },
+  {
+    "id": "dz-892103642",
+    "title": "underlab protocols",
+    "kind": "album",
+    "artist": "Davide Perico",
+    "date": "2026-01-23",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/984fa8d7f2970add9aa1d9a85dcb3912/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/892103642"
+  },
+  {
+    "id": "dz-818578991",
+    "title": "your own sweet way",
+    "kind": "ep",
+    "artist": "Lenny Loops",
+    "date": "2026-01-22",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/042762af41b8950c4704c706f70f6ba1/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/818578991"
+  },
+  {
+    "id": "dz-892254802",
+    "title": "gentle moon",
+    "kind": "ep",
+    "artist": "Lenny Loops",
+    "date": "2026-01-15",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c2a021eb2896f5956a9b0b941824b831/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/892254802"
+  },
+  {
+    "id": "dz-880007532",
+    "title": "The Soulution",
+    "kind": "album",
+    "artist": "Tree60",
+    "date": "2026-01-16",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e952e36479db1b31aa6616a30f372321/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/880007532"
+  },
+  {
+    "id": "dz-940124041",
+    "title": "Sans Issue",
+    "kind": "album",
+    "artist": "Pablito",
+    "date": "2026-04-03",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6eed32c8d20df507a5eea2a281d8705e/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/940124041"
+  },
+  {
+    "id": "dz-873204592",
+    "title": "ARROGANZA MERIDIONALE",
+    "kind": "album",
+    "artist": "Mark The Red",
+    "date": "2026-01-14",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/048b13bd0ea27b6d22e2b2ea806cec3d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/873204592"
+  },
+  {
+    "id": "dz-870575662",
+    "title": "i don't wanna die young",
+    "kind": "ep",
+    "artist": "Addict.",
+    "date": "2026-01-09",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7ea8ea203d2be23e7901fb45f4705072/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/870575662"
+  },
+  {
+    "id": "dz-891089692",
+    "title": "LIMITLESS",
+    "kind": "album",
+    "artist": "Fashion Forty",
+    "date": "2026-01-09",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e003247e370923330ef382d37250067d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/891089692"
+  },
+  {
+    "id": "dz-925622541",
+    "title": "Agonic Days",
+    "kind": "album",
+    "artist": "Hue",
+    "date": "2026-01-03",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4097db543368327e57d910beadaaaf47/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/925622541"
+  },
+  {
+    "id": "dz-860001292",
+    "title": "I Can't Find You (Part 2)",
+    "kind": "ep",
+    "artist": "Xernea",
+    "date": "2026-01-02",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/db7d3cbd5cb3e68557bb8e10d83beee7/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/860001292"
+  },
+  {
+    "id": "dz-1110440342",
+    "title": "Cut Rite",
+    "kind": "album",
+    "artist": "Tony Boy",
+    "date": "2026-10-30",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5fe6241b7df6aba8327d8753f8648828/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1110440342"
+  },
+  {
+    "id": "dz-888969852",
+    "title": "TRAUMA",
+    "kind": "album",
+    "artist": "Tony Boy",
+    "date": "2026-01-02",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1bebf1349c97f8b809c97577ed85c436/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/888969852"
+  },
+  {
+    "id": "dz-1040341842",
+    "title": "AREA CANI",
+    "kind": "album",
+    "artist": "Aleaka",
+    "date": "2026-05-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a8b56717f43923f8598268d9e962d6de/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1040341842"
+  },
+  {
+    "id": "dz-1036320302",
+    "title": "NESSUN DORMA",
+    "kind": "album",
+    "artist": "Aleaka",
+    "date": "2026-08-01",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0dc59ca8e9859931711e96ec3a4042b9/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1036320302"
+  },
+  {
+    "id": "dz-1049364422",
+    "title": "Pezzi Mancanti",
+    "kind": "ep",
+    "artist": "Marra",
+    "date": "2026-08-05",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7171d6a988f1a9fe3294380c303d408a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1049364422"
+  },
+  {
+    "id": "dz-993533731",
+    "title": "IO",
+    "kind": "album",
+    "artist": "18K",
+    "date": "2026-05-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0087395aa8db868f77638095d21c921b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/993533731"
+  },
+  {
+    "id": "dz-1061789332",
+    "title": "Mangameli Wesihlalo Part II",
+    "kind": "album",
+    "artist": "Neza",
+    "date": "2026-09-04",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/55a9cbf49fb5bd18e7460c211ca03d6f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1061789332"
+  },
+  {
+    "id": "dz-1031021392",
+    "title": "FIGLIO DEL DESERTO",
+    "kind": "album",
+    "artist": "Neza",
+    "date": "2026-07-17",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3e28d9ee96f52e0bfa4b648d73cff204/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1031021392"
+  },
+  {
+    "id": "dz-1121513332",
+    "title": "Ultraromance, Pt. 1",
+    "kind": "ep",
+    "artist": "SIDE",
+    "date": "2026-11-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fba72bd671b2c36885918b5ee3fc85f0/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1121513332"
+  },
+  {
+    "id": "dz-996001291",
+    "title": "Schemin' Doe with the PFO",
+    "kind": "ep",
+    "artist": "Il Torsolo",
+    "date": "2026-05-29",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1e6898f2a81bf53e5f6657dc1e2c9f48/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/996001291"
+  },
+  {
+    "id": "dz-938364991",
+    "title": "Esemplari",
+    "kind": "album",
+    "artist": "Pepe Nocciola",
+    "date": "2026-03-26",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a2d6a60dd9b9aee7ca9dcedfb8ba9169/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/938364991"
+  },
+  {
+    "id": "dz-977111431",
+    "title": "Geometria delle Rose",
+    "kind": "ep",
+    "artist": "Pepe Nocciola",
+    "date": "2026-05-15",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b4c5201e7eabcb3363f4156a26fa5de5/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/977111431"
+  },
+  {
+    "id": "dz-919628051",
+    "title": "Baci da Busca Remicses",
+    "kind": "ep",
+    "artist": "Pepe Nocciola",
+    "date": "2026-02-18",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/db687a268ba23a23b6963f4bacd3db6b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/919628051"
+  },
+  {
+    "id": "dz-989233931",
+    "title": "LA VITA È UN DONO",
+    "kind": "album",
+    "artist": "G Farmerz",
+    "date": "2026-05-24",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5a4c5ea80b02f56fe96e6f4512e97981/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/989233931"
+  },
+  {
+    "id": "dz-887619152",
+    "title": "tutti ossa",
+    "kind": "ep",
+    "artist": "G Farmerz",
+    "date": "2026-01-23",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/01725b043afc1d53c4d44e27b60eab6f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/887619152"
+  },
+  {
+    "id": "dz-1074550532",
+    "title": "Minimo Instabile",
+    "kind": "album",
+    "artist": "Ardi",
+    "date": "2026-09-18",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a7b8089a7d75c8caea57cbf0158da28b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1074550532"
+  },
+  {
+    "id": "dz-1078914902",
+    "title": "Funk Prestigio",
+    "kind": "ep",
+    "artist": "Fablo Seed",
+    "date": "2026-09-18",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8d351e129e88dd356832565bb8ce26d4/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1078914902"
+  },
+  {
+    "id": "dz-965210531",
+    "title": "Gekiga",
+    "kind": "album",
+    "artist": "Nezra",
+    "date": "2026-04-22",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/69dbd54f98afafae6627b44b7723bacf/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/965210531"
+  },
+  {
+    "id": "dz-1035341842",
+    "title": "Beers, Beats & Bars, Vol. 2",
+    "kind": "ep",
+    "artist": "Nezra",
+    "date": "2026-08-26",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1475205c1a69da6f12469ab3efa6f5cb/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1035341842"
+  },
+  {
+    "id": "dz-987465591",
+    "title": "Spirito Onirico",
+    "kind": "ep",
+    "artist": "Nezra",
+    "date": "2026-05-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/98ab9acf6c1efa3894eb81d2a0e083bb/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/987465591"
+  },
+  {
+    "id": "dz-906933292",
+    "title": "La Direzione",
+    "kind": "ep",
+    "artist": "Nezra",
+    "date": "2026-02-05",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7fe3c9fda1675a779c5d607da87f313e/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/906933292"
+  },
+  {
+    "id": "dz-960415571",
+    "title": "Disco Dell'Anno",
+    "kind": "album",
+    "artist": "Antares Color",
+    "date": "2026-05-15",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b04fd4713ec71249273824b380c85483/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/960415571"
+  },
+  {
+    "id": "dz-980498061",
+    "title": "Stalingrado",
+    "kind": "ep",
+    "artist": "Kelevra",
+    "date": "2026-05-29",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/70f0c83b95e52cefaeac19e8bfeaa30e/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/980498061"
+  },
+  {
+    "id": "dz-1103994252",
+    "title": "THE GOLDFATHER",
+    "kind": "album",
+    "artist": "Flaco G",
+    "date": "2026-05-15",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1078ea529b793858359fe492806dece9/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1103994252"
+  },
+  {
+    "id": "dz-1111598552",
+    "title": "THE GOLDFATHER GDELUXE",
+    "kind": "album",
+    "artist": "Flaco G",
+    "date": "2026-10-02",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9d6a5a85363f369ee69ed81445b873f7/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1111598552"
+  },
+  {
+    "id": "dz-1068282531",
+    "title": "ROSARIO SPORTS ENTERTAINMENT",
+    "kind": "album",
+    "artist": "Brattini",
+    "date": "2026-09-25",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/db2307ff09312ff295c00847846716aa/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1068282531"
+  },
+  {
+    "id": "dz-911080661",
+    "title": "LA VIA DELL'ACQUA",
+    "kind": "album",
+    "artist": "Brattini",
+    "date": "2026-02-06",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e6f9feff6fb928cc0d82e1b7c6e03511/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/911080661"
+  },
+  {
+    "id": "dz-1154485661",
+    "title": "ARTE",
+    "kind": "album",
+    "artist": "PISCIO MUSIC",
+    "date": "2026-11-24",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89e3091b9dc12df7a6c104f4a0a20355/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1154485661"
+  },
+  {
+    "id": "dz-1130912371",
+    "title": "WORLDWAR",
+    "kind": "album",
+    "artist": "PISCIO MUSIC",
+    "date": "2026-07-21",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/775acbb1740624e474d6869699a8f9c9/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1130912371"
+  },
+  {
+    "id": "dz-989477441",
+    "title": "MERDAMUSICA",
+    "kind": "album",
+    "artist": "PISCIO MUSIC",
+    "date": "2026-06-01",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b9f1e93b1da8adaeb6938801e218a1bb/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/989477441"
+  },
+  {
+    "id": "dz-973619091",
+    "title": "EJACULALBUM",
+    "kind": "album",
+    "artist": "PISCIO MUSIC",
+    "date": "2026-03-23",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4a2fa166ed753adb851310adcd7c9562/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/973619091"
+  },
+  {
+    "id": "dz-1150500071",
+    "title": "Mira The Complete Album",
+    "kind": "album",
+    "artist": "Silent",
+    "date": "2026-11-19",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5d882d37e580d277952f96f78254629a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1150500071"
+  },
+  {
+    "id": "dz-1150502101",
+    "title": "Bishop Beuregard Bellwether's Complete Album",
+    "kind": "album",
+    "artist": "Silent",
+    "date": "2026-11-19",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f8f34a6b5b0a612e13805ba2b8dc51fe/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1150502101"
+  },
+  {
+    "id": "dz-1150500631",
+    "title": "Clementine's Complete Album",
+    "kind": "ep",
+    "artist": "Silent",
+    "date": "2026-11-19",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/07dbbda41c19bc93f064f6facce8b84b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1150500631"
+  },
+  {
+    "id": "dz-992897621",
+    "title": "AGLI OCCHI DEGLI ALTRI",
+    "kind": "album",
+    "artist": "Fid Mella",
+    "date": "2026-06-26",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0204fa3dc703b5a374127f12335f697b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/992897621"
+  },
+  {
+    "id": "dz-908288072",
+    "title": "gotsomething2say?",
+    "kind": "ep",
+    "artist": "Ardi",
+    "date": "2026-02-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/40563462b4fa4ae8ca4297e21f07f3eb/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/908288072"
+  },
+  {
+    "id": "dz-1076337062",
+    "title": "Kappa-O E Tu Vivrai Nel Terrore",
+    "kind": "album",
+    "artist": "Kappa-O",
+    "date": "2026-09-25",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f78784e3fecc338bd3bba9263591cc3a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1076337062"
+  },
+  {
+    "id": "dz-988929271",
+    "title": "Pond",
+    "kind": "album",
+    "artist": "Gast",
+    "date": "2026-05-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9134fd3b03711fb840e2bcde4cd8801b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/988929271"
+  },
+  {
+    "id": "dz-1009302591",
+    "title": "Förbannelser",
+    "kind": "ep",
+    "artist": "Gast",
+    "date": "2026-07-31",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5fe5c42d4906a24b650cb0d4986a5089/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1009302591"
+  },
+  {
+    "id": "dz-1151215171",
+    "title": "Doppia Mozzarella",
+    "kind": "album",
+    "artist": "Dargen D'Amico",
+    "date": "2026-11-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8bcce72236c51e4ae573b7b37d63533d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1151215171"
+  },
+  {
+    "id": "dz-972996961",
+    "title": "Forever",
+    "kind": "album",
+    "artist": "Slide",
+    "date": "2026-05-01",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a9ca3636db4f21381bdcdd01b0a6fcc2/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/972996961"
+  },
+  {
+    "id": "dz-1081213392",
+    "title": "After Party",
+    "kind": "ep",
+    "artist": "Slide",
+    "date": "2026-09-18",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/687556c80bbd0427a2694cb54570be96/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1081213392"
+  },
+  {
+    "id": "dz-977747951",
+    "title": "MAZIKA W A3SHAB",
+    "kind": "ep",
+    "artist": "Slide",
+    "date": "2026-05-21",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3a0753d07a3e5f9e02abe89f25218f37/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/977747951"
+  },
+  {
+    "id": "dz-1151009171",
+    "title": "Miracolo Italiano",
+    "kind": "album",
+    "artist": "Nex Cassel",
+    "date": "2026-11-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b42a9f434dbabe94dfb02a555a3a9b02/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1151009171"
+  },
+  {
+    "id": "dz-918624911",
+    "title": "WINTER WARZ",
+    "kind": "ep",
+    "artist": "Giovane Platone",
+    "date": "2026-02-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6110766f1a2856dfbbcdc4e84e486bf8/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/918624911"
+  },
+  {
+    "id": "dz-1122002792",
+    "title": "Atmos Rising: Eclipse",
+    "kind": "album",
+    "artist": "LVNAR",
+    "date": "2026-10-16",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/23972e44d27b8352452e9e5e3f7fd636/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1122002792"
+  },
+  {
+    "id": "dz-988867881",
+    "title": "Giorni Felici",
+    "kind": "album",
+    "artist": "LVNAR",
+    "date": "2026-06-24",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9d04a52f54096e3304b1965525ce685b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/988867881"
+  },
+  {
+    "id": "dz-953397781",
+    "title": "NO REGULAR MUSIC 2.5",
+    "kind": "album",
+    "artist": "KIID",
+    "date": "2026-04-03",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f0e5a3e3068a866379cbed37a9d4f05a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/953397781"
+  },
+  {
+    "id": "dz-985947861",
+    "title": "Nerissima",
+    "kind": "album",
+    "artist": "Nerissima Serpe",
+    "date": "2026-05-18",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b05f77f2f32b2f3b610f1502a3c29b3d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/985947861"
+  },
+  {
+    "id": "dz-1119913362",
+    "title": "Nerissima",
+    "kind": "album",
+    "artist": "Nerissima Serpe",
+    "date": "2026-10-12",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b05f77f2f32b2f3b610f1502a3c29b3d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1119913362"
+  },
+  {
+    "id": "dz-1053588702",
+    "title": "R&Gz",
+    "kind": "album",
+    "artist": "RG",
+    "date": "2026-08-17",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/06cd60ab613488d1a66afeb79f7d0673/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1053588702"
+  },
+  {
+    "id": "dz-918640601",
+    "title": "Merch It",
+    "kind": "ep",
+    "artist": "RG",
+    "date": "2026-02-18",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4ecbc8115743550db3af6ab9463e0dab/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/918640601"
+  },
+  {
+    "id": "dz-892083762",
+    "title": "Where Did Time Go",
+    "kind": "ep",
+    "artist": "RG",
+    "date": "2026-01-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/27efa96661101fb1c916a1fb82cac704/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/892083762"
+  },
+  {
+    "id": "dz-1120411532",
+    "title": "Zenit",
+    "kind": "ep",
+    "artist": "Levaz",
+    "date": "2026-09-10",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0458999866859db1489e9b8119aba6c1/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1120411532"
+  },
+  {
+    "id": "dz-1020102301",
+    "title": "Can't See You",
+    "kind": "ep",
+    "artist": "CruZ",
+    "date": "2026-08-03",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/87d3e6d92e62acb814b973451c0d5e4d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1020102301"
+  },
+  {
+    "id": "dz-869372562",
+    "title": "Where Is She – Remix EP2",
+    "kind": "ep",
+    "artist": "CruZ",
+    "date": "2026-01-09",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/11f148e0728782cbad7c77adf217fa9f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/869372562"
+  },
+  {
+    "id": "dz-1126067402",
+    "title": "PURE CRACK, VOL. 2",
+    "kind": "album",
+    "artist": "Cease Gunz",
+    "date": "2026-10-21",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f00522b5542890368db207ab369d8c31/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1126067402"
+  },
+  {
+    "id": "dz-1126075612",
+    "title": "HELL ON HEARTH",
+    "kind": "album",
+    "artist": "Cease Gunz",
+    "date": "2026-10-21",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5b2d5d0be23549f7adaf33cf8708bdea/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1126075612"
+  },
+  {
+    "id": "dz-1126075632",
+    "title": "GRAND GUIGNOL",
+    "kind": "album",
+    "artist": "Cease Gunz",
+    "date": "2026-10-21",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/89c42fdf6000f10f59fd212ce0db8752/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1126075632"
+  },
+  {
+    "id": "dz-1126086912",
+    "title": "HELL ON HEART (Instrumental)",
+    "kind": "album",
+    "artist": "Cease Gunz",
+    "date": "2026-10-21",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4b227fae6d87344c224d18f156539b4a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1126086912"
+  },
+  {
+    "id": "dz-1109316932",
+    "title": "Caviar 2 The Streetz",
+    "kind": "album",
+    "artist": "Cease Gunz",
+    "date": "2026-09-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b926d83c7cf01fc438c3242e5d7d7799/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1109316932"
+  },
+  {
+    "id": "dz-1014444331",
+    "title": "ESTATE IN MASSA",
+    "kind": "album",
+    "artist": "Cease Gunz",
+    "date": "2026-07-10",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ac507d6af17a939bef56f0e67c2d2771/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1014444331"
+  },
+  {
+    "id": "dz-927901941",
+    "title": "BARRE PESE VOL.2",
+    "kind": "album",
+    "artist": "Cease Gunz",
+    "date": "2026-03-06",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6cc8a93bd3be6b4cb236e3e4ae1645a9/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/927901941"
+  },
+  {
+    "id": "dz-1046790602",
+    "title": "DIRTY NORTH LACED WEED, Vol. 2",
+    "kind": "ep",
+    "artist": "Cease Gunz",
+    "date": "2026-08-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/19de389ff5d16e6f9ff218f7973d6cac/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046790602"
+  },
+  {
+    "id": "dz-926562731",
+    "title": "Moustache Wheelie",
+    "kind": "ep",
+    "artist": "Luca Moustaches",
+    "date": "2026-03-06",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1c3d3cd61634deba01dcd2128fc43c2e/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/926562731"
+  },
+  {
+    "id": "dz-1128718501",
+    "title": "'Ninety",
+    "kind": "ep",
+    "artist": "Luca Moustaches",
+    "date": "2026-10-30",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0050bbfe57aaa92600e14404b92d8c9b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1128718501"
+  },
+  {
+    "id": "dz-960382511",
+    "title": "COME LA MORTE LE TASSE",
+    "kind": "ep",
+    "artist": "Luca Moustaches",
+    "date": "2026-04-24",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2c6b4196a75e7ba66ef91f8f27ccb80f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/960382511"
+  },
+  {
+    "id": "dz-946345241",
+    "title": "BIRD LANGUAGE",
+    "kind": "ep",
+    "artist": "Luca Moustaches",
+    "date": "2026-04-03",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/52bf37fbd56e4b3703d381bdc0f96c03/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/946345241"
+  },
+  {
+    "id": "dz-898383932",
+    "title": "LA TRAP NON MUORE MAI",
+    "kind": "album",
+    "artist": "Lito",
+    "date": "2026-01-16",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ed97ad179019c95e29b1020b7051761c/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/898383932"
+  },
+  {
+    "id": "dz-903230622",
+    "title": "Shorty de Madrid",
+    "kind": "ep",
+    "artist": "Lito",
+    "date": "2026-01-23",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d89b75d47037c1b13a96a2cb7c4ad5b5/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/903230622"
+  },
+  {
+    "id": "dz-946436751",
+    "title": "Crackhouse e Cucchiai LP",
+    "kind": "album",
+    "artist": "Kill Mauri",
+    "date": "2026-03-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b4b9cdea367b47ed5c8a664bb3dba99e/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/946436751"
+  },
+  {
+    "id": "dz-977163491",
+    "title": "L'ultimo dominatore dell'uranio",
+    "kind": "album",
+    "artist": "Pulsar Uranio",
+    "date": "2026-05-15",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8f238f73bdc0a9464a1a13d58ccd3b5b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/977163491"
+  },
+  {
+    "id": "dz-911303471",
+    "title": "4U",
+    "kind": "ep",
+    "artist": "Dema",
+    "date": "2026-02-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ed2d6d25eb56a5eca93df285c4b63202/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/911303471"
+  },
+  {
+    "id": "dz-1134091231",
+    "title": "Livre árbitro",
+    "kind": "album",
+    "artist": "Mex",
+    "date": "2026-11-10",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/217b4df38d570e9291b7b1355d30645f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1134091231"
+  },
+  {
+    "id": "dz-910231971",
+    "title": "WOAH",
+    "kind": "album",
+    "artist": "Mex",
+    "date": "2026-01-30",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/584094cc75f0ca26416620916a7e6aa1/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/910231971"
+  },
+  {
+    "id": "dz-926747581",
+    "title": "CHE ME NE FACCIO DEL TEMPO",
+    "kind": "album",
+    "artist": "Mara Sattei",
+    "date": "2026-02-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8b20eea3bde8c2c8b75cea65845c4f9/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/926747581"
+  },
+  {
+    "id": "dz-929114761",
+    "title": "CHE ME NE FACCIO DEL TEMPO",
+    "kind": "album",
+    "artist": "Mara Sattei",
+    "date": "2026-02-23",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8b20eea3bde8c2c8b75cea65845c4f9/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/929114761"
+  },
+  {
+    "id": "dz-993338971",
+    "title": "CHE ME NE FACCIO DEL TEMPO",
+    "kind": "album",
+    "artist": "Mara Sattei",
+    "date": "2026-03-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8b20eea3bde8c2c8b75cea65845c4f9/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/993338971"
+  },
+  {
+    "id": "dz-1042257142",
+    "title": "iBLEEEDLEAN",
+    "kind": "album",
+    "artist": "GLOOM¥",
+    "date": "2026-08-04",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/245cb9446ee3aefbace121aa0889745e/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1042257142"
+  },
+  {
+    "id": "dz-1070491022",
+    "title": "Afro Collection Vol 2",
+    "kind": "album",
+    "artist": "Lego Edit",
+    "date": "2026-09-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/91a81d8addd488929cc5d4cfae8afe94/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1070491022"
+  },
+  {
+    "id": "dz-980481441",
+    "title": "PER SOLDI E PER AMORE",
+    "kind": "album",
+    "artist": "Ernia",
+    "date": "2026-05-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4dda41bda4b7bef0bdef9acd9973338d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/980481441"
+  },
+  {
+    "id": "dz-1070367322",
+    "title": "PER SOLDI E PER AMORE",
+    "kind": "album",
+    "artist": "Ernia",
+    "date": "2026-09-03",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4dda41bda4b7bef0bdef9acd9973338d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1070367322"
+  },
+  {
+    "id": "dz-1109244632",
+    "title": "Terza Stagione",
+    "kind": "album",
+    "artist": "Emis Killa",
+    "date": "2026-10-14",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aab1e38d4b91ae39cdefca8fbaa490b5/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1109244632"
+  },
+  {
+    "id": "dz-954242741",
+    "title": "Wastin' Time & Gettin' Paid",
+    "kind": "album",
+    "artist": "Badge",
+    "date": "2026-04-25",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/99a09a91ae999e11f73d3997d39c1d76/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/954242741"
+  },
+  {
+    "id": "dz-907211862",
+    "title": "TRAPPER",
+    "kind": "album",
+    "artist": "Niky Savage",
+    "date": "2026-01-23",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/57c374fa7f546a41c5964c14010a3bda/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/907211862"
+  },
+  {
+    "id": "dz-1031021322",
+    "title": "YACHT CLUB",
+    "kind": "album",
+    "artist": "MamboLosco",
+    "date": "2026-07-17",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fb1db607f8b71f6b4eabf6e625fb8614/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1031021322"
+  },
+  {
+    "id": "dz-1003608761",
+    "title": "WAR",
+    "kind": "album",
+    "artist": "Astro",
+    "date": "2026-06-12",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/38f08e4427d1c9fc034f7537553d6f2d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1003608761"
+  },
+  {
+    "id": "dz-1080931432",
+    "title": "Adaver",
+    "kind": "album",
+    "artist": "Young Hash",
+    "date": "2026-09-18",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/71fee8af6de6120cd683dcfb4ec4c347/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1080931432"
+  },
+  {
+    "id": "dz-889502052",
+    "title": "STREETS THEORY 2",
+    "kind": "album",
+    "artist": "SwuM",
+    "date": "2026-01-23",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6d5b1e77279e8c1c99447543718ea56a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/889502052"
+  },
+  {
+    "id": "dz-1101847682",
+    "title": "pumpkin tales II",
+    "kind": "album",
+    "artist": "Wun two",
+    "date": "2026-10-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/389cc6824aa6d5237404c4d7c34b2d58/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1101847682"
+  },
+  {
+    "id": "dz-1058797102",
+    "title": "Alps",
+    "kind": "album",
+    "artist": "Wun two",
+    "date": "2026-09-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0f0d97a8f95fe0af9868b098b5fdfcc7/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1058797102"
+  },
+  {
+    "id": "dz-986566851",
+    "title": "Orco",
+    "kind": "album",
+    "artist": "Wun two",
+    "date": "2026-06-15",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8fde05b2c02dfbb42c84a80f6eed6b8c/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/986566851"
+  },
+  {
+    "id": "dz-759940481",
+    "title": "old fruits vol. 2",
+    "kind": "album",
+    "artist": "Wun two",
+    "date": "2026-03-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f05dea4f0b4eba972c3a9fdf88dcb22d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/759940481"
+  },
+  {
+    "id": "dz-880144812",
+    "title": "Broke Mega Glass",
+    "kind": "album",
+    "artist": "Wun two",
+    "date": "2026-01-09",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3abaa29df80e4bf2e93b236eae6ad4e0/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/880144812"
+  },
+  {
+    "id": "dz-961603411",
+    "title": "nightfog",
+    "kind": "ep",
+    "artist": "Wun two",
+    "date": "2026-07-03",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a6f0aa5742542e067c14b952a869bcb0/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/961603411"
+  },
+  {
+    "id": "dz-977658861",
+    "title": "Burgundy Brew",
+    "kind": "ep",
+    "artist": "Wun two",
+    "date": "2026-05-22",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3dbeaed593f222423997ca84569e4243/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/977658861"
+  },
+  {
+    "id": "dz-1104251082",
+    "title": "offseason",
+    "kind": "ep",
+    "artist": "Made In M",
+    "date": "2026-10-29",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/491c1ce0d8ee1729b7ae26d0377fedda/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1104251082"
+  },
+  {
+    "id": "dz-1114729962",
+    "title": "FADEBACK",
+    "kind": "ep",
+    "artist": "Bassti",
+    "date": "2026-10-30",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d5409fedc31ee0b8fc5dd7ab2cf57864/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1114729962"
+  },
+  {
+    "id": "dz-899993202",
+    "title": "Alien Ambush",
+    "kind": "ep",
+    "artist": "Bassti",
+    "date": "2026-01-30",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/853437b350d7b7cd6f3b4716d2b76b93/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/899993202"
+  },
+  {
+    "id": "dz-926747701",
+    "title": "NON GUARDARE + GIÙ",
+    "kind": "album",
+    "artist": "Tredici Pietro",
+    "date": "2026-02-23",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d814f35db244e9bfb14921756332ac9f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/926747701"
+  },
+  {
+    "id": "dz-1044018182",
+    "title": "PICTURES",
+    "kind": "album",
+    "artist": "Medy",
+    "date": "2026-08-07",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f7292ac5d02d30c8356e9a4db1003925/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1044018182"
+  },
+  {
+    "id": "dz-1070756412",
+    "title": "v.oce",
+    "kind": "album",
+    "artist": "Motta",
+    "date": "2026-09-04",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9130aa40d62e280929dbd4b92cbdcb56/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1070756412"
+  },
+  {
+    "id": "dz-1045960252",
+    "title": "Golpes de fé",
+    "kind": "album",
+    "artist": "Motta",
+    "date": "2026-08-07",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e165cd881266fa5f26468bfbc0f08b9b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1045960252"
+  },
+  {
+    "id": "dz-1049340312",
+    "title": "AINDA HÁ ESPERANÇA",
+    "kind": "ep",
+    "artist": "Motta",
+    "date": "2026-07-30",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c75ed3c4b81ad61a6de860915675efb1/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1049340312"
+  },
+  {
+    "id": "dz-900890092",
+    "title": "Motta",
+    "kind": "ep",
+    "artist": "Motta",
+    "date": "2026-02-06",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/740d224981f336709065593d7a7715bf/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/900890092"
+  },
+  {
+    "id": "dz-1072998612",
+    "title": "BEATAPE#6",
+    "kind": "ep",
+    "artist": "DJ TEE",
+    "date": "2026-09-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/85172729e5f936c2c9b20b101c7169d1/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1072998612"
+  },
+  {
+    "id": "dz-1029661472",
+    "title": "BEATAPE#5",
+    "kind": "ep",
+    "artist": "DJ TEE",
+    "date": "2026-07-16",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f89eb65447421f8c95c10b537facd159/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1029661472"
+  },
+  {
+    "id": "dz-1004801771",
+    "title": "BEATAPE#4",
+    "kind": "ep",
+    "artist": "DJ TEE",
+    "date": "2026-06-14",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1a0f53eede90cbd482bec0bc0413e24d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1004801771"
+  },
+  {
+    "id": "dz-992824771",
+    "title": "BEATAPE#3",
+    "kind": "ep",
+    "artist": "DJ TEE",
+    "date": "2026-05-29",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4f060143e2378aef8c0b827e1a880098/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/992824771"
+  },
+  {
+    "id": "dz-974350001",
+    "title": "BEATAPE#2",
+    "kind": "ep",
+    "artist": "DJ TEE",
+    "date": "2026-05-03",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/75a241c60e85b6d85843100b34a9943b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/974350001"
+  },
+  {
+    "id": "dz-959789611",
+    "title": "Seven to Break, Vol. 4",
+    "kind": "album",
+    "artist": "DJ Creem",
+    "date": "2026-04-16",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8ffef6244015b6d4e51e8a319f7abf51/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/959789611"
+  },
+  {
+    "id": "dz-985792791",
+    "title": "zaldia / el caballo",
+    "kind": "ep",
+    "artist": "Petit",
+    "date": "2026-05-19",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e7e5150625d20cfa223eacb760ee4105/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/985792791"
+  },
+  {
+    "id": "dz-1014471511",
+    "title": "60 Hz II - Legacy",
+    "kind": "album",
+    "artist": "Dj Shocca",
+    "date": "2026-06-26",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/705b7013fdfc2de1fc36034349163e2c/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1014471511"
+  },
+  {
+    "id": "dz-943492821",
+    "title": "Minacce",
+    "kind": "album",
+    "artist": "Disme",
+    "date": "2026-03-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5c0c0d90b025e42063b8a06f1a8a7f07/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/943492821"
+  },
+  {
+    "id": "dz-1145525161",
+    "title": "La Città Che Non Dorme",
+    "kind": "album",
+    "artist": "MV Killa",
+    "date": "2026-11-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/03531332ca9d658bd253b7b40686ec4c/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1145525161"
+  },
+  {
+    "id": "dz-900816612",
+    "title": "Solo Un Uomo - XX Anniversary",
+    "kind": "album",
+    "artist": "Mondo Marcio",
+    "date": "2026-01-23",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/232fffd0dcbac866963a8c8bab6b8be5/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/900816612"
+  },
+  {
+    "id": "dz-1110944612",
+    "title": "aLmOsT naMeD tHiS aFtErR YoU",
+    "kind": "album",
+    "artist": "Tropico",
+    "date": "2026-10-02",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/64e71f78307cf2038bbe48dd847f2911/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1110944612"
+  },
+  {
+    "id": "dz-905628462",
+    "title": "Soli E Disperati Nel Mare Meraviglioso",
+    "kind": "album",
+    "artist": "Tropico",
+    "date": "2026-01-30",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d1bc4fe7ba153a048518e0ea4774e9e5/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/905628462"
+  },
+  {
+    "id": "dz-1002206721",
+    "title": "Meanwhile",
+    "kind": "ep",
+    "artist": "Emapea",
+    "date": "2026-08-14",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8dd4d332e7d58380cca620927f3b3738/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1002206721"
+  },
+  {
+    "id": "dz-923163341",
+    "title": "BENT",
+    "kind": "album",
+    "artist": "Emune",
+    "date": "2026-02-14",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bcb7ad8a1f79beb6769d8b9594ae31e2/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/923163341"
+  },
+  {
+    "id": "dz-965570621",
+    "title": "Nod off",
+    "kind": "album",
+    "artist": "BROCKBEATS",
+    "date": "2026-10-02",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5cca5929606dcfa98019e45862cb575c/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/965570621"
+  },
+  {
+    "id": "dz-839809432",
+    "title": "POOL",
+    "kind": "album",
+    "artist": "BROCKBEATS",
+    "date": "2026-02-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d51f4387be5f05ff748087c0977972cc/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/839809432"
+  },
+  {
+    "id": "dz-980934941",
+    "title": "Forgiato",
+    "kind": "album",
+    "artist": "Faneto",
+    "date": "2026-05-15",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9b3d6b0305780939cadeeff089959ea2/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/980934941"
+  },
+  {
+    "id": "dz-1119380462",
+    "title": "The Words We Never Said",
+    "kind": "album",
+    "artist": "Aira",
+    "date": "2026-10-21",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ace5fc9affb9035f8e935395a65bfd33/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1119380462"
+  },
+  {
+    "id": "dz-1073759152",
+    "title": "Mentira",
+    "kind": "album",
+    "artist": "Aira",
+    "date": "2026-09-09",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e81ae3189e307775ff37c6ffef11e853/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1073759152"
+  },
+  {
+    "id": "dz-1053733752",
+    "title": "The Voice I Own",
+    "kind": "album",
+    "artist": "Aira",
+    "date": "2026-09-04",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a9f8821a78212e4f361d174abc616f1d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1053733752"
+  },
+  {
+    "id": "dz-1059702922",
+    "title": "Tenha Um Bom Dia Com a Bênção dos Ancestrais",
+    "kind": "album",
+    "artist": "Aira",
+    "date": "2026-09-02",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b012f829d3afca60fb0b0f29d62f6383/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1059702922"
+  },
+  {
+    "id": "dz-995511471",
+    "title": "SOL & SAL",
+    "kind": "album",
+    "artist": "Aira",
+    "date": "2026-05-31",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/43a156b61daa7eaa3a17ba374fbd8421/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/995511471"
+  },
+  {
+    "id": "dz-974912031",
+    "title": "SIN PERMISO",
+    "kind": "album",
+    "artist": "Aira",
+    "date": "2026-05-03",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/880cd29a404015019d7ad068f7303081/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/974912031"
+  },
+  {
+    "id": "dz-978131511",
+    "title": "SECRETOS PARA BAILAR",
+    "kind": "album",
+    "artist": "Aira",
+    "date": "2026-04-02",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eba2dd86bf683ebacf7c1bf0e1587d81/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/978131511"
+  },
+  {
+    "id": "dz-943622961",
+    "title": "Crash Out",
+    "kind": "album",
+    "artist": "Aira",
+    "date": "2026-03-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aa606ea273dd977888150bf6c82310c7/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/943622961"
+  },
+  {
+    "id": "dz-900314212",
+    "title": "Bermain Di Alam",
+    "kind": "album",
+    "artist": "Aira",
+    "date": "2026-01-17",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e1fc184ffe533645e2cf7ef203855bb4/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/900314212"
+  },
+  {
+    "id": "dz-1046155852",
+    "title": "新的一年要更酷 (Live)",
+    "kind": "album",
+    "artist": "Aira",
+    "date": "2026-01-15",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/532f089d6383cd2ca948beb59f8cb86a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046155852"
+  },
+  {
+    "id": "dz-896119532",
+    "title": "GOLD DUST (Vol One)",
+    "kind": "album",
+    "artist": "Aira",
+    "date": "2026-01-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/33a298c499459d44f6256b552654dffb/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/896119532"
+  },
+  {
+    "id": "dz-896478732",
+    "title": "Dunia Ajaib",
+    "kind": "album",
+    "artist": "Aira",
+    "date": "2026-01-12",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2aabdb8a611df0378c4ac25e3a1abe76/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/896478732"
+  },
+  {
+    "id": "dz-893760482",
+    "title": "Luz Partida",
+    "kind": "album",
+    "artist": "Aira",
+    "date": "2026-01-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c4b92e3216557a0445003909bca98cdd/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/893760482"
+  },
+  {
+    "id": "dz-891780102",
+    "title": "Hari Ceria",
+    "kind": "album",
+    "artist": "Aira",
+    "date": "2026-01-07",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e1cb058788ad16bcef93384287bd4ec4/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/891780102"
+  },
+  {
+    "id": "dz-1045107792",
+    "title": "SOLEAO",
+    "kind": "ep",
+    "artist": "Aira",
+    "date": "2026-08-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/27c5ff7c9e1cb261dc7fda68c3cf0fe6/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1045107792"
+  },
+  {
+    "id": "dz-993435371",
+    "title": "Screaming Through The Fire",
+    "kind": "ep",
+    "artist": "Aira",
+    "date": "2026-06-09",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0ea9b4bb27158967edb33da658d0cd6b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/993435371"
+  },
+  {
+    "id": "dz-993452811",
+    "title": "Velvet Midnight",
+    "kind": "ep",
+    "artist": "Aira",
+    "date": "2026-06-10",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b899649ce970c59132f1c1e07e73b369/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/993452811"
+  },
+  {
+    "id": "dz-913621291",
+    "title": "MATTIA 7",
+    "kind": "album",
+    "artist": "Rondodasosa",
+    "date": "2026-02-07",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eeaebf532d60881d066655a9c07d7e3c/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/913621291"
+  },
+  {
+    "id": "dz-937888581",
+    "title": "Sora",
+    "kind": "album",
+    "artist": "Softy",
+    "date": "2026-05-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8bf89563c7707aea53306cc3467299dc/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/937888581"
+  },
+  {
+    "id": "dz-1119703212",
+    "title": "Skylight",
+    "kind": "ep",
+    "artist": "Softy",
+    "date": "2026-10-23",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/354c3a27f6ff2ac39110818ebb2fbbfc/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1119703212"
+  },
+  {
+    "id": "dz-961607671",
+    "title": "Blueprint",
+    "kind": "ep",
+    "artist": "Softy",
+    "date": "2026-09-17",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1d715144d89167d771ef5660d9934a01/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/961607671"
+  },
+  {
+    "id": "dz-1011784851",
+    "title": "Ornaments",
+    "kind": "ep",
+    "artist": "Softy",
+    "date": "2026-09-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ef191915ee29c433ca079e40b59a8509/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1011784851"
+  },
+  {
+    "id": "dz-972543031",
+    "title": "by the mountains",
+    "kind": "ep",
+    "artist": "Softy",
+    "date": "2026-06-17",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4aa30c4883bed560e63fc0f6f26ca5bc/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/972543031"
+  },
+  {
+    "id": "dz-938187931",
+    "title": "Fog Trails",
+    "kind": "ep",
+    "artist": "Softy",
+    "date": "2026-05-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/388ecc1d662c63928c79face39cb9993/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/938187931"
+  },
+  {
+    "id": "dz-951540361",
+    "title": "Quiescent",
+    "kind": "ep",
+    "artist": "Softy",
+    "date": "2026-04-14",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/efb4ee50c57277b38b4be248a9146640/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/951540361"
+  },
+  {
+    "id": "dz-874103912",
+    "title": "Nubes",
+    "kind": "ep",
+    "artist": "Softy",
+    "date": "2026-03-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/05b53fca8473c7b6d943f68b64ee05d1/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/874103912"
+  },
+  {
+    "id": "dz-854472152",
+    "title": "Seoulicious",
+    "kind": "ep",
+    "artist": "Softy",
+    "date": "2026-02-12",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8881a44f5ab2c952bf8538789cffd4c7/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/854472152"
+  },
+  {
+    "id": "dz-906478182",
+    "title": "Outlines",
+    "kind": "ep",
+    "artist": "Softy",
+    "date": "2026-02-10",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bf53bfeb40d94551dba38e2407724e89/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/906478182"
+  },
+  {
+    "id": "dz-1028110242",
+    "title": "Cats",
+    "kind": "album",
+    "artist": "Phlocalyst",
+    "date": "2026-08-21",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/820f01c108d3d9b8c40a6956ec0cc60d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1028110242"
+  },
+  {
+    "id": "dz-986646951",
+    "title": "Lakeside",
+    "kind": "album",
+    "artist": "Phlocalyst",
+    "date": "2026-07-24",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c6b570cbe296b559e8d0238807344365/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/986646951"
+  },
+  {
+    "id": "dz-976438241",
+    "title": "Mine",
+    "kind": "ep",
+    "artist": "Phlocalyst",
+    "date": "2026-09-30",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1aa34e86c46989fe17a5a85e6871a904/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/976438241"
+  },
+  {
+    "id": "dz-1079434582",
+    "title": "Big Loaf Instrumentals",
+    "kind": "ep",
+    "artist": "Phlocalyst",
+    "date": "2026-09-18",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ab7e9d8bc8119606810c2a744d6a2f5b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1079434582"
+  },
+  {
+    "id": "dz-1040435542",
+    "title": "Green Tea",
+    "kind": "ep",
+    "artist": "Phlocalyst",
+    "date": "2026-09-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0c395952892f50e6a91f3eea9be9a29c/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1040435542"
+  },
+  {
+    "id": "dz-986819951",
+    "title": "Big Loaf",
+    "kind": "ep",
+    "artist": "Phlocalyst",
+    "date": "2026-06-05",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73acadfcb9c33c61db237ee9cdff26ae/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/986819951"
+  },
+  {
+    "id": "dz-933487361",
+    "title": "Now And Then",
+    "kind": "ep",
+    "artist": "Phlocalyst",
+    "date": "2026-04-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/617dcfc4c10a80ee76415cbfc9f1967a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/933487361"
+  },
+  {
+    "id": "dz-833358461",
+    "title": "The Cool Hour",
+    "kind": "ep",
+    "artist": "Phlocalyst",
+    "date": "2026-02-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bd671be639012bc440e8788ace66752c/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/833358461"
+  },
+  {
+    "id": "dz-908023092",
+    "title": "Particles",
+    "kind": "ep",
+    "artist": "Phlocalyst",
+    "date": "2026-02-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8faa47a7ad56b47426c755845bb6306f/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/908023092"
+  },
+  {
+    "id": "dz-985720281",
+    "title": "Music For The Soul",
+    "kind": "album",
+    "artist": "Mondo Loops",
+    "date": "2026-02-16",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/2a3b1a0f7a999c50bbf9e1bca322b231/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/985720281"
+  },
+  {
+    "id": "dz-959095891",
+    "title": "Between Lands",
+    "kind": "ep",
+    "artist": "Mondo Loops",
+    "date": "2026-05-29",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/589b28c22cd70d5322619315993e5c00/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/959095891"
+  },
+  {
+    "id": "dz-871304802",
+    "title": "Daydream Radio",
+    "kind": "ep",
+    "artist": "Mondo Loops",
+    "date": "2026-04-09",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/71aa5049830169ce2ed054eb0add059b/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/871304802"
+  },
+  {
+    "id": "dz-992302391",
+    "title": "looking for warmth",
+    "kind": "album",
+    "artist": "Kainbeats",
+    "date": "2026-09-17",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8d808f28e9b2dd9e345f4f76cd64a091/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/992302391"
+  },
+  {
+    "id": "dz-933656431",
+    "title": "always drifting",
+    "kind": "album",
+    "artist": "Kainbeats",
+    "date": "2026-08-07",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/19f36fd7cb14db1d33d4c95d351fb672/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/933656431"
+  },
+  {
+    "id": "dz-1065326321",
+    "title": "dreamwalk",
+    "kind": "ep",
+    "artist": "Kainbeats",
+    "date": "2026-11-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5a8330316eedf12d86f927b1f2373c6a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1065326321"
+  },
+  {
+    "id": "dz-905487442",
+    "title": "Morning Wind",
+    "kind": "ep",
+    "artist": "Kainbeats",
+    "date": "2026-05-07",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b33075790bcbc4158b9ff62bf4b10a1a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/905487442"
+  },
+  {
+    "id": "dz-903357972",
+    "title": "cabin stories",
+    "kind": "ep",
+    "artist": "HM Surf",
+    "date": "2026-02-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f907298c7a1ad8becb1774eab70d2b69/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/903357972"
+  },
+  {
+    "id": "dz-1149510471",
+    "title": "See You On The Other Side",
+    "kind": "album",
+    "artist": "Real Talk",
+    "date": "2026-11-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/aea807db7e1c8052a55a7aa9caad96c2/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1149510471"
+  },
+  {
+    "id": "dz-1142584561",
+    "title": "8/06 EP (feat. Laïoung)",
+    "kind": "ep",
+    "artist": "Real Talk",
+    "date": "2026-11-09",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5467444a837fefc97257f1a5342baf84/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1142584561"
+  },
+  {
+    "id": "dz-1132701641",
+    "title": "8/05 EP (feat. Khodi)",
+    "kind": "ep",
+    "artist": "Real Talk",
+    "date": "2026-10-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f059591ca70b11dfefe6d8f0ca28f667/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1132701641"
+  },
+  {
+    "id": "dz-977953811",
+    "title": "8/01 EP (feat. 22simba)",
+    "kind": "ep",
+    "artist": "Real Talk",
+    "date": "2026-05-06",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0cf61fa4c656c5e75c71208e88ace86c/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/977953811"
+  },
+  {
+    "id": "dz-903061292",
+    "title": "7/8 EP (feat. 18K)",
+    "kind": "ep",
+    "artist": "Real Talk",
+    "date": "2026-01-23",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e480d40fa2bad6e5497504ea458fd837/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/903061292"
+  },
+  {
+    "id": "dz-923139181",
+    "title": "Best",
+    "kind": "album",
+    "artist": "Kuremino",
+    "date": "2026-02-19",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/fc0b25cf7efb13b3922e67759935e6b1/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/923139181"
+  },
+  {
+    "id": "dz-1117389872",
+    "title": "DEMONIO",
+    "kind": "album",
+    "artist": "Dagood yl",
+    "date": "2026-07-24",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7cb0409436d1921fdc71ea494951df1a/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1117389872"
+  },
+  {
+    "id": "dz-1134073651",
+    "title": "DEMONIO, IN ATTESA DELLA GRAZIA",
+    "kind": "album",
+    "artist": "Dagood yl",
+    "date": "2026-10-30",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8d1b036107455ee2290521638c645780/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1134073651"
+  },
+  {
+    "id": "dz-1121452472",
+    "title": "Rock 'N' Roll - CASSAFORTE EDITION",
+    "kind": "album",
+    "artist": "Cor Veleno",
+    "date": "2026-10-23",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9648f399b9d418a7abed0541a8cc4038/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1121452472"
+  },
+  {
+    "id": "dz-956521101",
+    "title": "Defunct Vol. 3",
+    "kind": "album",
+    "artist": "Dpsht",
+    "date": "2026-04-03",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e8dd0e63f54f10d3564e45313eb39bbb/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/956521101"
+  },
+  {
+    "id": "dz-962726621",
+    "title": "Equilibrium",
+    "kind": "ep",
+    "artist": "Dpsht",
+    "date": "2026-07-10",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/bff1903e4b01c5bcec41a446e3593f24/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/962726621"
+  },
+  {
+    "id": "dz-878592712",
+    "title": "Too Cozy",
+    "kind": "ep",
+    "artist": "Dpsht",
+    "date": "2026-01-16",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/28c00ee6a1d87ba4b3a26abae4f20317/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/878592712"
+  },
+  {
+    "id": "dz-952620021",
+    "title": "Ingressum",
+    "kind": "ep",
+    "artist": "Dpsht",
+    "date": "2026-08-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/99f8ed10fbc9e1981a132bea2e99963e/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/952620021"
+  },
+  {
+    "id": "dz-1134067341",
+    "title": "CASA NOSTRA",
+    "kind": "album",
+    "artist": "Skinny",
+    "date": "2026-04-17",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f4c78f978edee36a20d1b35818cc1d2e/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1134067341"
+  },
+  {
+    "id": "dz-1078186452",
+    "title": "SKN",
+    "kind": "ep",
+    "artist": "Skinny",
+    "date": "2026-09-18",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f0bb40645cf95e4374902ef212c02c72/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1078186452"
+  },
+  {
+    "id": "dz-1006162471",
+    "title": "MILLY",
+    "kind": "album",
+    "artist": "VMonster",
+    "date": "2026-06-22",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/8634c703b98257b4d0ae54ae469fe56c/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1006162471"
+  },
+  {
+    "id": "dz-902017362",
+    "title": "PACE E GUERRA",
+    "kind": "album",
+    "artist": "VMonster",
+    "date": "2026-01-30",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3ba9fe187a5271c3ce67e8b636f3a3ea/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/902017362"
+  },
+  {
+    "id": "dz-1141750991",
+    "title": "ぜんぶだれかの二番手だった",
+    "kind": "album",
+    "artist": "Ocha",
+    "date": "2026-11-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/a6e0d4de96083f5f56631dde23adb426/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1141750991"
+  },
+  {
+    "id": "dz-1111941222",
+    "title": "春待ち",
+    "kind": "album",
+    "artist": "Ocha",
+    "date": "2026-10-09",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ddf97ccd277c2bd6bd8fae561f2feb0e/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1111941222"
+  },
+  {
+    "id": "dz-1069114431",
+    "title": "Ocha 4th : Reboot",
+    "kind": "album",
+    "artist": "Ocha",
+    "date": "2026-09-09",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1f3f1d14e91be189e8da3fc3418cca75/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1069114431"
+  },
+  {
+    "id": "dz-1047720212",
+    "title": "El Destino Es Brevedad",
+    "kind": "album",
+    "artist": "Ocha",
+    "date": "2026-08-16",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/73cf593507bc6fa81cc886c394df58c8/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1047720212"
+  },
+  {
+    "id": "dz-1046967322",
+    "title": "I am INFJ",
+    "kind": "album",
+    "artist": "Ocha",
+    "date": "2026-08-08",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/e90b726b7dc23d85c61912655267239d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1046967322"
+  },
+  {
+    "id": "dz-1018962461",
+    "title": "귀환",
+    "kind": "album",
+    "artist": "Ocha",
+    "date": "2026-07-07",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/ab173f723419b11ef3aebf6df98e0650/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1018962461"
+  },
+  {
+    "id": "dz-968209751",
+    "title": "Journey : The 16 Black Boxes",
+    "kind": "album",
+    "artist": "Ocha",
+    "date": "2026-04-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/7492df8dd5664bc7b4200bfe5a6ca80c/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/968209751"
+  },
+  {
+    "id": "dz-1124412802",
+    "title": "봄을 기다리며",
+    "kind": "ep",
+    "artist": "Ocha",
+    "date": "2026-10-24",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/eb16b28373641968a38e6102121444ee/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1124412802"
+  },
+  {
+    "id": "dz-1079953042",
+    "title": "地球にいる宇宙人",
+    "kind": "ep",
+    "artist": "Ocha",
+    "date": "2026-10-01",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/5164375ef5673f84b1072f37f070532e/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1079953042"
+  },
+  {
+    "id": "dz-1020687551",
+    "title": "Cancale",
+    "kind": "album",
+    "artist": "DLJ",
+    "date": "2026-07-31",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/d127648677fa4fd598564407c1cc4fc2/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1020687551"
+  },
+  {
+    "id": "dz-977885121",
+    "title": "Ikebana",
+    "kind": "album",
+    "artist": "DLJ",
+    "date": "2026-05-15",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/03c506fc41704eda62a8f28fcca7daa5/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/977885121"
+  },
+  {
+    "id": "dz-1117253172",
+    "title": "Discovery",
+    "kind": "ep",
+    "artist": "DLJ",
+    "date": "2026-10-23",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/9bf8ee410c0fecd0fd2b95417c071ea5/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1117253172"
+  },
+  {
+    "id": "dz-902344702",
+    "title": "Too Clean (Deluxe)",
+    "kind": "album",
+    "artist": "Slings",
+    "date": "2026-01-22",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b42d95a5e211e010b127c30956ea82aa/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/902344702"
+  },
+  {
+    "id": "dz-878080662",
+    "title": "Musica",
+    "kind": "ep",
+    "artist": "Gemelli Diversi",
+    "date": "2026-01-28",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/af34f641f8425d001f229f20cad97933/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/878080662"
+  },
+  {
+    "id": "dz-1148554471",
+    "title": "Boyz N Blue: Hoggz 4 Life",
+    "kind": "album",
+    "artist": "Slim Thug",
+    "date": "2026-11-20",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/dde91c6570cf84771afec050555f3278/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1148554471"
+  },
+  {
+    "id": "dz-907442082",
+    "title": "secret garden",
+    "kind": "ep",
+    "artist": "Steezy Prime",
+    "date": "2026-02-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/c0ade0ec2fd648e2d3eae2a02ad95b17/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/907442082"
+  },
+  {
+    "id": "dz-932883261",
+    "title": "slow bloom",
+    "kind": "ep",
+    "artist": "Bcalm",
+    "date": "2026-03-05",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4957d4ac0824fd431e24253d89567ce8/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/932883261"
+  },
+  {
+    "id": "dz-997547401",
+    "title": "Beyond the Pale",
+    "kind": "album",
+    "artist": "Goson",
+    "date": "2026-07-10",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/09a2662d396592d284df0a01fcaf8b2d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/997547401"
+  },
+  {
+    "id": "dz-996110151",
+    "title": "Condensation",
+    "kind": "ep",
+    "artist": "Goson",
+    "date": "2026-11-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/767150d60aaaa0bb3f5c04392e57ee7e/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/996110151"
+  },
+  {
+    "id": "dz-968865181",
+    "title": "early flight",
+    "kind": "ep",
+    "artist": "Goson",
+    "date": "2026-06-19",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3a05547b7239ce55ab8d0913b3f31738/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/968865181"
+  },
+  {
+    "id": "dz-833337961",
+    "title": "Clouded",
+    "kind": "ep",
+    "artist": "Goson",
+    "date": "2026-02-13",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/efe24a591df7e80bbf85014ba76773c8/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/833337961"
+  },
+  {
+    "id": "dz-1025141682",
+    "title": "NEL BENE E NEL MALE",
+    "kind": "album",
+    "artist": "Il Ghost",
+    "date": "2026-07-10",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/3dc9e5836141887961c2e631525ead92/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1025141682"
+  },
+  {
+    "id": "dz-1016150011",
+    "title": "Windstaerke Null",
+    "kind": "album",
+    "artist": "Flitz&Suppe",
+    "date": "2026-08-14",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1c58acafd716899f60a87ed4fb2d86f8/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1016150011"
+  },
+  {
+    "id": "dz-941468501",
+    "title": "My Cup of Tea",
+    "kind": "ep",
+    "artist": "Flitz&Suppe",
+    "date": "2026-06-12",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/034d54fe5f8d61aa476112b5b760c000/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/941468501"
+  },
+  {
+    "id": "dz-897328932",
+    "title": "Supthrope",
+    "kind": "ep",
+    "artist": "Flitz&Suppe",
+    "date": "2026-02-11",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/67f1d166ef7554b7cd238a1723595c66/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/897328932"
+  }
+]

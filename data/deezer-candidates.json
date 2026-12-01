@@ -2,13 +2,13 @@
   {
     "name": "Night Skinny",
     "id": 4328078,
-    "links": 48,
+    "links": 51,
     "linkedFrom": [
       "Mace",
       "Vegas Jones",
-      "Kid Yugi",
       "Sa Razza",
-      "Geolier"
+      "Geolier",
+      "Guè"
     ],
     "albums2026": [],
     "accepted": false,
@@ -34,13 +34,13 @@
   {
     "name": "Artie 5ive",
     "id": 63923922,
-    "links": 22,
+    "links": 25,
     "linkedFrom": [
       "Joejoe",
       "Sfera Ebbasta",
-      "Kid Yugi",
       "22simba",
-      "Glocky"
+      "Glocky",
+      "Praci"
     ],
     "albums2026": [],
     "accepted": false,
@@ -52,10 +52,10 @@
     "links": 21,
     "linkedFrom": [
       "Vegas Jones",
-      "Kid Yugi",
       "Sa Razza",
       "Guè",
-      "DrefGold"
+      "DrefGold",
+      "MadMan"
     ],
     "albums2026": [],
     "accepted": false,
@@ -79,6 +79,21 @@
     "reason": "nessun album 2026 Rap/Hip Hop"
   },
   {
+    "name": "Vale pain",
+    "id": 57841142,
+    "links": 16,
+    "linkedFrom": [
+      "Joejoe",
+      "Sfera Ebbasta",
+      "Glocky",
+      "Praci",
+      "LILCR"
+    ],
+    "albums2026": [],
+    "accepted": false,
+    "reason": "nessun album 2026"
+  },
+  {
     "name": "Il Tre",
     "id": 9533636,
     "links": 16,
@@ -88,21 +103,6 @@
       "Tedua",
       "Leon Faun",
       "Jesto"
-    ],
-    "albums2026": [],
-    "accepted": false,
-    "reason": "nessun album 2026"
-  },
-  {
-    "name": "Vale pain",
-    "id": 57841142,
-    "links": 15,
-    "linkedFrom": [
-      "Joejoe",
-      "Sfera Ebbasta",
-      "Glocky",
-      "Praci",
-      "LILCR"
     ],
     "albums2026": [],
     "accepted": false,
@@ -124,30 +124,15 @@
     "reason": "nessun album 2026"
   },
   {
-    "name": "Ketama126",
-    "id": 8586004,
-    "links": 14,
+    "name": "Don Joe",
+    "id": 4419564,
+    "links": 15,
     "linkedFrom": [
-      "Vegas Jones",
       "Sa Razza",
-      "DrefGold",
-      "Ele A",
-      "MadMan"
-    ],
-    "albums2026": [],
-    "accepted": false,
-    "reason": "nessun album 2026"
-  },
-  {
-    "name": "Silent Bob",
-    "id": 864178,
-    "links": 14,
-    "linkedFrom": [
-      "Vegas Jones",
-      "Kid Yugi",
-      "Guè",
-      "22simba",
-      "Praci"
+      "YD Frost",
+      "LILCR",
+      "Over Lapa",
+      "Promessa"
     ],
     "albums2026": [],
     "accepted": false,
@@ -156,13 +141,43 @@
   {
     "name": "Mostro",
     "id": 331727,
-    "links": 14,
+    "links": 15,
     "linkedFrom": [
       "Rkomi",
       "Salmo",
       "MadMan",
       "Nayt",
-      "Ensi"
+      "Silent Bob"
+    ],
+    "albums2026": [],
+    "accepted": false,
+    "reason": "nessun album 2026"
+  },
+  {
+    "name": "Papa V",
+    "id": 85051272,
+    "links": 15,
+    "linkedFrom": [
+      "22simba",
+      "Glocky",
+      "Praci",
+      "YD Frost",
+      "Diss Gacha"
+    ],
+    "albums2026": [],
+    "accepted": false,
+    "reason": "nessun album 2026"
+  },
+  {
+    "name": "Ketama126",
+    "id": 8586004,
+    "links": 13,
+    "linkedFrom": [
+      "Vegas Jones",
+      "Sa Razza",
+      "DrefGold",
+      "Vacca",
+      "MadMan"
     ],
     "albums2026": [],
     "accepted": false,
@@ -184,36 +199,6 @@
     "reason": "nessun album 2026"
   },
   {
-    "name": "Papa V",
-    "id": 85051272,
-    "links": 13,
-    "linkedFrom": [
-      "Kid Yugi",
-      "22simba",
-      "Glocky",
-      "Praci",
-      "YD Frost"
-    ],
-    "albums2026": [],
-    "accepted": false,
-    "reason": "nessun album 2026"
-  },
-  {
-    "name": "Don Joe",
-    "id": 4419564,
-    "links": 13,
-    "linkedFrom": [
-      "Kid Yugi",
-      "Sa Razza",
-      "YD Frost",
-      "LILCR",
-      "Over Lapa"
-    ],
-    "albums2026": [],
-    "accepted": false,
-    "reason": "nessun album 2026"
-  },
-  {
     "name": "ELODIE",
     "id": 145693,
     "links": 12,
@@ -229,36 +214,55 @@
     "reason": "nessun album 2026"
   },
   {
-    "name": "Tredici Pietro",
-    "id": 15133391,
+    "name": "Niky Savage",
+    "id": 152910402,
     "links": 11,
     "linkedFrom": [
-      "Mace",
-      "Ele A",
-      "Leon Faun",
-      "Axos",
-      "chiello"
+      "Joejoe",
+      "22simba",
+      "Glocky",
+      "Praci",
+      "YD Frost"
     ],
     "albums2026": [
-      "NON GUARDARE + GIÙ"
+      "TRAPPER"
     ],
     "accepted": true,
     "reason": "album 2026 Rap/Hip Hop"
   },
   {
-    "name": "Rhove",
-    "id": 49796512,
+    "name": "Astro",
+    "id": 285742031,
     "links": 11,
     "linkedFrom": [
-      "Sfera Ebbasta",
-      "ANNA",
-      "Ele A",
-      "Shiva",
-      "Tony Effe"
+      "Joejoe",
+      "Glocky",
+      "YD Frost",
+      "LILCR",
+      "Over Lapa"
     ],
-    "albums2026": [],
-    "accepted": false,
-    "reason": "nessun album 2026"
+    "albums2026": [
+      "WAR"
+    ],
+    "accepted": true,
+    "reason": "album 2026 Rap/Hip Hop"
+  },
+  {
+    "name": "Mondo Marcio",
+    "id": 186235,
+    "links": 11,
+    "linkedFrom": [
+      "Fabri Fibra",
+      "Vacca",
+      "Bassi Maestro",
+      "Jesto",
+      "Rancore"
+    ],
+    "albums2026": [
+      "Solo Un Uomo - XX Anniversary"
+    ],
+    "accepted": true,
+    "reason": "album 2026 Rap/Hip Hop"
   },
   {
     "name": "Neffa",
@@ -308,73 +312,9 @@
     "reason": "nessun album 2026"
   },
   {
-    "name": "Neima Ezza",
-    "id": 62881702,
-    "links": 10,
-    "linkedFrom": [
-      "Sfera Ebbasta",
-      "LILCR",
-      "Shiva",
-      "Tony Effe",
-      "Capo Plaza"
-    ],
-    "albums2026": [],
-    "accepted": false,
-    "reason": "nessun album 2026"
-  },
-  {
-    "name": "Noyz Narcos",
-    "id": 69820,
-    "links": 10,
-    "linkedFrom": [
-      "Vegas Jones",
-      "Kid Yugi",
-      "Sa Razza",
-      "Guè",
-      "Salmo"
-    ],
-    "albums2026": [],
-    "accepted": false,
-    "reason": "nessun album 2026"
-  },
-  {
-    "name": "Mondo Marcio",
-    "id": 186235,
-    "links": 10,
-    "linkedFrom": [
-      "Fabri Fibra",
-      "Bassi Maestro",
-      "Jesto",
-      "Rancore",
-      "Axos"
-    ],
-    "albums2026": [
-      "Solo Un Uomo - XX Anniversary"
-    ],
-    "accepted": true,
-    "reason": "album 2026 Rap/Hip Hop"
-  },
-  {
-    "name": "Niky Savage",
-    "id": 152910402,
-    "links": 9,
-    "linkedFrom": [
-      "Joejoe",
-      "22simba",
-      "Glocky",
-      "Praci",
-      "YD Frost"
-    ],
-    "albums2026": [
-      "TRAPPER"
-    ],
-    "accepted": true,
-    "reason": "album 2026 Rap/Hip Hop"
-  },
-  {
     "name": "MamboLosco",
     "id": 12222088,
-    "links": 9,
+    "links": 10,
     "linkedFrom": [
       "Joejoe",
       "Sfera Ebbasta",
@@ -391,34 +331,113 @@
   {
     "name": "RRARI DAL TACCO",
     "id": 166265917,
-    "links": 9,
+    "links": 10,
     "linkedFrom": [
       "Joejoe",
-      "Kid Yugi",
       "22simba",
       "Praci",
-      "Diss Gacha"
+      "Diss Gacha",
+      "Low-Red"
     ],
     "albums2026": [],
     "accepted": false,
     "reason": "nessun album 2026"
   },
   {
-    "name": "Astro",
-    "id": 285742031,
+    "name": "Tredici Pietro",
+    "id": 15133391,
+    "links": 10,
+    "linkedFrom": [
+      "Mace",
+      "Leon Faun",
+      "Axos",
+      "chiello",
+      "Claver Gold"
+    ],
+    "albums2026": [
+      "NON GUARDARE + GIÙ"
+    ],
+    "accepted": true,
+    "reason": "album 2026 Rap/Hip Hop"
+  },
+  {
+    "name": "Noyz Narcos",
+    "id": 69820,
+    "links": 10,
+    "linkedFrom": [
+      "Vegas Jones",
+      "Sa Razza",
+      "Guè",
+      "Salmo",
+      "MadMan"
+    ],
+    "albums2026": [],
+    "accepted": false,
+    "reason": "nessun album 2026"
+  },
+  {
+    "name": "Rondodasosa",
+    "id": 82531122,
+    "links": 10,
+    "linkedFrom": [
+      "Glocky",
+      "YD Frost",
+      "LILCR",
+      "Promessa",
+      "Capo Plaza"
+    ],
+    "albums2026": [
+      "MATTIA 7"
+    ],
+    "accepted": true,
+    "reason": "album 2026 Rap/Hip Hop"
+  },
+  {
+    "name": "Melons",
+    "id": 93366202,
     "links": 9,
     "linkedFrom": [
       "Joejoe",
       "Glocky",
+      "Praci",
       "YD Frost",
-      "LILCR",
-      "Over Lapa"
+      "LILCR"
     ],
     "albums2026": [
-      "WAR"
+      "SHAYTAN"
     ],
     "accepted": true,
     "reason": "album 2026 Rap/Hip Hop"
+  },
+  {
+    "name": "Rhove",
+    "id": 49796512,
+    "links": 9,
+    "linkedFrom": [
+      "Sfera Ebbasta",
+      "ANNA",
+      "Shiva",
+      "Tony Effe",
+      "Capo Plaza"
+    ],
+    "albums2026": [],
+    "accepted": false,
+    "reason": "nessun album 2026"
+  },
+  {
+    "name": "Neima Ezza",
+    "id": 62881702,
+    "links": 9,
+    "linkedFrom": [
+      "Sfera Ebbasta",
+      "LILCR",
+      "Shiva",
+      "Tony Effe",
+      "Capo Plaza"
+    ],
+    "albums2026": [],
+    "accepted": false,
+    "reason": "nessun album 2026"
   },
   {
     "name": "Machete",
@@ -446,7 +465,7 @@
       "Achille Lauro",
       "J-AX",
       "Jesto",
-      "Dargen D'Amico"
+      "Clementino"
     ],
     "albums2026": [],
     "accepted": false,
@@ -483,69 +502,18 @@
     "reason": "nessun album 2026"
   },
   {
-    "name": "SadTurs",
-    "id": 51599002,
-    "links": 9,
-    "linkedFrom": [
-      "Glocky",
-      "YD Frost",
-      "LILCR",
-      "Diss Gacha",
-      "Over Lapa"
-    ],
-    "albums2026": [
-      "NO REGULAR MUSIC 2.5"
-    ],
-    "accepted": true,
-    "reason": "album 2026 Rap/Hip Hop"
-  },
-  {
-    "name": "Rondodasosa",
-    "id": 82531122,
-    "links": 9,
-    "linkedFrom": [
-      "Glocky",
-      "YD Frost",
-      "LILCR",
-      "Promessa",
-      "Capo Plaza"
-    ],
-    "albums2026": [
-      "MATTIA 7"
-    ],
-    "accepted": true,
-    "reason": "album 2026 Rap/Hip Hop"
-  },
-  {
-    "name": "Melons",
-    "id": 93366202,
+    "name": "Young Hash",
+    "id": 4888067,
     "links": 8,
     "linkedFrom": [
       "Joejoe",
-      "Glocky",
-      "Praci",
       "YD Frost",
-      "LILCR"
+      "Over Lapa",
+      "Macello",
+      "Low-Red"
     ],
     "albums2026": [
-      "SHAYTAN"
-    ],
-    "accepted": true,
-    "reason": "album 2026 Rap/Hip Hop"
-  },
-  {
-    "name": "Medy",
-    "id": 1514711,
-    "links": 8,
-    "linkedFrom": [
-      "Sfera Ebbasta",
-      "Tony Effe",
-      "Capo Plaza",
-      "Neza",
-      "SIMBA LA RUE"
-    ],
-    "albums2026": [
-      "PICTURES"
+      "Adaver"
     ],
     "accepted": true,
     "reason": "album 2026 Rap/Hip Hop"
@@ -628,23 +596,6 @@
     "reason": "nessun album 2026"
   },
   {
-    "name": "Young Hash",
-    "id": 4888067,
-    "links": 7,
-    "linkedFrom": [
-      "Joejoe",
-      "YD Frost",
-      "Over Lapa",
-      "Macello",
-      "Low-Red"
-    ],
-    "albums2026": [
-      "Adaver"
-    ],
-    "accepted": true,
-    "reason": "album 2026 Rap/Hip Hop"
-  },
-  {
     "name": "Gianni Bismark",
     "id": 12612319,
     "links": 7,
@@ -658,6 +609,23 @@
     "albums2026": [],
     "accepted": false,
     "reason": "nessun album 2026"
+  },
+  {
+    "name": "Medy",
+    "id": 1514711,
+    "links": 7,
+    "linkedFrom": [
+      "Sfera Ebbasta",
+      "Tony Effe",
+      "Capo Plaza",
+      "Neza",
+      "Baby Gang"
+    ],
+    "albums2026": [
+      "PICTURES"
+    ],
+    "accepted": true,
+    "reason": "album 2026 Rap/Hip Hop"
   },
   {
     "name": "Lo Stato Sociale",
@@ -710,19 +678,19 @@
     "reason": "nessun album 2026 Rap/Hip Hop"
   },
   {
-    "name": "Flaco G",
-    "id": 13478397,
+    "name": "Dagood yl",
+    "id": 239073001,
     "links": 7,
     "linkedFrom": [
-      "Glocky",
       "YD Frost",
+      "LILCR",
       "Over Lapa",
-      "Promessa",
-      "Macello"
+      "Macello",
+      "Fashion Forty"
     ],
     "albums2026": [
-      "THE GOLDFATHER",
-      "THE GOLDFATHER GDELUXE"
+      "DEMONIO",
+      "DEMONIO, IN ATTESA DELLA GRAZIA"
     ],
     "accepted": true,
     "reason": "album 2026 Rap/Hip Hop"
@@ -825,6 +793,23 @@
     "reason": "nessun album 2026"
   },
   {
+    "name": "LIBERATO",
+    "id": 4830457,
+    "links": 6,
+    "linkedFrom": [
+      "Fabri Fibra",
+      "Dj Gruff",
+      "Madame",
+      "Piotta",
+      "Clementino"
+    ],
+    "albums2026": [
+      "RADIO LIBERATO"
+    ],
+    "accepted": false,
+    "reason": "nessun album 2026 Rap/Hip Hop"
+  },
+  {
     "name": "Ultimo",
     "id": 1319138,
     "links": 6,
@@ -898,7 +883,7 @@
       "LILCR",
       "Promessa",
       "Neza",
-      "SIMBA LA RUE"
+      "SadTurs"
     ],
     "albums2026": [
       "Fool Love",
@@ -966,9 +951,9 @@
     "links": 5,
     "linkedFrom": [
       "Mace",
-      "Ele A",
       "Leon Faun",
       "Inoki",
+      "Nex Cassel",
       "Luche"
     ],
     "albums2026": [
@@ -1042,6 +1027,23 @@
     "reason": "nessun album 2026 Rap/Hip Hop"
   },
   {
+    "name": "Disme",
+    "id": 14756291,
+    "links": 5,
+    "linkedFrom": [
+      "Sa Razza",
+      "Tedua",
+      "Vaz Tè",
+      "Silent Bob",
+      "Lazza"
+    ],
+    "albums2026": [
+      "Minacce"
+    ],
+    "accepted": true,
+    "reason": "album 2026 Rap/Hip Hop"
+  },
+  {
     "name": "Lele Blade",
     "id": 10721439,
     "links": 5,
@@ -1055,23 +1057,6 @@
     "albums2026": [],
     "accepted": false,
     "reason": "nessun album 2026"
-  },
-  {
-    "name": "LIBERATO",
-    "id": 4830457,
-    "links": 5,
-    "linkedFrom": [
-      "Fabri Fibra",
-      "Dj Gruff",
-      "Madame",
-      "Piotta",
-      "Clementino"
-    ],
-    "albums2026": [
-      "RADIO LIBERATO"
-    ],
-    "accepted": false,
-    "reason": "nessun album 2026 Rap/Hip Hop"
   },
   {
     "name": "Elisa",
@@ -1145,24 +1130,6 @@
     "reason": "album 2026 Rap/Hip Hop"
   },
   {
-    "name": "Dagood yl",
-    "id": 239073001,
-    "links": 5,
-    "linkedFrom": [
-      "YD Frost",
-      "LILCR",
-      "Over Lapa",
-      "Macello",
-      "Fashion Forty"
-    ],
-    "albums2026": [
-      "DEMONIO",
-      "DEMONIO, IN ATTESA DELLA GRAZIA"
-    ],
-    "accepted": true,
-    "reason": "album 2026 Rap/Hip Hop"
-  },
-  {
     "name": "Mannarino",
     "id": 183722,
     "links": 5,
@@ -1178,6 +1145,21 @@
     ],
     "accepted": false,
     "reason": "nessun album 2026 Rap/Hip Hop"
+  },
+  {
+    "name": "LowLow",
+    "id": 5437988,
+    "links": 5,
+    "linkedFrom": [
+      "Leon Faun",
+      "Jesto",
+      "Claver Gold",
+      "Nex Cassel",
+      "En?gma"
+    ],
+    "albums2026": [],
+    "accepted": false,
+    "reason": "nessun album 2026"
   },
   {
     "name": "Calcutta",
@@ -1307,22 +1289,6 @@
     "reason": "album 2026 Rap/Hip Hop"
   },
   {
-    "name": "Disme",
-    "id": 14756291,
-    "links": 4,
-    "linkedFrom": [
-      "Sa Razza",
-      "Tedua",
-      "Vaz Tè",
-      "Lazza"
-    ],
-    "albums2026": [
-      "Minacce"
-    ],
-    "accepted": true,
-    "reason": "album 2026 Rap/Hip Hop"
-  },
-  {
     "name": "Cosang",
     "id": 175871,
     "links": 4,
@@ -1397,6 +1363,22 @@
     "reason": "nessun album 2026"
   },
   {
+    "name": "Faneto",
+    "id": 13054213,
+    "links": 4,
+    "linkedFrom": [
+      "Glocky",
+      "Over Lapa",
+      "Fashion Forty",
+      "SadTurs"
+    ],
+    "albums2026": [
+      "Forgiato"
+    ],
+    "accepted": true,
+    "reason": "album 2026 Rap/Hip Hop"
+  },
+  {
     "name": "Softy",
     "id": 8699322,
     "links": 4,
@@ -1417,6 +1399,22 @@
       "Nubes",
       "Seoulicious",
       "Outlines"
+    ],
+    "accepted": true,
+    "reason": "album 2026 Rap/Hip Hop"
+  },
+  {
+    "name": "Kuremino",
+    "id": 165008907,
+    "links": 4,
+    "linkedFrom": [
+      "YD Frost",
+      "Over Lapa",
+      "Promessa",
+      "Flaco G"
+    ],
+    "albums2026": [
+      "Best"
     ],
     "accepted": true,
     "reason": "album 2026 Rap/Hip Hop"
@@ -1444,20 +1442,6 @@
       "Peppe Soks",
       "Niko Pandetta",
       "Clementino"
-    ],
-    "albums2026": [],
-    "accepted": false,
-    "reason": "nessun album 2026"
-  },
-  {
-    "name": "LowLow",
-    "id": 5437988,
-    "links": 4,
-    "linkedFrom": [
-      "Leon Faun",
-      "Jesto",
-      "Claver Gold",
-      "En?gma"
     ],
     "albums2026": [],
     "accepted": false,
@@ -1492,34 +1476,6 @@
     ],
     "accepted": false,
     "reason": "nessun album 2026 Rap/Hip Hop"
-  },
-  {
-    "name": "Sacky",
-    "id": 68788462,
-    "links": 4,
-    "linkedFrom": [
-      "Neza",
-      "SIMBA LA RUE",
-      "Baby Gang",
-      "Paky"
-    ],
-    "albums2026": [],
-    "accepted": false,
-    "reason": "nessun album 2026"
-  },
-  {
-    "name": "167 Gang",
-    "id": 54210932,
-    "links": 4,
-    "linkedFrom": [
-      "Neza",
-      "SIMBA LA RUE",
-      "Baby Gang",
-      "Paky"
-    ],
-    "albums2026": [],
-    "accepted": false,
-    "reason": "nessun album 2026"
   },
   {
     "name": "Wun two",
@@ -1912,21 +1868,6 @@
     "reason": "nessun album 2026"
   },
   {
-    "name": "Faneto",
-    "id": 13054213,
-    "links": 3,
-    "linkedFrom": [
-      "Glocky",
-      "Over Lapa",
-      "Fashion Forty"
-    ],
-    "albums2026": [
-      "Forgiato"
-    ],
-    "accepted": true,
-    "reason": "album 2026 Rap/Hip Hop"
-  },
-  {
     "name": "Phlocalyst",
     "id": 14106225,
     "links": 3,
@@ -2024,34 +1965,6 @@
     "albums2026": [],
     "accepted": false,
     "reason": "nessun album 2026"
-  },
-  {
-    "name": "Lovegang126",
-    "id": 167247067,
-    "links": 3,
-    "linkedFrom": [
-      "Ele A",
-      "Inoki",
-      "Ensi"
-    ],
-    "albums2026": [],
-    "accepted": false,
-    "reason": "nessun album 2026"
-  },
-  {
-    "name": "Kuremino",
-    "id": 165008907,
-    "links": 3,
-    "linkedFrom": [
-      "YD Frost",
-      "Over Lapa",
-      "Promessa"
-    ],
-    "albums2026": [
-      "Best"
-    ],
-    "accepted": true,
-    "reason": "album 2026 Rap/Hip Hop"
   },
   {
     "name": "Duo bucolico",
@@ -2316,45 +2229,30 @@
     "reason": "nessun album 2026 Rap/Hip Hop"
   },
   {
-    "name": "Zefe",
-    "id": 6001696,
+    "name": "Sacky",
+    "id": 68788462,
     "links": 3,
     "linkedFrom": [
       "Neza",
-      "SIMBA LA RUE",
-      "Baby Gang"
+      "Baby Gang",
+      "Paky"
     ],
     "albums2026": [],
     "accepted": false,
     "reason": "nessun album 2026"
   },
   {
-    "name": "Escomar",
-    "id": 128072682,
+    "name": "167 Gang",
+    "id": 54210932,
     "links": 3,
     "linkedFrom": [
       "Neza",
-      "SIMBA LA RUE",
-      "Baby Gang"
+      "Baby Gang",
+      "Paky"
     ],
     "albums2026": [],
     "accepted": false,
     "reason": "nessun album 2026"
-  },
-  {
-    "name": "Il Ghost",
-    "id": 59477292,
-    "links": 3,
-    "linkedFrom": [
-      "Neza",
-      "SIMBA LA RUE",
-      "Baby Gang"
-    ],
-    "albums2026": [
-      "NEL BENE E NEL MALE"
-    ],
-    "accepted": true,
-    "reason": "album 2026 Rap/Hip Hop"
   },
   {
     "name": "SEVEN 7oo",
@@ -3595,6 +3493,18 @@
     "reason": "nessun album 2026"
   },
   {
+    "name": "CamilWay",
+    "id": 79001792,
+    "links": 2,
+    "linkedFrom": [
+      "Niko Pandetta",
+      "Nex Cassel"
+    ],
+    "albums2026": [],
+    "accepted": false,
+    "reason": "nessun album 2026"
+  },
+  {
     "name": "H.1",
     "id": 14146515,
     "links": 2,
@@ -3706,24 +3616,12 @@
     "reason": "nessun album 2026"
   },
   {
-    "name": "NAV",
-    "id": 1180218,
+    "name": "Lovegang126",
+    "id": 167247067,
     "links": 2,
     "linkedFrom": [
-      "Pyrex",
-      "Travis Scott"
-    ],
-    "albums2026": [],
-    "accepted": false,
-    "reason": "nessun album 2026"
-  },
-  {
-    "name": "¥$",
-    "id": 14756433,
-    "links": 2,
-    "linkedFrom": [
-      "Pyrex",
-      "Travis Scott"
+      "Inoki",
+      "Ensi"
     ],
     "albums2026": [],
     "accepted": false,
@@ -3854,46 +3752,6 @@
     "reason": "album 2026 Rap/Hip Hop"
   },
   {
-    "name": "Kassimi",
-    "id": 143927922,
-    "links": 2,
-    "linkedFrom": [
-      "Neza",
-      "SIMBA LA RUE"
-    ],
-    "albums2026": [
-      "EL FUERTE"
-    ],
-    "accepted": true,
-    "reason": "album 2026 Rap/Hip Hop"
-  },
-  {
-    "name": "Yunes LaGrintaa",
-    "id": 107522702,
-    "links": 2,
-    "linkedFrom": [
-      "Neza",
-      "SIMBA LA RUE"
-    ],
-    "albums2026": [
-      "YLG7"
-    ],
-    "accepted": true,
-    "reason": "album 2026 Rap/Hip Hop"
-  },
-  {
-    "name": "Fre_nky",
-    "id": 141022042,
-    "links": 2,
-    "linkedFrom": [
-      "Neza",
-      "SIMBA LA RUE"
-    ],
-    "albums2026": [],
-    "accepted": false,
-    "reason": "nessun album 2026"
-  },
-  {
     "name": "8blevrai",
     "id": 80414832,
     "links": 2,
@@ -3906,41 +3764,74 @@
     "reason": "nessun album 2026"
   },
   {
-    "name": "Nerone",
-    "id": 363404,
+    "name": "Zefe",
+    "id": 6001696,
     "links": 2,
     "linkedFrom": [
-      "Ensi",
-      "Nitro"
+      "Neza",
+      "Baby Gang"
     ],
     "albums2026": [],
     "accepted": false,
     "reason": "nessun album 2026"
   },
   {
-    "name": "Philip",
-    "id": 96659,
+    "name": "SIMBA LA RUE",
+    "id": 90044592,
     "links": 2,
     "linkedFrom": [
-      "SIMBA LA RUE",
+      "Neza",
+      "Baby Gang"
+    ],
+    "albums2026": [],
+    "accepted": false,
+    "reason": "nessun album 2026"
+  },
+  {
+    "name": "Escomar",
+    "id": 128072682,
+    "links": 2,
+    "linkedFrom": [
+      "Neza",
+      "Baby Gang"
+    ],
+    "albums2026": [],
+    "accepted": false,
+    "reason": "nessun album 2026"
+  },
+  {
+    "name": "Il Ghost",
+    "id": 59477292,
+    "links": 2,
+    "linkedFrom": [
+      "Neza",
       "Baby Gang"
     ],
     "albums2026": [
-      "Under Månen",
-      "Damu Ya Yesu",
-      "Njooni Kwa Yesu",
-      "KOLD TAPE"
+      "NEL BENE E NEL MALE"
     ],
     "accepted": true,
     "reason": "album 2026 Rap/Hip Hop"
   },
   {
-    "name": "El Chapo Junior",
-    "id": 68406402,
+    "name": "Rasty Kilo",
+    "id": 5482071,
     "links": 2,
     "linkedFrom": [
-      "SIMBA LA RUE",
-      "Baby Gang"
+      "Flaco G",
+      "Johnny Marsiglia"
+    ],
+    "albums2026": [],
+    "accepted": false,
+    "reason": "nessun album 2026"
+  },
+  {
+    "name": "Nerone",
+    "id": 363404,
+    "links": 2,
+    "linkedFrom": [
+      "Ensi",
+      "Nitro"
     ],
     "albums2026": [],
     "accepted": false,
