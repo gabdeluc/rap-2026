@@ -130,8 +130,8 @@
     "title": "Comuni Immortali",
     "date": "2026-04-17",
     "sources": [
-      "deezer",
-      "spotify"
+      "spotify",
+      "deezer"
     ],
     "olderSeenOn": [
       "Deezer",
@@ -151,6 +151,20 @@
     ]
   },
   {
+    "key": "rocco hunt|ragazzo di giu",
+    "artist": "Rocco Hunt",
+    "title": "RAGAZZO DI GIÙ DELUXE",
+    "date": "2026-04-17",
+    "sources": [
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "MusicBrainz",
+      "Deezer",
+      "Deezer discovery"
+    ]
+  },
+  {
     "key": "emis killa|terza stagione",
     "artist": "Emis Killa",
     "title": "Terza Stagione",
@@ -165,7 +179,7 @@
   {
     "key": "game|gotta take your love",
     "artist": "Game",
-    "title": "Gotta take your Love",
+    "title": "Gotta take your Love (Remastered 2019)",
     "date": "2026-03-06",
     "sources": [
       "deezer",
@@ -173,6 +187,22 @@
     ],
     "olderSeenOn": [
       "MusicBrainz"
+    ]
+  },
+  {
+    "key": "ocha|",
+    "artist": "Ocha",
+    "title": "귀환",
+    "date": "2026-07-07",
+    "sources": [
+      "deezer",
+      "deezer",
+      "deezer",
+      "deezer",
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "Deezer discovery"
     ]
   },
   {
@@ -217,22 +247,6 @@
     "title": "Best",
     "date": "2026-02-19",
     "sources": [
-      "deezer"
-    ],
-    "olderSeenOn": [
-      "Deezer discovery"
-    ]
-  },
-  {
-    "key": "ocha|",
-    "artist": "Ocha",
-    "title": "ぜんぶだれかの二番手だった",
-    "date": "2026-07-07",
-    "sources": [
-      "deezer",
-      "deezer",
-      "deezer",
-      "deezer",
       "deezer"
     ],
     "olderSeenOn": [
@@ -350,7 +364,7 @@
   {
     "key": "peter wit|giovani d oggi",
     "artist": "Peter Wit",
-    "title": "Giovani D'oggi (54 Edition)",
+    "title": "Giovani D'oggi",
     "date": "2026",
     "sources": [
       "discogs",
