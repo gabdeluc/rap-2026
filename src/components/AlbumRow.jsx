@@ -26,9 +26,16 @@ export default function AlbumRow({ album, onOpen }) {
           </div>
         </div>
         <div className="flex items-center gap-gutter-md shrink-0">
-          <span className="inline-flex px-2 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface font-mono text-mono-sm uppercase">
-            {album.editionLabel ?? album.kind}
-          </span>
+          {album.editionLabel ? (
+            <span className="inline-flex items-center gap-1 px-2 py-1 rounded-sm bg-amber-300 text-amber-950 border border-amber-950 font-mono text-mono-sm font-bold uppercase">
+              <span className="material-symbols-outlined text-sm" aria-hidden="true">auto_awesome</span>
+              DELUXE
+            </span>
+          ) : (
+            <span className="inline-flex px-2 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface font-mono text-mono-sm uppercase">
+              {album.kind}
+            </span>
+          )}
         </div>
       </button>
     </li>

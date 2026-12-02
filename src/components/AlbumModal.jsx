@@ -6,6 +6,7 @@ const SOURCE_LABELS = {
   musicbrainz: "MusicBrainz",
   deezer: "Deezer",
   discogs: "Discogs",
+  manual: "Inserito manualmente",
 };
 
 export default function AlbumModal({ album, hidden, onToggleHidden, onClose }) {
@@ -57,9 +58,17 @@ export default function AlbumModal({ album, hidden, onToggleHidden, onClose }) {
               iconClassName="text-3xl"
             />
             <div className="flex flex-col gap-1 min-w-0">
-              <span className="font-mono text-mono-sm text-light-primary uppercase">
-                {album.editionLabel ?? album.kind} · {album.fullDate}
-              </span>
+              <div className="flex flex-wrap items-center gap-2">
+                {album.editionLabel && (
+                  <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-sm bg-amber-300 text-amber-950 border-2 border-amber-950 font-mono text-mono-sm font-extrabold uppercase">
+                    <span className="material-symbols-outlined text-sm" aria-hidden="true">auto_awesome</span>
+                    EDIZIONE DELUXE
+                  </span>
+                )}
+                <span className="font-mono text-mono-sm text-light-primary uppercase">
+                  {album.kind} · {album.fullDate}
+                </span>
+              </div>
               <h2 id="modal-title" className="font-headline text-headline-md text-light-on-surface">
                 {album.title}
               </h2>

@@ -29,10 +29,10 @@ const fold = (s) =>
     .trim();
 
 function getEditionLabel(title) {
-  return /\bdeluxe\b/i.test(String(title ?? "")) ? "Deluxe" : null;
+  return /deluxe/i.test(String(title ?? "")) ? "Deluxe" : null;
 }
 
-function enrich(album) {
+export function enrichAlbum(album) {
   const [year, mm, dd] = (album.date ?? "").split("-");
   const monthIndex = mm ? Number(mm) - 1 : null;
   const hasMonth = monthIndex !== null && monthIndex >= 0 && monthIndex < 12;
@@ -67,15 +67,15 @@ function enrich(album) {
     dateIsPartial: !hasDay,
     isNew: age !== null && age >= 0 && age <= NEW_WINDOW_DAYS * DAY,
     editionLabel,
-    searchText: fold([album.title, album.artist, ...creditedArtists, editionLabel].filter(Boolean).join(" ")),
+    searchText: fold([album.title, album.artist, album.genre, ...creditedArtists, editionLabel].filter(Boolean).join(" ")),
   };
 }
 
-export const ALBUMS = raw.map(enrich);
+export const ALBUMS = raw.map(enrichAlbum);
 
-// Menu dei mesi: generato dai dati, dal piu' recente
-export const MONTH_OPTIONS = (() => {
-  const keys = [...new Set(ALBUMS.map((a) => a.monthKey))]
+// Menu dei mesi: generato dal catalogo visibile, dal piu' recente.
+export function getMonthOptions(albums = ALBUMS) {
+  const keys = [...new Set(albums.map((a) => a.monthKey))]
     .filter((k) => k !== "none")
     .sort()
     .reverse();
@@ -83,11 +83,13 @@ export const MONTH_OPTIONS = (() => {
     const [year, mm] = key.split("-");
     return { value: key, label: `${MONTHS[Number(mm) - 1]} ${year}` };
   });
-  if (ALBUMS.some((a) => a.monthKey === "none")) {
+  if (albums.some((a) => a.monthKey === "none")) {
     options.push({ value: "none", label: "Data incompleta" });
   }
   return options;
-})();
+}
+
+export const MONTH_OPTIONS = getMonthOptions(ALBUMS);
 
 export function matchesQuery(album, query) {
   const terms = fold(query).split(" ").filter(Boolean);

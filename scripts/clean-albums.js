@@ -7,6 +7,7 @@
 
 import { readFile, writeFile } from "node:fs/promises";
 import {
+  artistCreditNames,
   baseTitle,
   groupKey,
   isEditionTitle,
@@ -75,18 +76,66 @@ const excludedAsReissue = [];
 const byId = new Map();
 for (const a of raw) byId.set(a.id, a);
 
-// 2) raggruppo per artista principale + titolo base
-const groups = new Map();
+// 2) Raggruppo prima per titolo base, poi unisco solo candidati compatibili.
+// Il credito, la data precisa e il formato possono variare tra le fonti. Richiedo
+// comunque titolo base identico, stesso anno e credito artista contenuto nell'altro.
+// Un suffisso significativo come "VISION+" resta distinto da "VISION".
+function datesCompatible(a, b) {
+  const left = String(a.date ?? "");
+  const right = String(b.date ?? "");
+  if (!/^\d{4}(?:-\d{2})?(?:-\d{2})?$/.test(left)) return false;
+  if (!/^\d{4}(?:-\d{2})?(?:-\d{2})?$/.test(right)) return false;
+  return left.slice(0, 4) === right.slice(0, 4);
+}
+
+function creditIsSubset(left, right) {
+  const a = artistCreditNames(left.artist);
+  const b = artistCreditNames(right.artist);
+  if (!a.length || !b.length) return false;
+  const smaller = a.length <= b.length ? a : b;
+  const larger = a.length <= b.length ? b : a;
+  return smaller.every((artist) => larger.includes(artist));
+}
+
+function canMergeCredits(a, b) {
+  if (baseTitle(a.title) !== baseTitle(b.title)) return false;
+  if (/\+\s*$/.test(a.title) !== /\+\s*$/.test(b.title)) return false;
+  return datesCompatible(a, b) && creditIsSubset(a, b);
+}
+
+const sourceRank = { spotify: 0, deezer: 1, musicbrainz: 2, discogs: 3 };
+function compareAlbumEvidence(a, b) {
+  const creditCount = artistCreditNames(b.artist).length - artistCreditNames(a.artist).length;
+  if (creditCount) return creditCount;
+  const sourceOrder = (sourceRank[a.source] ?? 9) - (sourceRank[b.source] ?? 9);
+  if (sourceOrder) return sourceOrder;
+  return String(a.artist).localeCompare(String(b.artist)) || String(a.id).localeCompare(String(b.id));
+}
+
+const titleBuckets = new Map();
 for (const a of byId.values()) {
-  const key = groupKey(a);
-  if (!groups.has(key)) groups.set(key, []);
-  groups.get(key).push(a);
+  const title = baseTitle(a.title);
+  if (!titleBuckets.has(title)) titleBuckets.set(title, []);
+  titleBuckets.get(title).push(a);
+}
+
+const groups = [];
+for (const candidates of titleBuckets.values()) {
+  const clusters = [];
+  for (const album of [...candidates].sort(compareAlbumEvidence)) {
+    // Confronto sempre con il record-ancora più ricco, evitando fusioni a catena.
+    const cluster = clusters.find((items) => canMergeCredits(items[0], album));
+    if (cluster) cluster.push(album);
+    else clusters.push([album]);
+  }
+  groups.push(...clusters);
 }
 
 const cleaned = [];
 const merged = [];
 
-for (const [key, items] of groups) {
+for (const items of groups) {
+  const key = groupKey(items[0]);
   if (olderKeys.has(key) && !keepKeys.has(key)) {
     excludedAsReissue.push({
       key,
@@ -99,14 +148,12 @@ for (const [key, items] of groups) {
     continue;
   }
 
-  // preferisco la versione deluxe; a parita', quella con titolo piu' lungo
-  const sorted = [...items].sort((a, b) => {
-    const da = isEditionTitle(a.title) ? 1 : 0;
-    const db = isEditionTitle(b.title) ? 1 : 0;
-    if (da !== db) return db - da;
-    return b.title.length - a.title.length;
-  });
-  const chosen = sorted[0];
+  // Scelgo il credito più completo, ma mantengo il titolo Deluxe se una fonte
+  // lo segnala: la UI può così mostrare chiaramente l'edizione.
+  const chosen = [...items].sort(compareAlbumEvidence)[0];
+  const deluxeTitle = items
+    .filter((item) => isEditionTitle(item.title))
+    .sort((a, b) => b.title.length - a.title.length)[0]?.title;
 
   // data: preferisco quelle complete (AAAA-MM-GG); tra queste la piu' vecchia
   const dates = items.map((i) => i.date).filter(Boolean);
@@ -126,6 +173,7 @@ for (const [key, items] of groups) {
 
   cleaned.push({
     ...chosen,
+    title: deluxeTitle ?? chosen.title,
     key,
     date,
     cover: covers[0] ?? null,

@@ -14,11 +14,18 @@ export default function AlbumCard({ album, onOpen }) {
           className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-cover-hover ease-cover-hover"
           iconClassName="text-5xl"
         />
-        <span className="absolute top-2 left-2 px-1.5 py-0.5 rounded-sm bg-light-inverse-surface text-light-inverse-on-surface font-mono text-mono-sm uppercase">
-          {album.editionLabel ?? album.kind}
-        </span>
+        {album.editionLabel ? (
+          <span className="absolute top-2 left-2 z-10 inline-flex items-center gap-1 px-2.5 py-1 rounded-sm bg-amber-300 text-amber-950 border-2 border-amber-950 shadow-lg font-mono text-mono-sm font-extrabold uppercase tracking-wide">
+            <span className="material-symbols-outlined text-base" aria-hidden="true">auto_awesome</span>
+            EDIZIONE DELUXE
+          </span>
+        ) : (
+          <span className="absolute top-2 left-2 z-10 px-1.5 py-0.5 rounded-sm bg-light-inverse-surface text-light-inverse-on-surface font-mono text-mono-sm uppercase">
+            {album.kind}
+          </span>
+        )}
         {album.isNew && (
-          <span className="absolute top-2 right-2 px-1.5 py-0.5 rounded-sm bg-light-primary text-light-on-primary font-mono text-mono-sm">
+          <span className="absolute top-2 right-2 z-10 px-1.5 py-0.5 rounded-sm bg-light-primary text-light-on-primary font-mono text-mono-sm">
             NUOVO
           </span>
         )}

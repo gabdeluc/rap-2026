@@ -1,8 +1,10 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { ALBUMS, KIND_OPTIONS, MONTH_OPTIONS, matchesQuery } from "./lib/albums";
+import { ALBUMS, KIND_OPTIONS, enrichAlbum, getMonthOptions, matchesQuery } from "./lib/albums";
+import { loadManualAlbums, normalizeManualAlbum, saveManualAlbums } from "./lib/manualAlbums";
 import AlbumCard from "./components/AlbumCard";
 import AlbumRow from "./components/AlbumRow";
 import AlbumModal from "./components/AlbumModal";
+import ManualAlbumManager from "./components/ManualAlbumManager";
 
 const APP_NAME = "BARRE ’26";
 const HIDDEN_STORAGE_KEY = "rap2026:hidden";
@@ -31,6 +33,14 @@ export default function App() {
   const [selected, setSelected] = useState(null);
   const [hiddenKeys, setHiddenKeys] = useState(loadHidden);
   const [showHidden, setShowHidden] = useState(false);
+  const [manualAlbums, setManualAlbums] = useState(loadManualAlbums);
+  const [storageAvailable, setStorageAvailable] = useState(() => {
+    try {
+      return Boolean(globalThis.localStorage);
+    } catch {
+      return false;
+    }
+  });
 
   useEffect(() => {
     try {
@@ -39,6 +49,51 @@ export default function App() {
       // storage non disponibile: i nascosti valgono solo per questa sessione
     }
   }, [hiddenKeys]);
+
+  const commitManualAlbums = useCallback((next) => {
+    setManualAlbums(next);
+    setStorageAvailable(saveManualAlbums(next));
+  }, []);
+
+  const catalogAlbums = useMemo(() => {
+    const sourceKeys = new Set(ALBUMS.map((album) => album.key));
+    return [...ALBUMS, ...manualAlbums.map(enrichAlbum).filter((album) => !sourceKeys.has(album.key))];
+  }, [manualAlbums]);
+  const monthOptions = useMemo(() => getMonthOptions(catalogAlbums), [catalogAlbums]);
+
+  const addManualAlbum = useCallback((draft) => {
+    if (manualAlbums.length >= 500) {
+      return { ok: false, error: "Il registro manuale può contenere al massimo 500 album." };
+    }
+    let album;
+    try {
+      album = normalizeManualAlbum(draft);
+    } catch (error) {
+      return { ok: false, error: error instanceof Error ? error.message : "Dati non validi." };
+    }
+    const knownKeys = new Set([...ALBUMS.map((item) => item.key), ...manualAlbums.map((item) => item.key)]);
+    if (knownKeys.has(album.key)) {
+      return { ok: false, error: "Questo album sembra già presente nel catalogo o nel registro manuale." };
+    }
+    commitManualAlbums([...manualAlbums, album]);
+    return { ok: true };
+  }, [commitManualAlbums, manualAlbums]);
+
+  const removeManualAlbum = useCallback((id) => {
+    commitManualAlbums(manualAlbums.filter((album) => album.id !== id));
+  }, [commitManualAlbums, manualAlbums]);
+
+  const importManualAlbums = useCallback((imported) => {
+    const knownKeys = new Set([...ALBUMS.map((item) => item.key), ...manualAlbums.map((item) => item.key)]);
+    const added = [];
+    for (const album of imported) {
+      if (knownKeys.has(album.key)) continue;
+      knownKeys.add(album.key);
+      added.push(album);
+    }
+    if (added.length) commitManualAlbums([...manualAlbums, ...added]);
+    return { ok: true, added: added.length };
+  }, [commitManualAlbums, manualAlbums]);
 
   const toggleHidden = useCallback((key) => {
     setHiddenKeys((prev) => {
@@ -50,38 +105,38 @@ export default function App() {
   }, []);
 
   const hiddenCount = useMemo(
-    () => ALBUMS.filter((a) => hiddenKeys.has(a.key)).length,
-    [hiddenKeys],
+    () => catalogAlbums.filter((a) => hiddenKeys.has(a.key)).length,
+    [catalogAlbums, hiddenKeys],
   );
-  const catalogSize = ALBUMS.length - hiddenCount;
+  const catalogSize = catalogAlbums.length - hiddenCount;
 
   const setFilter = (key, value) => setFilters((f) => ({ ...f, [key]: value }));
   const closeModal = useCallback(() => setSelected(null), []);
 
   const items = useMemo(
     () =>
-      ALBUMS.filter(
+      catalogAlbums.filter(
         (a) =>
           (showHidden || !hiddenKeys.has(a.key)) &&
           (filters.month === "Tutti" || a.monthKey === filters.month) &&
           (filters.kind === "Tutti" || a.kind === filters.kind) &&
           matchesQuery(a, filters.query),
       ),
-    [filters, hiddenKeys, showHidden],
+    [catalogAlbums, filters, hiddenKeys, showHidden],
   );
 
   const hiddenMatches = useMemo(
     () =>
       showHidden
         ? 0
-        : ALBUMS.filter(
+        : catalogAlbums.filter(
             (a) =>
               hiddenKeys.has(a.key) &&
               (filters.month === "Tutti" || a.monthKey === filters.month) &&
               (filters.kind === "Tutti" || a.kind === filters.kind) &&
               matchesQuery(a, filters.query),
           ).length,
-    [filters, hiddenKeys, showHidden],
+    [catalogAlbums, filters, hiddenKeys, showHidden],
   );
 
   return (
@@ -152,8 +207,7 @@ export default function App() {
               Uscite Rap &amp; Hip Hop
             </h1>
             <p className="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
-              Tutti gli album, gli EP e i mixtape della scena italiana pubblicati nel 2026, ordinati per
-              data di uscita.
+              Uscite rap, trap e hip hop del 2026, raccolte dalle fonti del catalogo e ordinate per data.
             </p>
           </div>
           <div className="flex flex-col items-start md:items-end shrink-0">
@@ -176,6 +230,14 @@ export default function App() {
           </div>
         </section>
 
+        <ManualAlbumManager
+          albums={manualAlbums}
+          onAdd={addManualAlbum}
+          onRemove={removeManualAlbum}
+          onImport={importManualAlbums}
+          storageAvailable={storageAvailable}
+        />
+
         {/* Filtri e vista */}
         <section
           aria-label="Filtri e modalità di visualizzazione"
@@ -192,7 +254,7 @@ export default function App() {
               className={selectClass}
             >
               <option value="Tutti">Tutti i mesi</option>
-              {MONTH_OPTIONS.map((m) => (
+              {monthOptions.map((m) => (
                 <option key={m.value} value={m.value}>
                   {m.label}
                 </option>
@@ -255,10 +317,10 @@ export default function App() {
             </span>
             <div className="flex flex-col gap-gutter-xs">
               <h2 className="font-headline text-headline-md text-light-on-surface">
-                {ALBUMS.length === 0 ? "Nessun album nel catalogo" : "Nessun album trovato per questi filtri"}
+                {catalogAlbums.length === 0 ? "Nessun album nel catalogo" : "Nessun album trovato per questi filtri"}
               </h2>
               <p className="font-body text-body-md text-light-on-surface-variant">
-                {ALBUMS.length === 0
+                {catalogAlbums.length === 0
                   ? "Lancia gli script in /scripts per generare src/data/albums.json."
                   : "Prova a cambiare mese di uscita, formato o parola chiave."}
               </p>
@@ -289,15 +351,15 @@ export default function App() {
                   <span className="font-label text-label-lg">Cerca in tutto il catalogo</span>
                 </button>
               )}
-              {ALBUMS.length > 0 && (
-              <button
-                type="button"
-                onClick={() => setFilters(INITIAL_FILTERS)}
-                className="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change"
-              >
-                <span className="font-label text-label-lg">Azzera filtri</span>
-              </button>
-            )}
+              {catalogAlbums.length > 0 && (
+                <button
+                  type="button"
+                  onClick={() => setFilters(INITIAL_FILTERS)}
+                  className="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change"
+                >
+                  <span className="font-label text-label-lg">Azzera filtri</span>
+                </button>
+              )}
             </div>
           </section>
         ) : view === "grid" ? (
