@@ -3,6 +3,9 @@
 //   node scripts/discover-deezer.js                 scoperta con soglia di default (2 collegamenti)
 //   node scripts/discover-deezer.js --min-links 3   piu' severo: un candidato deve comparire
 //                                                   tra i correlati di almeno 3 artisti noti
+//   node scripts/discover-deezer.js --rounds 3      quanti giri di espansione (default 2): gli artisti
+//                                                   accettati in un giro diventano "noti" nel successivo
+//   node scripts/discover-deezer.js --no-playlists  non usa le playlist come prova (solo correlati)
 //   node scripts/discover-deezer.js --no-expand     solo gli artisti noti, senza scoperta
 //
 // Nessuna chiave API: gli endpoint pubblici di Deezer non la richiedono.
@@ -10,18 +13,20 @@
 // Come funziona:
 //  1. Artisti noti ("seed"): quelli gia' presenti nel catalogo (src/data/albums.json), la vecchia
 //     lista data/artists-v2.json e i nomi in data/seed-artists.txt (uno per riga, facoltativo).
-//  2. Per ogni seed legge gli "artisti correlati" di Deezer. Un artista nuovo diventa candidato
-//     se compare tra i correlati di almeno N seed (default 2): la scena si raggruppa, quindi chi
-//     e' collegato a piu' artisti italiani noti e' molto probabilmente della stessa scena.
-//  3. Un candidato entra solo se ha almeno un album del 2026 classificato da Deezer come
-//     Rap/Hip Hop. L'elenco completo dei candidati (accettati e scartati) e' in
-//     data/deezer-candidates.json, da controllare a occhio.
-//  4. Scrive src/data/albums-deezer-discovered.json e data/older-dz-discovered.json,
-//     separati da fetch-deezer.js; clean-albums.js unisce entrambe le fonti.
+//  2. Prove di appartenenza al mercato italiano, per trovare artisti nuovi:
+//       - collegamenti: quanti artisti noti hanno il candidato tra i "correlati" di Deezer;
+//       - playlist: in quante playlist italiane di rap/trap/hip hop compare (ricerca di
+//         playlist per parole come "rap italiano", "trap italiana", "nuove uscite rap"...).
+//  3. Un candidato entra solo se ha almeno un album 2026 classificato da Deezer come Rap/Hip Hop
+//     E prove sufficienti di essere del mercato italiano: 3 collegamenti, oppure 2 playlist,
+//     oppure 2 collegamenti + 1 playlist. Chi non le ha viene scartato e segnalato.
+//  4. Gli artisti accettati diventano "noti" nel giro successivo (--rounds).
+//  5. Scrive src/data/albums-deezer-discovered.json e data/older-dz-discovered.json; l'elenco di
+//     tutti i candidati (accettati e scartati) e' in data/deezer-candidates.json.
 
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import process from "node:process";
-import { fold, primaryArtistName } from "./lib/normalize.js";
+import { baseTitle, fold, primaryArtistName } from "./lib/normalize.js";
 
 const YEAR = "2026";
 const API = "https://api.deezer.com";
@@ -31,6 +36,9 @@ const CACHE_FILE = "data/deezer-cache.json";
 
 const args = process.argv.slice(2);
 const NO_EXPAND = args.includes("--no-expand");
+const NO_PLAYLISTS = args.includes("--no-playlists");
+const roundsIdx = args.indexOf("--rounds");
+const ROUNDS = roundsIdx >= 0 ? Math.max(1, Number(args[roundsIdx + 1]) || 2) : 2;
 const minLinksIdx = args.indexOf("--min-links");
 const MIN_LINKS = minLinksIdx >= 0 ? Math.max(1, Number(args[minLinksIdx + 1]) || 2) : 2;
 
@@ -78,6 +86,9 @@ const cleanName = (n) => n.replace(/\s*\(\d+\)\s*$/, "").replace(/\*+$/, "").tri
 const cache = await readJson(CACHE_FILE, { resolved: {}, related: {} });
 cache.resolved ??= {};
 cache.related ??= {};
+cache.playlistSearch ??= {};
+cache.playlistTracks ??= {};
+cache.dateLookup ??= {};
 async function saveCache() {
   await mkdir("data", { recursive: true });
   await writeFile(CACHE_FILE, JSON.stringify(cache));
@@ -128,34 +139,7 @@ for (const name of names.values()) {
 await saveCache();
 console.log(`Artisti noti trovati su Deezer: ${artists.size}`);
 
-// --------------------------------------------------------------- 2) espansione con i correlati
-const candidates = new Map(); // id -> { id, name, links, from:[] }
-if (!NO_EXPAND) {
-  const seeds = [...artists.values()];
-  for (const [i, seed] of seeds.entries()) {
-    if (!(seed.id in cache.related)) {
-      const data = await dz(`/artist/${seed.id}/related`, { limit: 50 });
-      cache.related[seed.id] = (data?.data ?? []).map((a) => ({ id: a.id, name: a.name }));
-    }
-    for (const r of cache.related[seed.id]) {
-      if (artists.has(r.id)) continue;
-      const c = candidates.get(r.id) ?? { id: r.id, name: r.name, links: 0, from: [] };
-      c.links++;
-      if (c.from.length < 5) c.from.push(seed.name);
-      candidates.set(r.id, c);
-    }
-    if ((i + 1) % 50 === 0) {
-      console.log(`  correlati letti per ${i + 1}/${seeds.length} artisti noti`);
-      await saveCache();
-    }
-  }
-  await saveCache();
-  const eligible = [...candidates.values()].filter((c) => c.links >= MIN_LINKS);
-  console.log(`Candidati: ${candidates.size} in totale, ${eligible.length} con almeno ${MIN_LINKS} collegamenti`);
-  for (const c of eligible) artists.set(c.id, { id: c.id, name: c.name, via: "related" });
-}
-
-// --------------------------------------------------------------- 3) album di ogni artista
+// --------------------------------------------------------------- album di un artista
 async function getArtistAlbums(id) {
   const all = [];
   let next = `${API}/artist/${id}/albums?limit=100`;
@@ -179,10 +163,12 @@ async function isRapAlbum(album) {
 const albums = new Map(); // id -> album
 const older = [];
 const report = [];
-const list = [...artists.values()];
+const accepted = new Map(artists); // artisti "noti": i seed e i candidati accettati
+const examined = new Set(artists.keys()); // artisti gia' valutati (accettati o scartati)
 
-for (const [i, artist] of list.entries()) {
-  if (i % 25 === 0) console.log(`[${i + 1}/${list.length}] ${artist.name}  —  album 2026 finora: ${albums.size}`);
+// Legge album ed EP di un artista. I seed entrano sempre; un candidato entra solo se ha
+// almeno un album 2026 Rap/Hip Hop. Ritorna true se l'artista e' accettato.
+async function processArtist(artist, candidate = null, round = 0) {
   const mine = [];
   for (let a of await getArtistAlbums(artist.id)) {
     if (!KEEP_TYPES.has((a.record_type ?? "").toLowerCase())) continue;
@@ -199,31 +185,31 @@ for (const [i, artist] of list.entries()) {
     if (year === YEAR) mine.push(a);
   }
 
-  let accepted = true;
-  if (artist.via === "related") {
-    // un candidato entra solo se almeno uno dei suoi album 2026 e' Rap/Hip Hop
-    accepted = false;
+  let ok = true;
+  if (candidate) {
+    ok = false;
     let reason = mine.length ? "nessun album 2026 Rap/Hip Hop" : "nessun album 2026";
     for (const a of mine.slice(0, 3)) {
       if (await isRapAlbum(a)) {
-        accepted = true;
+        ok = true;
         reason = "album 2026 Rap/Hip Hop";
         break;
       }
     }
-    const c = candidates.get(artist.id);
     report.push({
       name: artist.name,
       id: artist.id,
-      links: c?.links ?? 0,
-      linkedFrom: c?.from ?? [],
+      round,
+      links: candidate.links,
+      playlists: candidate.playlists ?? 0,
+      linkedFrom: candidate.from,
       albums2026: mine.map((a) => a.title),
-      accepted,
+      accepted: ok,
       reason,
     });
   }
 
-  if (!accepted) continue;
+  if (!ok) return false;
   for (const a of mine) {
     albums.set(a.id, {
       id: `dz-${a.id}`,
@@ -236,6 +222,201 @@ for (const [i, artist] of list.entries()) {
       dzUrl: a.link ?? `https://www.deezer.com/album/${a.id}`,
     });
   }
+  return true;
+}
+
+// --------------------------------------------------------------- playlist italiane
+// Ricerche di playlist pubbliche legate al rap/trap/hip hop italiano. Un artista che compare in
+// piu' playlist diverse e' con buona probabilita' della scena italiana.
+const PLAYLIST_QUERIES = [
+  "rap italiano", "trap italiana", "hip hop italiano", "rap italiano nuove uscite",
+  "nuove uscite rap", "rap italiano 2026", "trap italia", "drill italiana", "rap napoletano",
+  "old school hip hop italiano", "underground rap italiano", "rap romano", "rap milano",
+];
+const PLAYLISTS_PER_QUERY = 15;
+const MIN_PLAYLISTS = 2;
+
+async function playlistTracksArtists(playlistId) {
+  const key = String(playlistId);
+  if (key in cache.playlistTracks) return cache.playlistTracks[key];
+  const found = new Map();
+  let next = `${API}/playlist/${playlistId}/tracks?limit=100`;
+  for (let page = 0; next && page < 5; page++) {
+    const data = await dz(next);
+    if (!data) break;
+    for (const t of data.data ?? []) if (t.artist?.id) found.set(t.artist.id, t.artist.name);
+    next = data.next ?? null;
+  }
+  cache.playlistTracks[key] = [...found].map(([id, name]) => ({ id, name }));
+  return cache.playlistTracks[key];
+}
+
+const playlistInfo = new Map(); // id artista -> { id, name, playlists: n }
+if (!NO_EXPAND && !NO_PLAYLISTS) {
+  const usedPlaylists = new Set();
+  for (const q of PLAYLIST_QUERIES) {
+    if (!(q in cache.playlistSearch)) {
+      const data = await dz("/search/playlist", { q, limit: 25 });
+      cache.playlistSearch[q] = (data?.data ?? [])
+        .filter((p) => p.nb_tracks >= 15 && p.nb_tracks <= 500)
+        .slice(0, PLAYLISTS_PER_QUERY)
+        .map((p) => ({ id: p.id, title: p.title }));
+    }
+    for (const pl of cache.playlistSearch[q]) {
+      if (usedPlaylists.has(pl.id)) continue; // una playlist conta una volta sola
+      usedPlaylists.add(pl.id);
+      for (const a of await playlistTracksArtists(pl.id)) {
+        const e = playlistInfo.get(a.id) ?? { id: a.id, name: a.name, playlists: 0 };
+        e.playlists++;
+        playlistInfo.set(a.id, e);
+      }
+    }
+    await saveCache();
+  }
+  console.log(`Playlist esaminate: ${usedPlaylists.size}, artisti distinti trovati: ${playlistInfo.size}`);
+}
+
+// prove di appartenenza al mercato italiano
+const hasItalianEvidence = (links, playlists) =>
+  links >= 3 || playlists >= MIN_PLAYLISTS || (links >= 2 && playlists >= 1);
+
+// --------------------------------------------------------------- giro 0: artisti noti
+{
+  const seeds = [...artists.values()];
+  for (const [i, seed] of seeds.entries()) {
+    if (i % 25 === 0) console.log(`[noti ${i + 1}/${seeds.length}] ${seed.name}  —  album 2026 finora: ${albums.size}`);
+    await processArtist(seed);
+  }
+  console.log(`Artisti noti letti: ${seeds.length}, album 2026 trovati: ${albums.size}`);
+}
+
+// --------------------------------------------------------------- giri di espansione
+async function relatedOf(id) {
+  if (!(id in cache.related)) {
+    const data = await dz(`/artist/${id}/related`, { limit: 50 });
+    cache.related[id] = (data?.data ?? []).map((a) => ({ id: a.id, name: a.name }));
+  }
+  return cache.related[id];
+}
+
+const weak = new Map(); // candidati senza prove sufficienti (per il rapporto finale)
+
+if (!NO_EXPAND) {
+  for (let round = 1; round <= ROUNDS; round++) {
+    // prove da "correlati": quanti artisti noti indicano ciascun candidato
+    const pool = new Map();
+    const known = [...accepted.values()];
+    for (const [i, seed] of known.entries()) {
+      for (const r of await relatedOf(seed.id)) {
+        if (examined.has(r.id)) continue;
+        const c = pool.get(r.id) ?? { id: r.id, name: r.name, links: 0, from: [], playlists: 0 };
+        c.links++;
+        if (c.from.length < 5) c.from.push(seed.name);
+        pool.set(r.id, c);
+      }
+      if ((i + 1) % 50 === 0) {
+        console.log(`  giro ${round}: correlati letti per ${i + 1}/${known.length} artisti`);
+        await saveCache();
+      }
+    }
+    await saveCache();
+
+    // prove da playlist
+    for (const pl of playlistInfo.values()) {
+      if (examined.has(pl.id)) continue;
+      const c = pool.get(pl.id) ?? { id: pl.id, name: pl.name, links: 0, from: [], playlists: 0 };
+      c.playlists = pl.playlists;
+      pool.set(pl.id, c);
+    }
+
+    const pre = [...pool.values()].filter((c) => c.links >= MIN_LINKS || c.playlists >= MIN_PLAYLISTS);
+    const eligible = pre
+      .filter((c) => hasItalianEvidence(c.links, c.playlists))
+      .sort((a, b) => b.links + 2 * b.playlists - (a.links + 2 * a.playlists));
+    for (const c of pre) if (!hasItalianEvidence(c.links, c.playlists)) weak.set(c.id, c);
+    console.log(
+      `Giro ${round}: ${pool.size} candidati, ${pre.length} con qualche prova, ${eligible.length} con prove sufficienti ` +
+        `(${pre.length - eligible.length} scartati: poche prove di essere italiani)`,
+    );
+    if (!eligible.length) break;
+
+    let newAccepted = 0;
+    for (const [i, cand] of eligible.entries()) {
+      if (i % 25 === 0) console.log(`  [giro ${round}: ${i + 1}/${eligible.length}] ${cand.name}  —  album 2026 finora: ${albums.size}`);
+      examined.add(cand.id);
+      weak.delete(cand.id);
+      const artist = { id: cand.id, name: cand.name, via: "related" };
+      if (await processArtist(artist, cand, round)) {
+        accepted.set(cand.id, artist);
+        newAccepted++;
+      }
+    }
+    console.log(`Giro ${round}: ${newAccepted} artisti nuovi accettati (album 2026 totali: ${albums.size})`);
+    if (!newAccepted) break;
+  }
+  // candidati rimasti senza prove sufficienti: nel rapporto, da controllare a occhio
+  for (const c of weak.values()) {
+    if (examined.has(c.id)) continue;
+    report.push({
+      name: c.name, id: c.id, round: 0, links: c.links, playlists: c.playlists, linkedFrom: c.from,
+      albums2026: [], accepted: false, reason: `poche prove di essere italiano (collegamenti ${c.links}, playlist ${c.playlists})`,
+    });
+  }
+}
+
+// --------------------------------------------------------------- date incomplete del catalogo
+// Gli album trovati solo su Discogs hanno spesso soltanto l'anno ("2026"). Se esistono anche
+// su Deezer (stesso artista e titolo) ne prendo la data completa: entrano come fonte Deezer e
+// clean-albums.js sceglie la data piu' precisa.
+{
+  const incomplete = (await readJson("src/data/albums.json", [])).filter((a) => (a.date ?? "").length < 10);
+  let completed = 0;
+  for (const a of incomplete) {
+    const artistName = cleanName(primaryArtistName(String(a.artist ?? "")));
+    const title = String(a.title ?? "");
+    const key = fold(`${artistName} ${title}`);
+    if (!(key in cache.dateLookup)) {
+      const data = await dz("/search/album", {
+        q: `artist:"${artistName.replace(/"/g, "")}" album:"${title.replace(/"/g, "")}"`,
+        limit: 5,
+      });
+      const m = (data?.data ?? []).find(
+        (r) => fold(r.artist?.name ?? "") === fold(artistName) && baseTitle(r.title) === baseTitle(title),
+      );
+      let hit = null;
+      if (m) {
+        const d = await dz(`/album/${m.id}`);
+        if (d?.release_date) {
+          hit = {
+            id: m.id,
+            title: m.title,
+            date: d.release_date,
+            kind: (d.record_type ?? m.record_type ?? "").toLowerCase(),
+            cover: d.cover_xl || d.cover_big || m.cover_xl || null,
+            link: d.link ?? m.link ?? null,
+            artist: m.artist?.name ?? artistName,
+          };
+        }
+      }
+      cache.dateLookup[key] = hit;
+    }
+    const hit = cache.dateLookup[key];
+    if (hit && hit.date.length === 10 && hit.date.startsWith(YEAR) && KEEP_TYPES.has(hit.kind)) {
+      if (!albums.has(hit.id)) completed++;
+      albums.set(hit.id, {
+        id: `dz-${hit.id}`,
+        title: hit.title,
+        kind: hit.kind === "ep" ? "ep" : "album",
+        artist: hit.artist,
+        date: hit.date,
+        cover: hit.cover,
+        source: "deezer",
+        dzUrl: hit.link ?? `https://www.deezer.com/album/${hit.id}`,
+      });
+    }
+  }
+  await saveCache();
+  console.log(`Date incomplete nel catalogo: ${incomplete.length}; completate da Deezer: ${completed}`);
 }
 
 await mkdir("src/data", { recursive: true });
@@ -244,14 +425,15 @@ await writeFile("src/data/albums-deezer-discovered.json", JSON.stringify([...alb
 await writeFile("data/older-dz-discovered.json", JSON.stringify(older, null, 2));
 report.sort((a, b) => b.links - a.links);
 await writeFile("data/deezer-candidates.json", JSON.stringify(report, null, 2));
+await saveCache();
 
-const acceptedCand = report.filter((r) => r.accepted && r.albums2026.length);
-console.log(`\nAlbum/EP del ${YEAR} su Deezer: ${albums.size} (da ${list.length} artisti)`);
+const acceptedCand = report.filter((r) => r.accepted);
+console.log(`\nAlbum/EP del ${YEAR} su Deezer: ${albums.size} (da ${accepted.size} artisti)`);
 console.log(`Uscite precedenti registrate (per le ristampe): ${older.length}`);
 if (!NO_EXPAND) {
-  console.log(`Candidati nuovi accettati con album 2026: ${acceptedCand.length}`);
+  console.log(`Artisti nuovi accettati con album 2026: ${acceptedCand.length}`);
   for (const r of acceptedCand.slice(0, 15)) {
-    console.log(`  + ${r.name}  (collegamenti: ${r.links}, es. ${r.linkedFrom.slice(0, 2).join(", ")})`);
+    console.log(`  + ${r.name}  (giro ${r.round}, collegamenti: ${r.links}, playlist: ${r.playlists})`);
   }
   console.log("  Elenco completo, anche scartati: data/deezer-candidates.json");
 }
