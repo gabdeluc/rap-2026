@@ -20,7 +20,11 @@
 //  3. Un candidato entra solo se ha almeno un album 2026 classificato da Deezer come Rap/Hip Hop
 //     E prove sufficienti di essere del mercato italiano: 3 collegamenti, oppure 2 playlist,
 //     oppure 2 collegamenti + 1 playlist. Chi non le ha viene scartato e segnalato.
-//  4. Gli artisti accettati diventano "noti" nel giro successivo (--rounds).
+//  4. VERIFICA DEL PAESE (MusicBrainz): se l'artista risulta di un paese diverso dall'Italia
+//     (es. Francia, Belgio) viene scartato anche con molti collegamenti; se non risulta da nessuna
+//     parte resta ammesso solo con prove forti. Vale anche per i nomi di partenza presi dal catalogo.
+//  5. Solo gli artisti italiani "sicuri" (paese IT oppure almeno 2 playlist) fanno da base per
+//     scoprirne altri nel giro successivo (--rounds): cosi' gli errori non si moltiplicano.
 //  5. Scrive src/data/albums-deezer-discovered.json e data/older-dz-discovered.json; l'elenco di
 //     tutti i candidati (accettati e scartati) e' in data/deezer-candidates.json.
 
@@ -82,6 +86,37 @@ async function readJson(path, fallback) {
 // "Kxll Maurx*" / "Liffe (2)" -> nome pulito
 const cleanName = (n) => n.replace(/\s*\(\d+\)\s*$/, "").replace(/\*+$/, "").trim();
 
+// --------------------------------------------------------------- paese dell'artista (MusicBrainz)
+// "it" = paese Italia, "foreign" = tutti i risultati di un altro paese, "unknown" = non trovato,
+// senza paese oppure ambiguo (omonimi di paesi diversi). Un errore di rete non si salva in cache.
+const MB_UA = "RapItalia2026/0.1 ( https://portfdev.vercel.app )";
+async function mbLookup(name) {
+  const k = fold(name);
+  if (k in cache.mb) return cache.mb[k];
+  await sleep(1100); // MusicBrainz: circa 1 richiesta al secondo
+  try {
+    const url = new URL("https://musicbrainz.org/ws/2/artist");
+    url.searchParams.set("query", `artist:"${name.replace(/"/g, "")}"`);
+    url.searchParams.set("fmt", "json");
+    url.searchParams.set("limit", "5");
+    const res = await fetch(url, { headers: { "User-Agent": MB_UA }, signal: AbortSignal.timeout(20_000) });
+    if (!res.ok) {
+      if (res.status === 503 || res.status === 429) await sleep(5000);
+      return { status: "unknown", country: null };
+    }
+    const data = await res.json();
+    const same = (data.artists ?? []).filter((a) => fold(a.name) === k && (a.score ?? 0) >= 90);
+    const countries = [...new Set(same.map((a) => a.country).filter(Boolean))];
+    let result = { status: "unknown", country: countries[0] ?? null };
+    if (countries.length && countries.every((c) => c === "IT")) result = { status: "it", country: "IT" };
+    else if (countries.length && countries.every((c) => c !== "IT")) result = { status: "foreign", country: countries[0] };
+    cache.mb[k] = result;
+    return result;
+  } catch {
+    return { status: "unknown", country: null };
+  }
+}
+
 // --------------------------------------------------------------- cache
 const cache = await readJson(CACHE_FILE, { resolved: {}, related: {} });
 cache.resolved ??= {};
@@ -89,6 +124,7 @@ cache.related ??= {};
 cache.playlistSearch ??= {};
 cache.playlistTracks ??= {};
 cache.dateLookup ??= {};
+cache.mb ??= {};
 async function saveCache() {
   await mkdir("data", { recursive: true });
   await writeFile(CACHE_FILE, JSON.stringify(cache));
@@ -96,20 +132,23 @@ async function saveCache() {
 
 // --------------------------------------------------------------- 1) artisti noti
 const names = new Map(); // nome normalizzato -> nome da cercare
-function addName(raw) {
+const trustedNames = new Set(); // nomi di cui mi fido: vecchia lista MusicBrainz e seed-artists.txt
+function addName(raw, trusted = false) {
   if (!raw) return;
   const n = cleanName(primaryArtistName(raw));
-  if (n && fold(n)) names.set(fold(n), n);
+  if (!n || !fold(n)) return;
+  names.set(fold(n), n);
+  if (trusted) trustedNames.add(fold(n));
 }
 
 for (const a of await readJson("src/data/albums.json", [])) {
   // tutti i nomi del credito: "A, B & C" -> A, B, C
   for (const part of String(a.artist ?? "").split(/\s*[,;&]\s*|\s+(?:feat\.?|ft\.?|x|e)\s+/i)) addName(part);
 }
-for (const a of await readJson("data/artists-v2.json", [])) addName(a.name);
+for (const a of await readJson("data/artists-v2.json", [])) addName(a.name, true);
 try {
   for (const line of (await readFile("data/seed-artists.txt", "utf8")).split(/\r?\n/)) {
-    if (line.trim() && !line.startsWith("#")) addName(line.trim());
+    if (line.trim() && !line.startsWith("#")) addName(line.trim(), true);
   }
 } catch {
   // nessun file
@@ -130,7 +169,9 @@ const artists = new Map(); // id -> { id, name, via }
 let done = 0;
 for (const name of names.values()) {
   const hit = await resolve(name);
-  if (hit && !artists.has(hit.id)) artists.set(hit.id, { id: hit.id, name: hit.name, via: "seed" });
+  if (hit && !artists.has(hit.id)) {
+    artists.set(hit.id, { id: hit.id, name: hit.name, via: "seed", trusted: trustedNames.has(fold(name)) });
+  }
   if (++done % 50 === 0) {
     console.log(`  risolti ${done}/${names.size} nomi`);
     await saveCache();
@@ -138,6 +179,32 @@ for (const name of names.values()) {
 }
 await saveCache();
 console.log(`Artisti noti trovati su Deezer: ${artists.size}`);
+
+// I nomi presi dal catalogo possono contenere errori dei lanci precedenti: li verifico.
+// Solo un paese diverso dall'Italia li fa scartare; "it" li rende sicuri.
+const expanding = new Set(); // artisti che possono far scoprire altri artisti
+const droppedSeeds = [];
+{
+  const toCheck = [...artists.values()].filter((a) => !a.trusted);
+  console.log(`Verifica del paese per ${toCheck.length} artisti del catalogo (MusicBrainz, ~1 al secondo)...`);
+  for (const [i, a] of toCheck.entries()) {
+    const r = await mbLookup(a.name);
+    if (r.status === "foreign") {
+      artists.delete(a.id);
+      droppedSeeds.push(`${a.name} (${r.country})`);
+    } else if (r.status === "it") {
+      a.trusted = true;
+    }
+    if ((i + 1) % 40 === 0) {
+      console.log(`  verificati ${i + 1}/${toCheck.length}`);
+      await saveCache();
+    }
+  }
+  await saveCache();
+  for (const a of artists.values()) expanding.add(a.id);
+  console.log(`Artisti noti scartati perche' non italiani: ${droppedSeeds.length}` +
+    (droppedSeeds.length ? ` (es. ${droppedSeeds.slice(0, 8).join(", ")})` : ""));
+}
 
 // --------------------------------------------------------------- album di un artista
 async function getArtistAlbums(id) {
@@ -207,6 +274,19 @@ async function processArtist(artist, candidate = null, round = 0) {
       accepted: ok,
       reason,
     });
+  }
+
+  // verifica del paese: un artista di un altro paese non entra, anche se il genere e' giusto
+  if (ok && candidate) {
+    const r = await mbLookup(artist.name);
+    if (r.status === "foreign") {
+      ok = false;
+      report[report.length - 1].accepted = false;
+      report[report.length - 1].reason = `MusicBrainz: paese ${r.country}`;
+    } else if (r.status === "it") {
+      artist.confirmedIt = true;
+    }
+    report[report.length - 1].country = r.country;
   }
 
   if (!ok) return false;
@@ -305,7 +385,7 @@ if (!NO_EXPAND) {
   for (let round = 1; round <= ROUNDS; round++) {
     // prove da "correlati": quanti artisti noti indicano ciascun candidato
     const pool = new Map();
-    const known = [...accepted.values()];
+    const known = [...accepted.values()].filter((a) => expanding.has(a.id));
     for (const [i, seed] of known.entries()) {
       for (const r of await relatedOf(seed.id)) {
         if (examined.has(r.id)) continue;
@@ -348,6 +428,8 @@ if (!NO_EXPAND) {
       const artist = { id: cand.id, name: cand.name, via: "related" };
       if (await processArtist(artist, cand, round)) {
         accepted.set(cand.id, artist);
+        // fa da base per il giro dopo solo se italiano "sicuro": paese IT oppure 2+ playlist
+        if (artist.confirmedIt || cand.playlists >= MIN_PLAYLISTS) expanding.add(cand.id);
         newAccepted++;
       }
     }
@@ -431,7 +513,10 @@ const acceptedCand = report.filter((r) => r.accepted);
 console.log(`\nAlbum/EP del ${YEAR} su Deezer: ${albums.size} (da ${accepted.size} artisti)`);
 console.log(`Uscite precedenti registrate (per le ristampe): ${older.length}`);
 if (!NO_EXPAND) {
+  const vetoed = report.filter((r) => String(r.reason).startsWith("MusicBrainz: paese"));
   console.log(`Artisti nuovi accettati con album 2026: ${acceptedCand.length}`);
+  console.log(`Scartati perche' di un altro paese (MusicBrainz): ${vetoed.length}` +
+    (vetoed.length ? ` (es. ${vetoed.slice(0, 8).map((r) => `${r.name} ${r.country}`).join(", ")})` : ""));
   for (const r of acceptedCand.slice(0, 15)) {
     console.log(`  + ${r.name}  (giro ${r.round}, collegamenti: ${r.links}, playlist: ${r.playlists})`);
   }
