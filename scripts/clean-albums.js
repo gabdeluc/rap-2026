@@ -15,12 +15,9 @@ import {
   primaryArtist,
 } from "./lib/normalize.js";
 
-// Fonti da unire (se un file non esiste viene saltato)
+// Fonti attive: Deezer e Spotify. Gli altri JSON storici restano fuori dalla pipeline.
 const INPUTS = [
-  "src/data/albums-raw.json", // MusicBrainz
-  "src/data/albums-deezer.json",
   "src/data/albums-deezer-discovered.json", // discovery Deezer separata
-  "src/data/albums-discogs.json",
   "src/data/albums-spotify.json",
 ];
 const OUTPUT = "src/data/albums.json";
@@ -37,13 +34,11 @@ for (const file of INPUTS) {
   }
 }
 
-// Uscite precedenti al 2026 degli stessi artisti (MusicBrainz, Deezer e Spotify):
+// Uscite precedenti al 2026 degli stessi artisti (Deezer e Spotify):
 // se un "album 2026" coincide con una di queste e' una ristampa, non una novita'
 // Per ogni chiave ricordo anche QUALE fonte ha segnalato la versione precedente: serve a
 // controllare le esclusioni a mano.
 const OLDER_FILES = {
-  "data/older-mb.json": "MusicBrainz",
-  "data/older-dz.json": "Deezer",
   "data/older-dz-discovered.json": "Deezer discovery",
   "data/older-sp.json": "Spotify",
 };
@@ -76,6 +71,30 @@ const excludedAsReissue = [];
 const byId = new Map();
 for (const a of raw) byId.set(a.id, a);
 
+// Un gruppo numeroso di release dello stesso artista con la stessa data Deezer
+// spesso indica una ripubblicazione in blocco del catalogo, non nuove uscite.
+// La regola richiede anche uno storico pre-2026 e può essere annullata con keep-keys.
+const BULK_DATE_THRESHOLD = 5;
+const dateClusters = new Map();
+for (const album of byId.values()) {
+  const date = String(album.date ?? "");
+  if (!/^2026-\d{2}-\d{2}$/.test(date)) continue;
+  const artist = primaryArtist(album.artist);
+  const clusterKey = `${artist}|${date}`;
+  if (!dateClusters.has(clusterKey)) dateClusters.set(clusterKey, new Set());
+  dateClusters.get(clusterKey).add(groupKey(album));
+}
+
+const bulkReissueKeys = new Map();
+for (const [clusterKey, keys] of dateClusters) {
+  const splitAt = clusterKey.lastIndexOf("|");
+  const artistKey = clusterKey.slice(0, splitAt);
+  const date = clusterKey.slice(splitAt + 1);
+  const hasEarlierCatalog = [...olderKeys.keys()].some((key) => key.startsWith(`${artistKey}|`));
+  if (keys.size < BULK_DATE_THRESHOLD || !hasEarlierCatalog) continue;
+  for (const key of keys) bulkReissueKeys.set(key, { date, count: keys.size });
+}
+
 // 2) Raggruppo prima per titolo base, poi unisco solo candidati compatibili.
 // Il credito, la data precisa e il formato possono variare tra le fonti. Richiedo
 // comunque titolo base identico, stesso anno e credito artista contenuto nell'altro.
@@ -103,7 +122,7 @@ function canMergeCredits(a, b) {
   return datesCompatible(a, b) && creditIsSubset(a, b);
 }
 
-const sourceRank = { spotify: 0, deezer: 1, musicbrainz: 2, discogs: 3 };
+const sourceRank = { spotify: 0, deezer: 1 };
 function compareAlbumEvidence(a, b) {
   const creditCount = artistCreditNames(b.artist).length - artistCreditNames(a.artist).length;
   if (creditCount) return creditCount;
@@ -136,14 +155,19 @@ const merged = [];
 
 for (const items of groups) {
   const key = groupKey(items[0]);
-  if (olderKeys.has(key) && !keepKeys.has(key)) {
+  const bulkEvidence = bulkReissueKeys.get(key);
+  if ((olderKeys.has(key) || bulkEvidence) && !keepKeys.has(key)) {
     excludedAsReissue.push({
       key,
       artist: items[0].artist,
       title: items[0].title,
       date: items.map((i) => i.date).filter(Boolean).sort()[0] ?? null,
       sources: items.map((i) => i.source),
-      olderSeenOn: [...olderKeys.get(key)],
+      olderSeenOn: [
+        ...(olderKeys.get(key) ?? []),
+        ...(bulkEvidence ? [`batch di ${bulkEvidence.count} release il ${bulkEvidence.date}`] : []),
+      ],
+      reason: bulkEvidence ? "release multiple con data identica e storico precedente" : "titolo presente nello storico precedente",
     });
     continue;
   }
@@ -163,13 +187,11 @@ for (const items of groups) {
 
   // copertine candidate, in ordine di affidabilita'
   const covers = [];
-  for (const src of ["spotify", "deezer", "musicbrainz", "discogs"]) {
+  for (const src of ["spotify", "deezer"]) {
     for (const i of items) {
       if (i.source === src && i.cover && !covers.includes(i.cover)) covers.push(i.cover);
     }
   }
-
-  const mbItem = items.find((i) => i.source === "musicbrainz");
 
   cleaned.push({
     ...chosen,
@@ -182,7 +204,6 @@ for (const items of groups) {
     dzUrl: items.find((i) => i.dzUrl)?.dzUrl ?? null,
     dcUrl: items.find((i) => i.dcUrl)?.dcUrl ?? null,
     spUrl: items.find((i) => i.spUrl)?.spUrl ?? null,
-    mbUrl: mbItem ? `https://musicbrainz.org/release-group/${mbItem.id}` : null,
     editionsMerged: items.length,
   });
 

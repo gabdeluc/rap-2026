@@ -1,19 +1,32 @@
 // Scoperta Deezer senza liste di artisti precompilate.
-// Uso: node scripts/discover-deezer.js [--refresh] [--min-playlists 2]
+// Uso: aggiorna prima il pool con node scripts/sync-spotify.js --rescan-genres,
+// poi node scripts/discover-deezer.js [--refresh] [--min-playlists 2].
 // La discovery parte da playlist pubbliche trovate con query italiane; considera
 // candidati gli artisti principali delle tracce ricorrenti in playlist distinte.
 
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import process from "node:process";
+import { fold } from "./lib/normalize.js";
 
 const YEAR = process.env.RELEASE_YEAR ?? "2026";
 const API = "https://api.deezer.com";
 const RAP_GENRE_ID = 116;
 const KEEP_TYPES = new Set(["album", "ep"]);
-const CACHE_FILE = "data/deezer-cache.json";
+const CACHE_FILE = "data/deezer-cache.local.json";
 const OUTPUT_FILE = "src/data/albums-deezer-discovered.json";
 const REPORT_FILE = "data/deezer-candidates.json";
 const OLDER_FILE = "data/older-dz-discovered.json";
+const PLAYLIST_CACHE_TTL = 7 * 24 * 60 * 60 * 1000;
+const ARTIST_ALBUM_CACHE_TTL = 24 * 60 * 60 * 1000;
+const SPOTIFY_POOL_TTL = 7 * 24 * 60 * 60 * 1000;
+const ITALIAN_GENRES = new Set([
+  "italian hip hop",
+  "trap italiana",
+  "italian underground hip hop",
+  "rap napoletano",
+  "drill italiana",
+  "rap italiano old school",
+]);
 
 const args = process.argv.slice(2);
 const REFRESH = args.includes("--refresh");
@@ -84,6 +97,25 @@ cache.playlistTracks ??= {};
 cache.artistAlbums ??= {};
 cache.albumDetails ??= {};
 
+const spotifyDb = await readJson("data/spotify-db.json", null);
+const poolAge = spotifyDb?.poolDoneAt ? Date.now() - Date.parse(spotifyDb.poolDoneAt) : Infinity;
+if (
+  !spotifyDb
+  || !Array.isArray(spotifyDb.validGenres)
+  || !spotifyDb.validGenres.length
+  || !Number.isFinite(poolAge)
+  || poolAge > SPOTIFY_POOL_TTL
+) {
+  throw new Error("Pool Spotify assente o non aggiornato: esegui prima node scripts/sync-spotify.js --rescan-genres.");
+}
+
+const spotifyArtistByName = new Map(
+  Object.values(spotifyDb.artists ?? {})
+    .filter((artist) => artist.via === "feature" || (artist.genres ?? []).some((genre) => ITALIAN_GENRES.has(genre)))
+    .map((artist) => [fold(artist.name), artist.name]),
+);
+const artistOverrides = await readJson("data/artist-overrides.json", {});
+
 async function findPlaylists(query) {
   const data = await deezer("/search/playlist", { q: query, limit: 25 });
   return (data?.data ?? [])
@@ -100,7 +132,11 @@ async function findPlaylists(query) {
 
 async function getPlaylistArtists(playlist) {
   const old = cache.playlistTracks[playlist.id];
-  const unchanged = old && old.checksum === playlist.checksum && old.modDate === playlist.modDate;
+  const cachedAge = old?.cachedAt ? Date.now() - Date.parse(old.cachedAt) : Infinity;
+  const unchanged = old
+    && old.checksum === playlist.checksum
+    && old.modDate === playlist.modDate
+    && cachedAge < PLAYLIST_CACHE_TTL;
   if (!REFRESH && unchanged) return old.artists;
 
   const artists = new Map();
@@ -127,6 +163,7 @@ async function getPlaylistArtists(playlist) {
     cache.playlistTracks[playlist.id] = {
       checksum: playlist.checksum,
       modDate: playlist.modDate,
+      cachedAt: new Date().toISOString(),
       artists: result,
     };
   }
@@ -135,7 +172,9 @@ async function getPlaylistArtists(playlist) {
 
 async function getArtistAlbums(artistId) {
   const key = String(artistId);
-  if (!REFRESH && cache.artistAlbums[key]) return cache.artistAlbums[key];
+  const old = cache.artistAlbums[key];
+  const cachedAge = old?.cachedAt ? Date.now() - Date.parse(old.cachedAt) : Infinity;
+  if (!REFRESH && old?.albums && cachedAge < ARTIST_ALBUM_CACHE_TTL) return old.albums;
 
   const all = [];
   let complete = true;
@@ -150,7 +189,9 @@ async function getArtistAlbums(artistId) {
     next = data.next ?? null;
   }
   if (next) complete = false;
-  if (complete) cache.artistAlbums[key] = all;
+  if (complete) {
+    cache.artistAlbums[key] = { cachedAt: new Date().toISOString(), albums: all };
+  }
   return all;
 }
 
@@ -215,14 +256,44 @@ for (const playlist of playlistMap.values()) {
 const candidates = [...artistSignals.values()]
   .map((artist) => ({ ...artist, playlists: [...artist.playlists.values()] }))
   .sort((a, b) => b.playlists.length - a.playlists.length || a.name.localeCompare(b.name));
-const eligible = candidates.filter((artist) => artist.playlists.length >= MIN_PLAYLISTS);
-console.log(`Artisti candidati: ${candidates.length}; con almeno ${MIN_PLAYLISTS} playlist: ${eligible.length}`);
+const playlistCandidates = candidates.filter((artist) => artist.playlists.length >= MIN_PLAYLISTS);
+console.log(`Artisti candidati: ${candidates.length}; con almeno ${MIN_PLAYLISTS} playlist: ${playlistCandidates.length}`);
+console.log(`Artisti confermati dal pool Spotify dei generi italiani: ${spotifyArtistByName.size}`);
 
 const albums = new Map();
 const older = new Map();
 const report = [];
-for (const [index, candidate] of eligible.entries()) {
-  if (index % 25 === 0) console.log(`[${index + 1}/${eligible.length}] ${candidate.name} — release in catalogo: ${albums.size}`);
+for (const [index, candidate] of playlistCandidates.entries()) {
+  const override = artistOverrides[candidate.id];
+  const spotifyMatch = spotifyArtistByName.get(fold(candidate.name)) ?? null;
+  const overrideHasReason = typeof override?.reason === "string" && override.reason.trim().length > 0;
+  const overrideNeedsReason = ["include", "exclude"].includes(override?.decision) && !overrideHasReason;
+  const manuallyIncluded = override?.decision === "include" && overrideHasReason;
+  const manuallyExcluded = override?.decision === "exclude" && overrideHasReason;
+  const verifiedBySpotify = Boolean(spotifyMatch);
+
+  if (manuallyExcluded || overrideNeedsReason || (!manuallyIncluded && !verifiedBySpotify)) {
+    report.push({
+      id: candidate.id,
+      name: candidate.name,
+      playlistCount: candidate.playlists.length,
+      playlists: candidate.playlists,
+      decision: manuallyExcluded ? "exclude" : "review",
+      verification: manuallyExcluded ? "manual-override" : overrideNeedsReason ? "invalid-override" : "no-spotify-genre-match",
+      spotifyMatch,
+      overrideReason: overrideHasReason ? override.reason : null,
+      accepted: false,
+      releases2026: [],
+      reason: manuallyExcluded
+        ? "escluso da data/artist-overrides.json"
+        : overrideNeedsReason
+          ? "override non applicato: aggiungi una motivazione in data/artist-overrides.json"
+        : "nessuna conferma nel pool Spotify dei generi rap italiani",
+    });
+    continue;
+  }
+
+  if (index % 25 === 0) console.log(`[${index + 1}/${playlistCandidates.length}] ${candidate.name} — release in catalogo: ${albums.size}`);
   const artistAlbums = await getArtistAlbums(candidate.id);
   const candidateReleases = [];
   for (let album of artistAlbums) {
@@ -260,6 +331,10 @@ for (const [index, candidate] of eligible.entries()) {
     name: candidate.name,
     playlistCount: candidate.playlists.length,
     playlists: candidate.playlists,
+    decision: "include",
+    verification: manuallyIncluded ? "manual-override" : "spotify-italian-genre",
+    spotifyMatch,
+    overrideReason: overrideHasReason ? override.reason : null,
     accepted: candidateReleases.length > 0,
     releases2026: candidateReleases,
     reason: candidateReleases.length ? "album/EP 2026 classificato Rap/Hip Hop da Deezer" : "nessun album/EP 2026 Rap/Hip Hop trovato",

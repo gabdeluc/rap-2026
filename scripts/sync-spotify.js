@@ -240,9 +240,13 @@ const tracksLimit = adaptiveLimit();
 // ---------------------------------------------------------------- artisti
 // Spotify non restituisce piu' i generi nei dati degli artisti (arrivano vuoti), quindi il
 // genere non si legge dall'artista: si usa il filtro genre: della ricerca di brani.
-function addArtist(id, name, via) {
-  if (db.artists[id]) return false;
-  db.artists[id] = { id, name, checkedAt: null, via };
+function addArtist(id, name, via, genre = null) {
+  const existing = db.artists[id];
+  if (existing) {
+    if (genre) existing.genres = [...new Set([...(existing.genres ?? []), genre])];
+    return false;
+  }
+  db.artists[id] = { id, name, checkedAt: null, via, genres: genre ? [genre] : [] };
   return true;
 }
 
@@ -250,6 +254,7 @@ function addArtist(id, name, via) {
 // Il filtro genre: funziona sui BRANI. Il primo artista di ogni brano restituito entra
 // nell'insieme di partenza; se l'album del brano e' del 2026 viene registrato subito.
 async function sweepGenre(query, { stopWhenDry = false } = {}) {
+  const genre = query.match(/genre:"([^"]+)"/)?.[1] ?? null;
   let seen = 0;
   let newArtists = 0;
   let newAlbums = 0;
@@ -257,7 +262,7 @@ async function sweepGenre(query, { stopWhenDry = false } = {}) {
   let total = null;
   let pages = 0;
   for (let offset = 0; offset <= 990; offset += 10) {
-    const res = await request("/search", { q: query, type: "track", limit: 10, offset });
+    const res = await request("/search", { q: query, type: "track", limit: 10, offset, market: MARKET });
     if (res.status !== 200) break; // 400 oltre un certo offset: finisco qui
     const items = res.data?.tracks?.items ?? [];
     total = res.data?.tracks?.total ?? total;
@@ -267,7 +272,7 @@ async function sweepGenre(query, { stopWhenDry = false } = {}) {
       seen++;
       const primary = t.artists?.[0];
       if (!primary) continue;
-      if (addArtist(primary.id, primary.name, "genre")) {
+      if (addArtist(primary.id, primary.name, "genre", genre)) {
         newArtists++;
         pageNew++;
       }
@@ -386,11 +391,12 @@ async function verifyArtist(id, name) {
       q: `genre:"${genre}" artist:"${name.replace(/"/g, "")}"`,
       type: "track",
       limit: 10,
+      market: MARKET,
     });
     const found = (res.data?.tracks?.items ?? []).some((t) => (t.artists ?? []).some((a) => a.id === id));
-    if (found) return true;
+    if (found) return genre;
   }
-  return false;
+  return null;
 }
 
 async function selfTestVerify() {
@@ -412,7 +418,8 @@ async function selfTestVerify() {
 // true se l'artista e' nuovo ed e' stato verificato come rap italiano
 async function considerArtist(id, name, via = "feature") {
   if (db.artists[id] || db.rejected[id] || verifyState !== "ok") return false;
-  if (await verifyArtist(id, name)) return addArtist(id, name, via);
+  const genre = await verifyArtist(id, name);
+  if (genre) return addArtist(id, name, via, genre);
   db.rejected[id] = 1;
   return false;
 }
