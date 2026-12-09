@@ -1,5 +1,16 @@
 [
   {
+    "id": "dz-1158527681",
+    "title": "Orbit Orbit (Instrumental)",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Caparezza",
+    "date": "2026-12-06",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/471782bdce05f3f3b3a213a60593e1bb/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1158527681"
+  },
+  {
     "id": "dz-938780811",
     "title": "CRACK MUSICA II",
     "kind": "album",
@@ -9,6 +20,17 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3769badfca4a646d569cfe116531c7ca/1000x1000-000000-80-0-0.jpg",
     "source": "deezer",
     "dzUrl": "https://www.deezer.com/album/938780811"
+  },
+  {
+    "id": "dz-1137017611",
+    "title": "Todo Bien EP",
+    "kind": "ep",
+    "genre": "Rap",
+    "artist": "En?gma",
+    "date": "2026-11-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/0a69a9c64177426c24ade2d59feada27/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1137017611"
   },
   {
     "id": "dz-1100194912",
@@ -407,17 +429,6 @@
     "dzUrl": "https://www.deezer.com/album/1143710801"
   },
   {
-    "id": "dz-1131264931",
-    "title": "Long Story Short...",
-    "kind": "album",
-    "genre": "Trap",
-    "artist": "Joejoe",
-    "date": "2026-11-27",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/6dd8a463300ed0158640484077af52f4/1000x1000-000000-80-0-0.jpg",
-    "source": "deezer",
-    "dzUrl": "https://www.deezer.com/album/1131264931"
-  },
-  {
     "id": "dz-977632681",
     "title": "POV",
     "kind": "album",
@@ -427,6 +438,17 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/3986bfc6c57ecedbd77a755fb245b152/1000x1000-000000-80-0-0.jpg",
     "source": "deezer",
     "dzUrl": "https://www.deezer.com/album/977632681"
+  },
+  {
+    "id": "dz-1131264931",
+    "title": "Long Story Short...",
+    "kind": "ep",
+    "genre": "Trap",
+    "artist": "Joejoe",
+    "date": "2026-11-27",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6dd8a463300ed0158640484077af52f4/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1131264931"
   },
   {
     "id": "dz-1127628071",
@@ -570,6 +592,17 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/ecbd576c7534959087170271c7df1f02/1000x1000-000000-80-0-0.jpg",
     "source": "deezer",
     "dzUrl": "https://www.deezer.com/album/876073542"
+  },
+  {
+    "id": "dz-1139357491",
+    "title": "Contro gli estimatori (30th anniversary edition)",
+    "kind": "album",
+    "genre": "Rap",
+    "artist": "Bassi Maestro",
+    "date": "2026-12-04",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/f07dd3d8f4728d2dc665c0ab98ee5881/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1139357491"
   },
   {
     "id": "dz-929579061",
@@ -1012,6 +1045,39 @@
     "dzUrl": "https://www.deezer.com/album/961466931"
   },
   {
+    "id": "dz-1078038312",
+    "title": "Folkin Rock Songs",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Rogo",
+    "date": "2026-09-15",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/1b7f59757cc3eaee63e69616698bd52c/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1078038312"
+  },
+  {
+    "id": "dz-1135698491",
+    "title": "Electric Desire",
+    "kind": "ep",
+    "genre": "Hip Hop",
+    "artist": "Rogo",
+    "date": "2026-11-02",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/82f1c43ce32c266dfc87729367a3acf3/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1135698491"
+  },
+  {
+    "id": "dz-1107532492",
+    "title": "Electric Allure",
+    "kind": "ep",
+    "genre": "Hip Hop",
+    "artist": "Rogo",
+    "date": "2026-09-22",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6fc185a54bb26cdeb59d709cce3ce526/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1107532492"
+  },
+  {
     "id": "dz-1079247132",
     "title": "Swiller",
     "kind": "ep",
@@ -1111,6 +1177,17 @@
     "dzUrl": "https://www.deezer.com/album/982086001"
   },
   {
+    "id": "dz-1109659702",
+    "title": "Elsewhere",
+    "kind": "ep",
+    "genre": "Boom Bap",
+    "artist": "ENRA",
+    "date": "2026-12-04",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4c07990d5f7efbc0ddbb35cb48f0477d/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1109659702"
+  },
+  {
     "id": "dz-957059221",
     "title": "As The Moon Flees",
     "kind": "ep",
@@ -1133,15 +1210,15 @@
     "dzUrl": "https://www.deezer.com/album/1106349682"
   },
   {
-    "id": "dz-1141058341",
-    "title": "Dreamweaver",
+    "id": "dz-1151088321",
+    "title": "4AM fragments",
     "kind": "ep",
     "genre": "Boom Bap",
     "artist": "Sillage",
-    "date": "2026-11-05",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/6fb5d9db072597f2bb8cf0b503611ea9/1000x1000-000000-80-0-0.jpg",
+    "date": "2026-12-04",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/4ae1cdd6128bede3fe1cd92319a4936d/1000x1000-000000-80-0-0.jpg",
     "source": "deezer",
-    "dzUrl": "https://www.deezer.com/album/1141058341"
+    "dzUrl": "https://www.deezer.com/album/1151088321"
   },
   {
     "id": "dz-975259451",
@@ -1824,6 +1901,17 @@
     "cover": "https://cdn-images.dzcdn.net/images/cover/48e0dfc41ebd3ef062cf6870d8dbc4e3/1000x1000-000000-80-0-0.jpg",
     "source": "deezer",
     "dzUrl": "https://www.deezer.com/album/932558611"
+  },
+  {
+    "id": "dz-1154981601",
+    "title": "RGB",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Hue",
+    "date": "2026-12-02",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/b271b692328217ecd7e6c637ebf41809/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "dzUrl": "https://www.deezer.com/album/1154981601"
   },
   {
     "id": "dz-925622541",

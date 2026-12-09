@@ -1,5 +1,20 @@
 [
   {
+    "key": "achille lauro|comuni immortali",
+    "artist": "Achille Lauro",
+    "title": "Comuni Immortali",
+    "date": "2026-04-16",
+    "sources": [
+      "spotify",
+      "deezer",
+      "musicbrainz"
+    ],
+    "olderSeenOn": [
+      "Deezer",
+      "Deezer discovery"
+    ]
+  },
+  {
     "key": "jovanotti|niuiorcherubini brooklyn studio jova session 25",
     "artist": "Jovanotti",
     "title": "NIUIORCHERUBINI (BROOKLYN STUDIO, JOVA SESSION 25)",
@@ -53,6 +68,18 @@
     ]
   },
   {
+    "key": "bassi maestro|contro gli estimatori",
+    "artist": "Bassi Maestro",
+    "title": "Contro gli estimatori (30th anniversary edition)",
+    "date": "2026-12-04",
+    "sources": [
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "MusicBrainz"
+    ]
+  },
+  {
     "key": "o k h o|vignola",
     "artist": "o k h o",
     "title": "Vignola",
@@ -89,8 +116,8 @@
     ]
   },
   {
-    "key": "o k h o|la caffetteria",
-    "artist": "o k h o",
+    "key": "saito|la caffetteria",
+    "artist": "Saito",
     "title": "La Caffetteria",
     "date": "2026-08-12",
     "sources": [
@@ -101,8 +128,8 @@
     ]
   },
   {
-    "key": "o k h o|panacea",
-    "artist": "o k h o",
+    "key": "saito|panacea",
+    "artist": "Saito",
     "title": "Panacèa",
     "date": "2026-08-08",
     "sources": [
@@ -122,20 +149,6 @@
     ],
     "olderSeenOn": [
       "MusicBrainz"
-    ]
-  },
-  {
-    "key": "achille lauro|comuni immortali",
-    "artist": "Achille Lauro",
-    "title": "Comuni Immortali",
-    "date": "2026-04-17",
-    "sources": [
-      "spotify",
-      "deezer"
-    ],
-    "olderSeenOn": [
-      "Deezer",
-      "Deezer discovery"
     ]
   },
   {
@@ -190,50 +203,119 @@
     ]
   },
   {
-    "key": "ocha|",
-    "artist": "Ocha",
-    "title": "귀환",
-    "date": "2026-07-07",
-    "sources": [
-      "deezer",
-      "deezer",
-      "deezer",
-      "deezer",
-      "deezer"
-    ],
-    "olderSeenOn": [
-      "Deezer discovery"
-    ]
-  },
-  {
-    "key": "blue virus|fosse per lei",
-    "artist": "Blue Virus",
-    "title": "Fosse Per Lei (10th Anniversary)",
-    "date": "2026-11-02",
-    "sources": [
-      "deezer"
-    ],
-    "olderSeenOn": [
-      "Deezer discovery"
-    ]
-  },
-  {
-    "key": "tredici pietro|non guardare giu",
-    "artist": "Tredici Pietro",
-    "title": "NON GUARDARE + GIÙ",
-    "date": "2026-02-23",
-    "sources": [
-      "deezer"
-    ],
-    "olderSeenOn": [
-      "Deezer discovery"
-    ]
-  },
-  {
     "key": "mondo marcio|solo un uomo",
     "artist": "Mondo Marcio",
     "title": "Solo Un Uomo - XX Anniversary",
     "date": "2026-01-23",
+    "sources": [
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "Deezer discovery"
+    ]
+  },
+  {
+    "key": "bia|bianca",
+    "artist": "BIA",
+    "title": "BIANCA (Deluxe)",
+    "date": "2026-08-12",
+    "sources": [
+      "deezer",
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "Deezer discovery"
+    ]
+  },
+  {
+    "key": "slings|too clean",
+    "artist": "Slings",
+    "title": "Too Clean (Deluxe)",
+    "date": "2026-01-22",
+    "sources": [
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "Deezer discovery"
+    ]
+  },
+  {
+    "key": "freddie gibbs|you only die 1nce",
+    "artist": "Freddie Gibbs",
+    "title": "You Only Die 1nce (Deluxe)",
+    "date": "2026-06-05",
+    "sources": [
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "Deezer discovery"
+    ]
+  },
+  {
+    "key": "isha|bitume caviar vol 2",
+    "artist": "ISHA",
+    "title": "Bitume Caviar (vol.2)",
+    "date": "2026-10-07",
+    "sources": [
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "Deezer discovery"
+    ]
+  },
+  {
+    "key": "chief keef|nobody 2",
+    "artist": "Chief Keef",
+    "title": "Nobody 2",
+    "date": "2026-01-28",
+    "sources": [
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "Deezer discovery"
+    ]
+  },
+  {
+    "key": "chief keef|finally rollin 2",
+    "artist": "Chief Keef",
+    "title": "Finally Rollin 2 (Glo'd Up Deluxe Edition)",
+    "date": "2026-01-28",
+    "sources": [
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "Deezer discovery"
+    ]
+  },
+  {
+    "key": "geist|time keeper",
+    "artist": "Geist",
+    "title": "TIME KEEPER (Rebirth Edition)",
+    "date": "2026-09-11",
+    "sources": [
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "Deezer discovery"
+    ]
+  },
+  {
+    "key": "josman|hhhh",
+    "artist": "Josman",
+    "title": "HHHH²",
+    "date": "2026-06-21",
+    "sources": [
+      "deezer"
+    ],
+    "olderSeenOn": [
+      "Deezer discovery"
+    ]
+  },
+  {
+    "key": "josman|dom perignon crying",
+    "artist": "Josman",
+    "title": "DOM PERIGNON CRYING (Anniversary)",
+    "date": "2026-10-30",
     "sources": [
       "deezer"
     ],
@@ -254,10 +336,10 @@
     ]
   },
   {
-    "key": "slings|too clean",
-    "artist": "Slings",
-    "title": "Too Clean (Deluxe)",
-    "date": "2026-01-22",
+    "key": "l elfo|black summer",
+    "artist": "L'Elfo",
+    "title": "Black Summer",
+    "date": "2026-07-08",
     "sources": [
       "deezer"
     ],
@@ -266,142 +348,33 @@
     ]
   },
   {
-    "key": "rooc lee|rockstar syndrome",
-    "artist": "rooc lee",
-    "title": "Rockstar Syndrome",
-    "date": "2026",
+    "key": "mac miller|the divine feminine",
+    "artist": "MAC MILLER",
+    "title": "The Divine Feminine (10th Anniversary)",
+    "date": "2026-10-02",
     "sources": [
-      "discogs"
+      "deezer"
     ],
     "olderSeenOn": [
       "Deezer discovery"
     ]
   },
   {
-    "key": "og bigg dabb|ranking slackest",
-    "artist": "OG Bigg Dabb, Il Torsolo",
-    "title": "Ranking Slackest",
-    "date": "2026",
+    "key": "tredici pietro|non guardare giu",
+    "artist": "Tredici Pietro",
+    "title": "NON GUARDARE + GIÙ",
+    "date": "2026-02-23",
     "sources": [
-      "discogs"
+      "deezer"
     ],
     "olderSeenOn": [
       "Deezer discovery"
     ]
   },
   {
-    "key": "pepe nocciola|baci da busca",
-    "artist": "Pepe Nocciola, G Farmerz",
-    "title": "Baci Da Busca",
-    "date": "2026",
-    "sources": [
-      "discogs"
-    ],
-    "olderSeenOn": [
-      "Deezer discovery"
-    ]
-  },
-  {
-    "key": "arcobaledo|stalin veste asics",
-    "artist": "Arcobaledo",
-    "title": "Stalin Veste Asics",
-    "date": "2026",
-    "sources": [
-      "discogs"
-    ],
-    "olderSeenOn": [
-      "Deezer discovery"
-    ]
-  },
-  {
-    "key": "cwus|the butterfly that stung the bee",
-    "artist": "CWus",
-    "title": "The Butterfly That Stung The Bee",
-    "date": "2026",
-    "sources": [
-      "discogs"
-    ],
-    "olderSeenOn": [
-      "Deezer discovery"
-    ]
-  },
-  {
-    "key": "sonny purini|murdat",
-    "artist": "Sonny Purini",
-    "title": "MURDAT",
-    "date": "2026",
-    "sources": [
-      "discogs"
-    ],
-    "olderSeenOn": [
-      "Deezer discovery"
-    ]
-  },
-  {
-    "key": "fablo seed|hyperion",
-    "artist": "Fablo Seed & Nezra",
-    "title": "Hyperion",
-    "date": "2026",
-    "sources": [
-      "discogs"
-    ],
-    "olderSeenOn": [
-      "Deezer discovery"
-    ]
-  },
-  {
-    "key": "toni zeno|weltanschauung sambusoda",
-    "artist": "Toni Zeno, Fid Mella",
-    "title": "Weltanschauung Sambusoda",
-    "date": "2026",
-    "sources": [
-      "discogs"
-    ],
-    "olderSeenOn": [
-      "Deezer discovery"
-    ]
-  },
-  {
-    "key": "peter wit|giovani d oggi",
-    "artist": "Peter Wit",
-    "title": "Giovani D'oggi",
-    "date": "2026",
-    "sources": [
-      "discogs",
-      "discogs"
-    ],
-    "olderSeenOn": [
-      "Deezer discovery"
-    ]
-  },
-  {
-    "key": "montenero|legacy",
-    "artist": "Montenero",
-    "title": "Legacy",
-    "date": "2026",
-    "sources": [
-      "discogs"
-    ],
-    "olderSeenOn": [
-      "Deezer discovery"
-    ]
-  },
-  {
-    "key": "dj jad|alboom",
-    "artist": "DJ Jad, Wlady",
-    "title": "Alboom",
-    "date": "2026",
-    "sources": [
-      "discogs"
-    ],
-    "olderSeenOn": [
-      "Deezer discovery"
-    ]
-  },
-  {
-    "key": "stapera|sospesi nel mai",
-    "artist": "STAPERA",
-    "title": "SOSpesi nel mai",
+    "key": "simba la rue|crimi",
+    "artist": "Simba la Rue",
+    "title": "CRIMI",
     "date": "2026",
     "sources": [
       "discogs"

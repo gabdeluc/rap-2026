@@ -600,5 +600,54 @@
     "dateSource": "Spotify Web API",
     "dateSourceUrl": "https://open.spotify.com/album/7jfo9OmUMjGCPM2Ad0SS6n",
     "automatic": true
+  },
+  {
+    "key": "nex cassel|miracolo italiano",
+    "date": "2026-11-20",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4z7LNJ5zq3uuhSnoa5pCoN",
+    "automatic": true
+  },
+  {
+    "key": "brattini|rosario sports entertainment",
+    "date": "2026-09-25",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/0BVRxlie0MG29HG4G5NvtB",
+    "automatic": true
+  },
+  {
+    "key": "fablo seed|funk prestigio",
+    "date": "2026-09-18",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4i2b2HoZqNEcSew7jH0tSa",
+    "automatic": true
+  },
+  {
+    "key": "latrelle|silenzio assordante",
+    "date": "2026-12-04",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4GeuSQgIDYRclkoRzg4dmB",
+    "automatic": true
+  },
+  {
+    "key": "maku go|poettica",
+    "date": "2026-11-13",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/0rrmzGbmSYvZyE9dlViwNw",
+    "automatic": true
+  },
+  {
+    "key": "jazz antidote|all my love 2u",
+    "date": "2026-03-30",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/0vDYBmT2EofuPWjIv8O5QK",
+    "automatic": true
+  },
+  {
+    "key": "jazz antidote|slant n bent",
+    "date": "2026-04-27",
+    "dateSource": "Spotify Web API",
+    "dateSourceUrl": "https://open.spotify.com/album/4fRkxCrf5MsJRTr7kBouHx",
+    "automatic": true
   }
 ]

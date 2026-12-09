@@ -1,5 +1,15 @@
 [
   {
+    "id": "7e92f8b2-0666-49ef-a1fe-ac9af2f3a6be",
+    "title": "Orbit Orbit (Instrumental)",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Caparezza",
+    "date": "2026-12-05",
+    "cover": "https://coverartarchive.org/release-group/7e92f8b2-0666-49ef-a1fe-ac9af2f3a6be/front-500",
+    "source": "musicbrainz"
+  },
+  {
     "id": "f9ac738e-0a7b-444c-ad4c-d6db5b599e5f",
     "title": "Crack musica II",
     "kind": "album",
@@ -160,6 +170,16 @@
     "source": "musicbrainz"
   },
   {
+    "id": "e86ad99e-c734-449f-b6c8-dae7ac15db02",
+    "title": "4U EP",
+    "kind": "album",
+    "genre": "Trap",
+    "artist": "Capo Plaza",
+    "date": "2026-02-13",
+    "cover": "https://coverartarchive.org/release-group/e86ad99e-c734-449f-b6c8-dae7ac15db02/front-500",
+    "source": "musicbrainz"
+  },
+  {
     "id": "47d724bf-ac4e-4cf4-9467-d7f85e31b5a2",
     "title": "Milano docet",
     "kind": "album",
@@ -187,6 +207,26 @@
     "artist": "J-Ax",
     "date": "2026-09-04",
     "cover": "https://coverartarchive.org/release-group/c6cfc7f8-d138-4e0a-a297-49a48bb485a9/front-500",
+    "source": "musicbrainz"
+  },
+  {
+    "id": "61547165-b27a-4c46-8109-6cccdf0ccb23",
+    "title": "COMUNI IMMORTALI LIVE SAN SIRO 2026",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Achille Lauro",
+    "date": "2026-10-01",
+    "cover": "https://coverartarchive.org/release-group/61547165-b27a-4c46-8109-6cccdf0ccb23/front-500",
+    "source": "musicbrainz"
+  },
+  {
+    "id": "a00b8bd1-228c-40af-bd0d-f62929470d08",
+    "title": "Comuni Immortali",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Achille Lauro",
+    "date": "2026-04-16",
+    "cover": "https://coverartarchive.org/release-group/a00b8bd1-228c-40af-bd0d-f62929470d08/front-500",
     "source": "musicbrainz"
   },
   {
@@ -367,6 +407,16 @@
     "artist": "Chiello",
     "date": "2026-03-19",
     "cover": "https://coverartarchive.org/release-group/723923d0-33c9-41ce-83ab-eda9f5802195/front-500",
+    "source": "musicbrainz"
+  },
+  {
+    "id": "5e10a42a-f2db-4ef8-b450-1a3c27a88a7e",
+    "title": "Un Tripudio di Pelle e di Baci",
+    "kind": "album",
+    "genre": "Hip Hop",
+    "artist": "Margherita Vicario",
+    "date": "2026-11-19",
+    "cover": "https://coverartarchive.org/release-group/5e10a42a-f2db-4ef8-b450-1a3c27a88a7e/front-500",
     "source": "musicbrainz"
   },
   {
