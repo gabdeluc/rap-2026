@@ -5,7 +5,6 @@
 //   node scripts/sync-spotify.js --no-discover  salta la ricerca per genere
 //   node scripts/sync-spotify.js --rescan-genres riscopre i generi senza forzare tutti gli artisti
 //   node scripts/sync-spotify.js --deep       ricerca approfondita (molte piu' richieste)
-//   node scripts/sync-spotify.js --use-known  parte anche da data/artists-v2.json (i vecchi 191)
 //   node scripts/sync-spotify.js --standalone scrive direttamente src/data/albums.json (di solito NON serve)
 //   node scripts/sync-spotify.js --diagnose   prova alcune ricerche e mostra cosa risponde Spotify
 //   node scripts/sync-spotify.js --rebuild    rigenera albums.json dai dati salvati, senza rete
@@ -20,7 +19,6 @@
 //     restituisce brani di artisti di quel genere; i loro artisti entrano nell'elenco.
 //     (Spotify non mostra piu' i generi nei dati degli artisti, e genre + anno insieme non
 //     restituisce risultati: per questo si parte dal solo genere.)
-//     Facoltativi: data/seed-artists.txt (nomi forzati) e, con --use-known, data/artists-v2.json.
 //  2. Per ogni artista legge album ed EP: tiene quelli del 2026 e ricorda le uscite
 //     precedenti (servono a riconoscere le ristampe).
 //  3. Dagli album 2026 legge le tracce: i collaboratori entrano solo se la ricerca con
@@ -34,7 +32,6 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import process from "node:process";
 import {
   baseTitle,
-  fold,
   groupKey,
   isEditionTitle,
   levenshtein,
@@ -70,7 +67,6 @@ const RESCAN_GENRES = args.has("--rescan-genres");
 const NO_DISCOVER = args.has("--no-discover");
 const REBUILD = args.has("--rebuild");
 const DEEP = args.has("--deep");
-const USE_KNOWN = args.has("--use-known");
 const DIAGNOSE = args.has("--diagnose");
 const STANDALONE = args.has("--standalone");
 
@@ -317,41 +313,6 @@ async function discoverByGenre() {
   await saveDb();
 }
 
-async function resolveByName(name, requireGenre) {
-  const res = await request("/search", {
-    q: `artist:"${name.replace(/"/g, "")}"`,
-    type: "artist",
-    limit: 5,
-  });
-  const exact = (res.data?.artists?.items ?? []).filter((a) => fold(a.name) === fold(name));
-  if (!exact.length) return null;
-  if (!requireGenre) return exact[0];
-  for (const a of exact) if (await verifyArtist(a.id, a.name)) return a;
-  return null;
-}
-
-async function addSeedFile(file, requireGenre, via) {
-  let names;
-  try {
-    const raw = await readFile(file, "utf8");
-    names = file.endsWith(".json")
-      ? JSON.parse(raw).map((a) => a.name)
-      : raw.split(/\r?\n/).map((l) => l.trim()).filter((l) => l && !l.startsWith("#"));
-  } catch {
-    return;
-  }
-  const known = new Set(Object.values(db.artists).map((a) => fold(a.name)));
-  let added = 0;
-  for (const [i, name] of names.entries()) {
-    if (known.has(fold(name))) continue;
-    const hit = await resolveByName(name, requireGenre);
-    if (hit && addArtist(hit.id, hit.name, via)) added++;
-    if ((i + 1) % 25 === 0) log(`  ${file}: ${i + 1}/${names.length}`);
-  }
-  log(`${file}: ${added} artisti aggiunti`);
-  await saveDb();
-}
-
 // ---------------------------------------------------------------- passo 2: album di un artista
 // Spotify chiama "single" anche gli EP: 1-3 tracce = singolo (scartato), 4+ = EP.
 function kindOf(a) {
@@ -444,7 +405,7 @@ async function selfTestVerify() {
   log(
     verifyState === "ok"
       ? "Verifica dei featuring: funzionante."
-      : "Verifica dei featuring: NON funziona, i featuring non verranno aggiunti (usa data/seed-artists.txt).",
+      : "Verifica dei featuring: NON funziona, i featuring non verranno aggiunti.",
   );
 }
 
@@ -491,8 +452,6 @@ function printOrigins() {
   const label = {
     genre: "ricerca per genere (brani)",
     feature: "featuring verificati",
-    seed: "seed-artists.txt",
-    known: "vecchia lista (--use-known)",
   };
   log("\nOrigine degli artisti:");
   for (const [via, n] of Object.entries(by)) log(`  - ${label[via] ?? via}: ${n}`);
@@ -724,8 +683,6 @@ async function main() {
 
   if (!NO_DISCOVER) await discoverByGenre();
   await selfTestVerify();
-  await addSeedFile("data/seed-artists.txt", false, "seed");
-  if (USE_KNOWN) await addSeedFile("data/artists-v2.json", true, "known");
   printOrigins();
 
   const doneThisRun = new Set();
