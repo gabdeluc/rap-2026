@@ -8,9 +8,9 @@
     "build": "vite build",
     "lint": "eslint .",
     "catalog:build": "node scripts/clean-albums.js",
-    "catalog:discover:deezer": "node scripts/discover-deezer.js",
+    "catalog:discover:deezer": "node scripts/sync-spotify.js --rescan-genres && node scripts/discover-deezer.js",
     "catalog:dates": "node scripts/clean-albums.js && node scripts/enrich-dates.js && node scripts/clean-albums.js",
-    "catalog:update": "node scripts/fetch-musicbrainz.js && node scripts/fetch-deezer.js && node scripts/fetch-discogs.js && node scripts/sync-spotify.js --rescan-genres && node scripts/clean-albums.js && node scripts/discover-deezer.js && node scripts/clean-albums.js && node scripts/enrich-dates.js && node scripts/clean-albums.js",
+    "catalog:update": "node scripts/sync-spotify.js --rescan-genres && node scripts/discover-deezer.js && node scripts/clean-albums.js",
     "preview": "vite preview"
   },
   "dependencies": {
